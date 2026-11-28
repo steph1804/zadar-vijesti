@@ -1,5 +1,20 @@
 [
  {
+  "title": "Dalmacija dobiva novu filmsku turističku rutu: Projekt vrijedan gotovo milijun eura povezat će Zadar, dalmatinsko zaleđe, BiH i Crnu Goru",
+  "link": "https://www.dalmacijadanas.hr/dalmacija-dobiva-novu-filmsku-turisticku-rutu-projekt-vrijedan-gotovo-milijun-eura-povezat-ce-zadar-dalmatinsko-zalede-bih-i-crnu-goru/",
+  "date": "2026-11-28T20:30:25+00:00",
+  "summary": "[TURIZAM BUDUĆNOSTI] Virtualna stvarnost, digitalne rekonstrukcije povijesnih lokaliteta, interaktivni filmovi i nova prekogranična turistička ruta dio su međunarodnog projekta AV CONNECT",
+  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/11/kastel-benkovic.webp",
+  "source": "Dalmacija Danas",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.dalmacijadanas.hr/",
+  "face": null,
+  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/11/kastel-benkovic.webp"
+ },
+ {
   "title": "Jazine Arbanasi uvjerljive u gradskom derbiju, Bičić i Baričević predvodili momčad",
   "link": "https://kkzadar.hr/jazine-arbanasi-uvjerljive-u-gradskom-derbiju-bicic-i-baricevic-predvodili-momcad/",
   "date": "2026-11-28T19:50:35+00:00",
@@ -25,14 +40,21 @@
   "link": "https://sport023.hr/2026/11/28/prva-muska-liga-jazine-arbanasi-u-derbiju-uvjerljive-protiv-alete-puntamike/",
   "date": "2026-11-28T19:43:02+00:00",
   "summary": "U 8. kolu Prve muške lige košarkaši Jazina večeras su kao gosti u Jazinama uvjerljivo svladali gradskog rivala Aleta Puntamiku... Objava PRVA MUŠKA LIGA Jazine Arbanasi u derbiju uvjerljive protiv Alete Puntamike pojavila se prvi puta na Sport023.",
-  "image": null,
+  "image": "https://sport023.hr/wp-content/uploads/2026/10/kk-jazine-10-2026.jpg",
   "source": "Sport023",
   "source_topic": "Sport",
   "topics": [
    "Zadar",
    "Sport"
   ],
-  "source_url": "https://sport023.hr/"
+  "source_url": "https://sport023.hr/",
+  "face": [
+   2.5,
+   36.0,
+   48.5,
+   92.7
+  ],
+  "face_img": "https://sport023.hr/wp-content/uploads/2026/10/kk-jazine-10-2026.jpg"
  },
  {
   "title": "Petnaest godina bilježenja drevnih stabala s Paga pretočeno je u fotomonografiju s 350 odabranih fotografija",
@@ -63,6 +85,25 @@
   "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": null,
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/11/24/32926893.jpg"
+ },
+ {
+  "title": "Bradata aukcija ponovno okuplja Zadrane: ‘Muškarci, ne odgađajte preventivne preglede!’",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/bradata-aukcija-ponovno-okuplja-zadrane-muskarci-ne-odgadajte-preventivne-preglede/",
+  "date": "2026-11-28T19:12:38+00:00",
+  "summary": "Sa zadnjim danom studenog kraju je došla i nova epizoda zadarske Bradate aukcije. Drugo je izdanje Zadrane ponukalo da se u studenom okite brkovima i bradom, koje su – simbolično – u humanitarne svrhe, obrijane zadnjeg dana mjeseca studenog.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/12483322.jpeg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   16.2,
+   28.0,
+   23.5,
+   29.2
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/12483322.jpeg"
  },
  {
   "title": "NASTAVAK PROGRAMA Prva adventska nedjelja uz nastup Ars Cantabile",
@@ -4997,40 +5038,6 @@
   "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": null,
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/11/24/32613488.jpg"
- },
- {
-  "title": "Održan Kolegij gradonačelnika: novi natječaj za socijalne stanove i nastavak uređenja sportskih sadržaja na Sinjoretovu",
-  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/odrzan-kolegij-gradonacelnika-novi-natjecaj-za-socijalne-stanove-i-nastavak-uredenja-sportskih-sadrzaja-na-sinjoretovu-10177.html",
-  "date": "2026-11-26T14:30:00+00:00",
-  "summary": "U Maloj vijećnici Grada Zadra gradonačelnik Šime Erlić održao je redovni Kolegij sa suradnicima.",
-  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36080/IMG_9074.jpeg",
-  "source": "Grad Zadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.grad-zadar.hr/",
-  "face": [
-   16.9,
-   44.2,
-   15.7,
-   84.8
-  ],
-  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36080/IMG_9074.jpeg"
- },
- {
-  "title": "Krešo Ćosić živi u srcima Zadrana: Na njegov 78. rođendan položeno cvijeće na Višnjiku",
-  "link": "https://ezadar.net.hr/info/3592409/kreso-cosic-zivi-u-srcima-zadrana-na-njegov-78-rodendan-polozeno-cvijece-na-visnjiku/",
-  "date": "2026-11-26T14:11:27+00:00",
-  "summary": "Povodom 78. godišnjice rođenja Krešimira Ćosića, jednog od najvećih imena zadarske, hrvatske i europske košarke, danas je ispred njegova spomenika na prostoru Športskog centra Višnjik položeno cvijeće u znak sjećanja",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/kreso-cosic-polaganje-vijenaca-godisnjica-rodjenja-26-11-2026-5-8a2b756c41ab7d478942f22f-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/kreso-cosic-polaganje-vijenaca-godisnjica-rodjenja-26-11-2026-5-8a2b756c41ab7d478942f22f-1052x696.jpg"
  },
  {
   "title": "U Benkovcu tribina o transgeneracijskom prijenosu ratne traume: Kako sačuvati zdravlje obitelji?",
