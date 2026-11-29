@@ -887,7 +887,7 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/zatvoreni-a1-paski-most-i-brojne-drzavne-ceste-ocekuju-se-i-veliki-problemi-zbog-snijega-15769884",
   "date": "2026-11-29T06:38:00+00:00",
   "summary": "Zbog jakog vjetra za sav promet zatvoreni su autocesta A1 između čvorova Sveti Rok i Posedarje, Jadranska magistrala između Karlobaga i Svete Marije Magdalene, državna cesta DC54 Maslenica – Zaton Obrovački, Paški most te omiška obilaznica, izvijestio je Hrvatski autoklub (HAK). Zbog nepovoljnih vre...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795956042",
+  "image": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795956735",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -896,7 +896,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795956042"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795956735"
  },
  {
   "title": "Prva adventska nedjelja je neradna: u Zadru i županiji danas radi 16 trgovina, a Benkovac ima čak tri",
@@ -5145,6 +5145,34 @@
   "source_url": "https://www.nasiskolji.hr/",
   "face": null,
   "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/11/sebastian-pociecha-bgJiSoC7kMM-unsplash-1600x1107-1.jpg"
+ },
+ {
+  "title": "Zabilježen jedan teži slučaj gripe, cijepljenje je najbolja zaštita",
+  "link": "https://www.bolnica-zadar.hr/zabiljezen-jedan-tezi-slucaj-gripe-cijepljenje-je-najbolja-zastita/",
+  "date": "2026-11-25T12:34:27+00:00",
+  "summary": "Počela je sezona gripe, a trenutačna epidemiološka situacija je povoljna. Na zadarskom su području zabilježeni sporadični slučajevi zaraze virusom gripe tipa A, no zabilježen je i jedan teži slučaj koji je zahtijevao hospitalizaciju i liječenje mehaničkom ventilacijom u jedinici intenzivnog liječenja.",
+  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/INFEKT3-scaled.jpg",
+  "source": "Opća bolnica Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
+  "face": null,
+  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/INFEKT3-scaled.jpg"
+ },
+ {
+  "title": "54 muškarca na besplatnom urološkom pregledu u ob Zadar",
+  "link": "https://www.bolnica-zadar.hr/54-muskarca-na-besplatnom-uroloskom-pregledu-u-ob-zadar/",
+  "date": "2026-11-25T07:56:05+00:00",
+  "summary": "Velik interes muškaraca obilježio je ovogodišnju akciju Movember u Općoj bolnici Zadar, a naši su urolozi pregledali njih ukupno 54.",
+  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/mov-7-scaled.jpg",
+  "source": "Opća bolnica Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
+  "face": null,
+  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/mov-7-scaled.jpg"
  },
  {
   "title": "Barbara Dabo, najbolja domaćica Hrvatske: Gost ne dolazi samo u kuću, nego postaje dio njezine priče",
