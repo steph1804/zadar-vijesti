@@ -444,8 +444,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-11-29T15:03:26.053058+00:00",
+  "fetched": "2026-11-29T16:03:23.232034+00:00",
   "items": [
+   {
+    "id": "kvMXSPD5a64",
+    "title": "Građevinski procvat Zadra ne rješava problem stanovanja mladih",
+    "channel": "Hrvatska radiotelevizija",
+    "date": "2026-11-29T15:30:38+00:00",
+    "link": "https://www.youtube.com/watch?v=kvMXSPD5a64",
+    "image": "https://i.ytimg.com/vi/kvMXSPD5a64/mqdefault.jpg"
+   },
    {
     "id": "qCqxQMbrDlM",
     "title": "USPOMENE STAROG ZADRA",
@@ -557,14 +565,6 @@
     "date": "2026-11-21T18:19:04+00:00",
     "link": "https://www.youtube.com/watch?v=XJazM6Z9kbM",
     "image": "https://i.ytimg.com/vi/XJazM6Z9kbM/mqdefault.jpg"
-   },
-   {
-    "id": "PX0Oent-lTk",
-    "title": "Zadar's old town from above | CroVenture",
-    "channel": "CroVenture",
-    "date": "2026-11-20T17:00:11+00:00",
-    "link": "https://www.youtube.com/watch?v=PX0Oent-lTk",
-    "image": "https://i.ytimg.com/vi/PX0Oent-lTk/mqdefault.jpg"
    }
   ]
  }
