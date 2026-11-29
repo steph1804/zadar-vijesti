@@ -1,5 +1,38 @@
 [
  {
+  "title": "Bura odsjekla Pag, u Delnicama palo 18 centimetara snijega. Stiže još hladniji tjedan, temperature idu do -10",
+  "link": "https://www.telegram.hr/vijesti/bura-odsjekla-pag-u-delnicama-palo-18-centimetara-snijega-stize-jos-hladniji-tjedan-temperature-idu-do-10/",
+  "date": "2026-11-29T20:34:39+00:00",
+  "summary": "Temperature se i tijekom dana neće penjati iznad ništice",
+  "image": "https://www.telegram.hr/wp-content/uploads/2024/01/pxl-070124-108254891-1-150x150.jpg",
+  "source": "Telegram",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://www.telegram.hr/",
+  "face": null,
+  "face_img": "https://www.telegram.hr/wp-content/uploads/2024/01/pxl-070124-108254891-1-150x150.jpg"
+ },
+ {
+  "title": "Na Forumu zasvijetlila prva adventska svijeća",
+  "link": "https://ezadar.net.hr/info/3592877/na-forumu-zasvijetlila-prva-adventska-svijeca/",
+  "date": "2026-11-29T20:31:15+00:00",
+  "summary": "Uz nastup Zbora mladih župe Bokanjac i molitvu don Antonia Oltrana, tajnika zadarske Nadbiskupije, na Forumu je zasvijetlila prva adventska svijeća. Došašće je počelo, a svjetlost prve svijeće na Forumu",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/938665653_18031440263873326_7519849079484230521_n-32c388873b40868ae1b8678a-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   42.2,
+   50.9,
+   63.6,
+   66.7
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/938665653_18031440263873326_7519849079484230521_n-32c388873b40868ae1b8678a-1052x696.jpg"
+ },
+ {
   "title": "Hrvatska na udaru hladnoće, meteorolog najavio što nas čeka: 'Očekuju nas debeli minusi'",
   "link": "https://www.vecernji.hr/vijesti/hrvatska-na-udaru-hladnoce-meteorolog-najavio-sto-nas-ceka-ocekuju-nas-debeli-minusi-2018044",
   "date": "2026-11-29T19:59:00+00:00",
@@ -2438,25 +2471,6 @@
   "face_img": "https://www.novilist.hr/wp-content/uploads/2026/11/IMG_7552-717x478.jpeg"
  },
  {
-  "title": "U novom spotu zadarske Grungeline ulogu je dobio i mačak Risco",
-  "link": "https://ezadar.net.hr/zabava/3592613/u-novom-spotu-zadarske-grungeline-ulogu-je-dobio-i-macak-risco/",
-  "date": "2026-11-28T11:00:00+00:00",
-  "summary": "Grungelina je predstavila novi spot za pjesmu „The Waltz“. Mia Zara Burčul i Dejan Marcikić, zadarski glazbeni par zajedno su napisali i scenarij za spot. Režiju i kameru potpisuje Igor",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/snimka-zaslona-2026-11-27-180637-8d160dc13f8547662b1690fb.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   6.0,
-   69.1,
-   45.9,
-   61.7
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/snimka-zaslona-2026-11-27-180637-8d160dc13f8547662b1690fb.jpg"
- },
- {
   "title": "Pašman: Kod vozača utvrđeno 1,61 promila alkohola",
   "link": "https://zadarska-policija.gov.hr/vijesti/pasman-kod-vozaca-utvrdjeno-1-61-promila-alkohola/18919",
   "date": "2026-11-28T11:00:00+00:00",
@@ -2483,6 +2497,25 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/15.jpg"
+ },
+ {
+  "title": "U novom spotu zadarske Grungeline ulogu je dobio i mačak Risco",
+  "link": "https://ezadar.net.hr/zabava/3592613/u-novom-spotu-zadarske-grungeline-ulogu-je-dobio-i-macak-risco/",
+  "date": "2026-11-28T11:00:00+00:00",
+  "summary": "Grungelina je predstavila novi spot za pjesmu „The Waltz“. Mia Zara Burčul i Dejan Marcikić, zadarski glazbeni par zajedno su napisali i scenarij za spot. Režiju i kameru potpisuje Igor",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/snimka-zaslona-2026-11-27-180637-8d160dc13f8547662b1690fb.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   6.0,
+   69.1,
+   45.9,
+   61.7
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/snimka-zaslona-2026-11-27-180637-8d160dc13f8547662b1690fb.jpg"
  },
  {
   "title": "Advent u Viru otvaraju Puntadura i Virske mažoretkinje, Lucija Marcelić & Pink Noise",
@@ -5005,35 +5038,6 @@
    92.8
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/konferencija_arsenal2-261126.jpg"
- },
- {
-  "title": "Božićna čarolija u A’mare: Zavirite u blagdanski uređeni hotel i restoran",
-  "link": "https://ezadar.net.hr/galerije/3592526/bozicna-carolija-u-amare-zavirite-u-blagdanski-uredeni-hotel-i-restoran/",
-  "date": "2026-11-27T10:09:23+00:00",
-  "summary": "Blagdanski ugođaj stigao je i u zadarski A’mare, gdje su hotel i restoran zasjali u božićnom ruhu. Posebna pažnja posvećena je uređenju interijera kako bi gostima boravak tijekom najljepšeg doba",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/28-dsc00369-6d719282c62e07c01a5b6f2b-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/28-dsc00369-6d719282c62e07c01a5b6f2b-1052x696.jpg"
- },
- {
-  "title": "Nakon Zadra, i Pag ostaje bez klizališta. Vijest stigla dan prije otvaranja",
-  "link": "https://ezadar.net.hr/info/3592536/nakon-zadra-i-pag-ostaje-bez-klizalista-vijest-stigla-dan-prije-otvaranja/",
-  "date": "2026-11-27T10:04:20+00:00",
-  "summary": "U subotu su se u paškom II. magazinu soli trebali okupiti prvi klizači ovog Adventa. Dan prije najavljenog otvaranja gradska tvrtka PAG II objavila je da klizalište ove godine neće",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/klizanjpag2018otvaranje-28-5026e1e519781d01c192abe6.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/klizanjpag2018otvaranje-28-5026e1e519781d01c192abe6.jpg"
  },
  {
   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
