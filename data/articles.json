@@ -1,5 +1,33 @@
 [
  {
+  "title": "Zbog vjetra zatvorena dionica A1, ceste skliske, moguća poledica",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/zbog-vjetra-zatvorena-dionica-a1-ceste-skliske-moguca-poledica-0-13034420",
+  "date": "2026-11-29T09:27:31+00:00",
+  "summary": "Zbog vjetra vozi se uz zabrane i ograničenja na cestama, uključujući i A1, u prekidu su pojedine trajektne, katamaranske i brodske linije, a zbog niskih temperatura moguća je poledica, posebice na mostovima i nadvožnjacima, izvijestio je u nedjelju ujutro Hrvatski autoklub (HAK).",
+  "image": "https://api.hrt.hr/media/df/33/pxl-110122-91429515-20220417065134.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/df/33/pxl-110122-91429515-20220417065134.webp"
+ },
+ {
+  "title": "Orkanska bura paralizirala Jadran, Pag odsječen od kopna: Temperature opasno blizu minusa",
+  "link": "https://net.hr/danas/vijesti/orkanska-bura-paralizirala-jadran-pag-odsjecen-od-kopna-779f95d2-ebce-11f1-96ed-9600040c8f8e",
+  "date": "2026-11-29T09:18:57+00:00",
+  "summary": "Na snazi je crveno upozorenje zbog udara bure do 160 kilometara na sat",
+  "image": "https://net.hr/media/2026/11/29/1644256/H-08e85cd2-4634-46e4-950e-a5bd940f29a6-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://net.hr/",
+  "face": null,
+  "face_img": "https://net.hr/media/2026/11/29/1644256/H-08e85cd2-4634-46e4-950e-a5bd940f29a6-1200.webp"
+ },
+ {
   "title": "Upravljao automobilom kojem je isteklo važenje prometne dozvole i police osiguranja",
   "link": "https://zadarska-policija.gov.hr/vijesti/upravljao-automobilom-kojem-je-isteklo-vazenje-prometne-dozvole-i-police-osiguranja-18924/18924",
   "date": "2026-11-29T09:15:53.028475+00:00",
@@ -72,19 +100,19 @@
   "link": "https://ezadar.net.hr/galerije/3592850/prva-subota-adventa-u-zadru-cambi-i-gustafi-zabavili-zadrane/",
   "date": "2026-11-29T08:46:26+00:00",
   "summary": "Temperature se spuštaju, Advent u Zadru se diže!",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/34-gustafi-bozicni-gramofon-28-11-2026-foto-bojan-bogdanic-b9e0c7f45699dffa20db3617-1052x696.jpg",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/07-cambi-advent-u-zadru-28-11-2026-foto-matija-lipar-6e80c172d2ae7075bf42888b-1052x696.jpg",
   "source": "eZadar",
   "topics": [
    "Zadar"
   ],
   "source_url": "https://ezadar.net.hr/",
   "face": [
-   39.2,
-   58.6,
-   48.6,
-   56.1
+   18.9,
+   47.8,
+   39.5,
+   50.7
   ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/34-gustafi-bozicni-gramofon-28-11-2026-foto-bojan-bogdanic-b9e0c7f45699dffa20db3617-1052x696.jpg"
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/07-cambi-advent-u-zadru-28-11-2026-foto-matija-lipar-6e80c172d2ae7075bf42888b-1052x696.jpg"
  },
  {
   "title": "Pag odsječen od kopna, vjetar zatvorio A1 između Svetog Roka i Posedarja i dio magistrale prema Karlobagu",
@@ -511,7 +539,7 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/zatvoreni-a1-paski-most-i-brojne-drzavne-ceste-ocekuju-se-i-veliki-problemi-zbog-snijega-15769884",
   "date": "2026-11-29T06:38:00+00:00",
   "summary": "Zbog jakog vjetra za sav promet zatvoreni su autocesta A1 između čvorova Sveti Rok i Posedarje, Jadranska magistrala između Karlobaga i Svete Marije Magdalene, državna cesta DC54 Maslenica – Zaton Obrovački, Paški most te omiška obilaznica, izvijestio je Hrvatski autoklub (HAK). Zbog nepovoljnih vre...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795943677",
+  "image": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795944570",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -520,7 +548,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795943677"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/29/f_40048613_1280.gif?1795944570"
  },
  {
   "title": "Prva adventska nedjelja je neradna: u Zadru i županiji danas radi 16 trgovina, a Benkovac ima čak tri",
@@ -4946,42 +4974,6 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102119-e2a4bb739e5a80bb4b1b83d0-1052x696.jpg"
- },
- {
-  "title": "PRORAČUNSKA SJEDNICA 7. PROSINCA Grad Zadar za iduću godinu predlaže proračun od 252.376.000 eura!",
-  "link": "https://www.antenazadar.hr/clanak/2026/11/proracunska-sjednica-7-prosinca-grad-zadar-za-iducu-godinu-predlaze-proracun-od-252-376-000-eura/",
-  "date": "2026-11-27T05:22:02+00:00",
-  "summary": "Proračunska sjednica na kojoj će vijećnici glasovati o najvažnijem pravnom dokumentu Grada Zadra održat će se 7. prosinca, a na dnevnom su redu čak 23 točke.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/03/GV_27_03_2026-065-scaled.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/03/GV_27_03_2026-065-scaled.jpg"
- },
- {
-  "title": "Leteći odred večeras na Trgu Petra Zoranića, Cambi i Gustafi u subotu, a Ždrelac, Galovac i Rampada jutros bez struje",
-  "link": "https://023.hr/2026/11/leteci-odred-veceras-na-trgu-petra-zoranica-cambi-i-gustafi-u-subotu-a-zdrelac-galovac-i-rampada-jutros-bez-struje/",
-  "date": "2026-11-27T05:10:05+00:00",
-  "summary": "Zbog vjetra jutros ne plovi katamaran na liniji Pula – Zadar – Pula. Brodska ljekarna danas obilazi Ošljak, Zverinac, Sestrunj i Rivanj. Pomorski promet Katamaranska linija Pula – Zadar – Pula zbog vjetra je u prekidu.",
-  "image": "https://023.hr/wp-content/uploads/2024/11/20241130095109_870514.webp",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": [
-   33.1,
-   62.0,
-   26.2,
-   60.9
-  ],
-  "face_img": "https://023.hr/wp-content/uploads/2024/11/20241130095109_870514.webp"
  },
  {
   "title": "U Benkovcu tribina o transgeneracijskom prijenosu ratne traume: Kako sačuvati zdravlje obitelji?",
