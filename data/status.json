@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:15:46.108155+00:00",
+ "updated": "2026-11-29T13:30:58.833195+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -87,12 +87,10 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: Remote end closed connection without response"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
