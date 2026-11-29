@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T06:45:47.452975+00:00",
+ "updated": "2026-11-29T07:01:10.721768+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -196,8 +196,8 @@
   },
   {
    "name": "Telegram",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -217,8 +217,8 @@
   },
   {
    "name": "Dnevnik.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
