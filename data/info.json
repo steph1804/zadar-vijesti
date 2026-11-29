@@ -42,42 +42,6 @@
  ],
  "flights": [
   {
-   "dir": "dolazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-11-29T15:50:00",
-   "est": "2026-11-29T15:50:00",
-   "act": "2026-11-29T15:53:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-11-29T16:20:00",
-   "est": "2026-11-29T16:27:00",
-   "act": "2026-11-29T16:19:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-11-29T23:00:00",
-   "est": "2026-11-29T22:56:00",
-   "act": "2026-11-29T22:54:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
    "dir": "odlazak",
    "flight": "OU4674",
    "airline": "Croatia Airlines",
@@ -112,6 +76,30 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-01T14:55:00",
+   "est": "2026-12-01T14:55:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-01T15:20:00",
+   "est": "2026-12-01T15:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
@@ -137,6 +125,38 @@
    "street": "Rampada",
    "note": "",
    "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Vir",
+   "street": "Biskupljača X",
+   "note": "",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Jasenice",
+   "street": "predjeli Šarlije, Zelenikovac, Vučipolje i centar mjesta",
+   "note": "",
+   "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Olib",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "10:00 - 15:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Vir",
+   "street": "Lučica XXV",
+   "note": "Povremeni prekidi",
+   "time": "12:00 - 14:00",
    "unplanned": false
   }
  ],
@@ -444,7 +464,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-11-29T22:02:23.565491+00:00",
+  "fetched": "2026-11-29T23:03:28.082194+00:00",
   "items": [
    {
     "id": "kvMXSPD5a64",
