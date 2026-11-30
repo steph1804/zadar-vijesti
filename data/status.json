@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:45:49.843560+00:00",
+ "updated": "2026-11-30T20:01:39.151295+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -245,10 +245,12 @@
   },
   {
    "name": "Poslovni dnevnik",
-   "count": 18,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.poslovni.hr/?s=zadar&feed=rss2: HTTP Error 502: Bad Gateway"
+   ]
   },
   {
    "name": "Sportklub",
