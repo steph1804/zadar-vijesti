@@ -5,12 +5,6 @@
    "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-01122026",
    "date": "2026-11-30T17:07:00+00:00",
    "summary": "Red plovidbe u utorak 01.12."
-  },
-  {
-   "title": "Linije u prekidu, 30.11.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-30112026",
-   "date": "2026-11-29T09:24:00+00:00",
-   "summary": "Red plovidbe za ponedjeljak,30.11."
   }
  ],
  "buses": [
@@ -42,42 +36,6 @@
  ],
  "flights": [
   {
-   "dir": "odlazak",
-   "flight": "OU4674",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-11-30T06:30:00",
-   "est": "2026-11-30T06:30:00",
-   "act": "2026-11-30T06:17:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU4675",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-11-30T15:10:00",
-   "est": "2026-11-30T14:54:00",
-   "act": "2026-11-30T14:53:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-11-30T15:40:00",
-   "est": "2026-11-30T15:40:00",
-   "act": "2026-11-30T15:26:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
    "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
@@ -100,33 +58,33 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-02T15:50:00",
+   "est": "2026-12-02T15:50:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-02T16:20:00",
+   "est": "2026-12-02T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "30.11.2026",
-   "place": "Vir",
-   "street": "Lučica XXXV",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "30.11.2026",
-   "place": "Vir",
-   "street": "Luka XVII",
-   "note": "Povremeni prekidi",
-   "time": "12:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "30.11.2026",
-   "place": "Zadar",
-   "street": "Rampada",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
   {
    "day": "01.12.2026",
    "place": "Vir",
@@ -157,6 +115,38 @@
    "street": "Lučica XXV",
    "note": "Povremeni prekidi",
    "time": "12:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Privlaka",
+   "street": "Put Bilotinjaka",
+   "note": "",
+   "time": "08:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Posedarje",
+   "street": "Nikice Gundić, Braće Dežmalj sa okolinim ulicama i istočni dio mjesta oko Jadranske magistrale",
+   "note": "",
+   "time": "09:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Visočane",
+   "street": "predio Perići",
+   "note": "",
+   "time": "08:00 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Prkos",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "08:30 - 13:30",
    "unplanned": false
   }
  ],
@@ -471,7 +461,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-11-30T22:01:44.555141+00:00",
+  "fetched": "2026-11-30T23:02:36.359809+00:00",
   "items": [
    {
     "id": "CBMtmW1SZVo",
