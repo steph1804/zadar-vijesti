@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:01:27.916317+00:00",
+ "updated": "2026-11-30T14:15:49.294070+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -66,17 +66,19 @@
   },
   {
    "name": "SC Višnjik",
-   "count": 7,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -159,8 +161,8 @@
   },
   {
    "name": "Jutarnji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
