@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:45:50.112816+00:00",
+ "updated": "2026-11-30T18:01:18.330120+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,19 +73,19 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
-  },
-  {
-   "name": "Grad Zadar",
    "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
+  },
+  {
+   "name": "Grad Zadar",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://www.grad-zadar.hr/rss/vijesti-s-pocetne-stranice-0.xml: The read operation timed out"
+   ]
   },
   {
    "name": "Zadarska županija",
