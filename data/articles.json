@@ -1,5 +1,31 @@
 [
  {
+  "title": "Rezultati pojačanih aktivnosti u prometu tijekom vikenda",
+  "link": "https://zadarska-policija.gov.hr/vijesti/rezultati-pojacanih-aktivnosti-u-prometu-tijekom-vikenda-18928/18928",
+  "date": "2026-11-30T13:15:45.919447+00:00",
+  "summary": "Policija utvrdila 111 prekršaja, a iz prometa isključila 24 vozača i 4 vozila",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
+ },
+ {
+  "title": "Pet aviona sa srpskim oznakama nadlijetalo zadarsko područje: Zašto?",
+  "link": "https://www.tportal.hr/vijesti/clanak/pet-zrakoplova-sa-srpskim-oznakama-nadlijetalo-zadarsko-podrucje-zasto-20261130",
+  "date": "2026-11-30T13:03:00+00:00",
+  "summary": "Pet zrakoplova registriranih u Srbiji nadlijetalo je 20. studenoga zadarsko područje gotovo ravnim, paralelnim putanjama. Na letove prikazane na platformi Flightradar24 upozorio je čitatelj portala 057.info kojeg je zanimalo je li se iz zraka snimalo i tko je letove odobrio.",
+  "image": "https://www.tportal.hr/media/thumbnail/500x300/2835298.png?cropId=0",
+  "source": "tportal",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.tportal.hr/",
+  "face": null,
+  "face_img": "https://www.tportal.hr/media/thumbnail/500x300/2835298.png?cropId=0"
+ },
+ {
   "title": "Deset novih stabala bijelog duda za zeleniji Sv. Filip i Jakov",
   "link": "https://bnm-portal.com/deset-novih-stabala-bijelog-duda-za-zeleniji-sv-filip-i-jakov/",
   "date": "2026-11-30T13:00:49+00:00",
@@ -5025,26 +5051,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/11398608.jpg"
  },
  {
-  "title": "Obnovljena Škabrnja puna djece i novih projekata – čeka se na uređenje sportsko-rekreacijskog centra i hostela",
-  "link": "https://ezadar.net.hr/info/3592621/obnovljena-skabrnja-puna-djece-i-novih-projekata-ceka-se-na-uredenje-sportsko-rekreacijskog-centra-i-hostela/",
-  "date": "2026-11-27T18:33:08+00:00",
-  "summary": "Puna djece, novih obitelji i razvojnih planova – Škabrnja ima razloga gledati prema budućnosti. A uskoro bi mogla postati i odredište organiziranih školskih posjeta iz cijele Hrvatske. Škabrnja će biti",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000343148-69301817748e9c9bf7f56fbc-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   27.8,
-   44.1,
-   8.7,
-   73.5
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000343148-69301817748e9c9bf7f56fbc-1052x696.jpg"
- },
- {
   "title": "Plenković i Medved najavili: Škabrnja ulazi u program organiziranih posjeta učenika osmih razreda",
   "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4635-plenkovic-i-medved-najavili-skabrnja-ulazi-u-program-organiziranih-posjeta-ucenika-osmih-razreda",
   "date": "2026-11-27T18:21:14+00:00",
@@ -5085,6 +5091,23 @@
    56.5
   ],
   "face_img": "https://visnjik.hr/wp-content/uploads/2026/11/baskin-inkluzivna-kosarka-mali-princ-27-11-2026-20.jpg"
+ },
+ {
+  "title": "Zadarska županija u deset godina: gotovo 38 posto više zaposlenih, nezaposlenost pala za 62 posto",
+  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4633-zadarska-zupanija-u-deset-godina-gotovo-38-posto-vise-osiguranika,-nezaposlenost-pala-za-62-posto",
+  "date": "2026-11-27T12:30:53+00:00",
+  "summary": "Zadarska županija nastavlja bilježiti snažan godišnji rast broja zaposlenih osoba, uz istodobno značajno smanjenje nezaposlenosti.",
+  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/8856ce8049f74736b2ba8519cb79868e_M.jpg",
+  "source": "Zadarska županija",
+  "source_topic": "Županija",
+  "topics": [
+   "Zadar",
+   "Županija",
+   "Otoci"
+  ],
+  "source_url": "https://www.zadarska-zupanija.hr/",
+  "face": null,
+  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/8856ce8049f74736b2ba8519cb79868e_M.jpg"
  },
  {
   "title": "Počinju radovi na sustavu oborinske odvodnje uz Zatvoreno plivalište",
@@ -5173,6 +5196,28 @@
   "source_url": "https://liburnija-zadar.hr/novosti/",
   "face": null,
   "face_img": "https://liburnija-zadar.hr/wp-content/uploads/2026/11/OBAVIJEST_CRVENE_KUCE_RADOVI-729x1030.jpg"
+ },
+ {
+  "title": "Nagrade Premium 2026.: Filip Bach osoba godine u turizmu, posebno priznanje Emiliji Kokić",
+  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4631-nagrade-premium-2026-filip-bach-osoba-godine-u-turizmu,-posebno-priznanje-emiliji-kokic",
+  "date": "2026-11-26T09:02:58+00:00",
+  "summary": "U Providurovoj palači u održana je svečana dodjela nagrada Premium, kojima Zadarska županija nagrađuje inovativnost, kreativnost i izvrsnost u turizmu.",
+  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/01c99071177f9490add873408b5cd026_M.jpg",
+  "source": "Zadarska županija",
+  "source_topic": "Županija",
+  "topics": [
+   "Zadar",
+   "Županija",
+   "Otoci"
+  ],
+  "source_url": "https://www.zadarska-zupanija.hr/",
+  "face": [
+   21.4,
+   38.7,
+   20.5,
+   86.0
+  ],
+  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/01c99071177f9490add873408b5cd026_M.jpg"
  },
  {
   "title": "Na Školjiću posađeno deset mladih stabala crnike",
