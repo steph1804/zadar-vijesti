@@ -1,5 +1,60 @@
 [
  {
+  "title": "Upravljao automobilom prije položenog vozačkog ispita",
+  "link": "https://zadarska-policija.gov.hr/vijesti/upravljao-automobilom-prije-polozenog-vozackog-ispita-18931/18931",
+  "date": "2026-11-30T15:01:20.005009+00:00",
+  "summary": "Zbog počinjenih prekršaja 31-godišnjak je sankcioniran novčanom kaznom te je isključen iz prometa",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg"
+ },
+ {
+  "title": "Akcija darivanja krvi u Policijskoj upravi zadarskoj",
+  "link": "https://zadarska-policija.gov.hr/vijesti/akcija-darivanja-krvi-u-policijskoj-upravi-zadarskoj-18929/18929",
+  "date": "2026-11-30T15:01:20.005009+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DDK/ddk30.11.-1.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DDK/ddk30.11.-1.jpg"
+ },
+ {
+  "title": "Pet zrakoplova iz Srbije kružilo iznad Zadra, oglasio se MORH: 'Nismo nadležni'",
+  "link": "https://net.hr/danas/vijesti/pet-zrakoplova-iz-srbije-kruzilo-iznad-zadra-oglasio-se-morh-8017bcbc-eccb-11f1-96ed-9600040c8f8e",
+  "date": "2026-11-30T14:48:12+00:00",
+  "summary": "Iznad zadarskog područja istodobno zabilježeno čak pet zrakoplova s registracijskim oznakama koje počinju slovima YU, a koje se koriste za letjelice registrirane u Srbiji",
+  "image": "https://net.hr/media/2026/11/30/1645136/H-71dddcdb-64ee-40a4-8458-57a613cbe8ca-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": null,
+  "face_img": "https://net.hr/media/2026/11/30/1645136/H-71dddcdb-64ee-40a4-8458-57a613cbe8ca-1200.webp"
+ },
+ {
+  "title": "Županijski azil napokon dobiva prijeko potreban hlad: ‘Zelenije sklonište, sretnije njuškice’",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/zupanijski-azil-napokon-dobiva-prijeko-potreban-hlad-zelenije-skloniste-sretnije-njuskice/",
+  "date": "2026-11-30T14:35:43+00:00",
+  "summary": "Više od pola godine nakon otvorenja, počela je sadnja stabala u Skloništu za napuštene i izgubljene životinje Zadarske županije. Nedostatak hlada problem je na koji se upozoravalo još od početka rada skloništa, a čije se rješavanje odgađalo zbog visokih temperatura i nepovoljnih uvjeta za sadnju.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/ipiccy_image-54.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/ipiccy_image-54.jpg"
+ },
+ {
   "title": "Zadar polovičan u Dubrovniku: Mlađi slavili, stariji poraženi",
   "link": "https://ezadar.net.hr/sport/3592964/zadar-polovican-u-dubrovniku-mladi-slavili-stariji-porazeni/",
   "date": "2026-11-30T14:13:09+00:00",
@@ -24,14 +79,14 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/zrakoplovi-iz-srbije-letjeli-neobicnim-putanjama-iznad-zadarskog-podrucja-morh-nismo-nadlezni-15770300",
   "date": "2026-11-30T14:11:00+00:00",
   "summary": "Neobične putanje nekoliko zrakoplova registriranih u Srbiji, koji su 20. studenoga nadlijetali zadarsko područje, privukle su pozornost jednog čitatelja portala 057info i otvorile niz pitanja o svrsi njihovih letova. Prema podacima platforme Flightradar24, iznad ovog područja zabilježeno je čak pet...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796049917",
+  "image": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796049963",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796049917"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796049963"
  },
  {
   "title": "Od male kutije akrilnih boja do prve samostalne izložbe: Erna Pejković predstavlja “Šarenilo duše”",
@@ -4973,71 +5028,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/10/dogadaj-738452.avif"
- },
- {
-  "title": "Škabrnja ulazi u program školskih posjeta po uzoru na Vukovar, dolazit će učenici osmih razreda iz cijele Hrvatske",
-  "link": "https://023.hr/2026/11/skabrnja-ulazi-u-program-skolskih-posjeta-po-uzoru-na-vukovar-dolazit-ce-ucenici-osmih-razreda-iz-cijele-hrvatske/",
-  "date": "2026-11-28T04:51:59+00:00",
-  "summary": "Predsjednik Vlade Andrej Plenković u petak je s ministrima posjetio Škabrnju povodom 35. obljetnice stradanja u Domovinskom ratu. Osim počasti žrtvama, razgovaralo se o dolasku učenika i o razvoju mjesta i županije. Predsjednika Vlade u Škabrnji su pratili potpredsjednici Vlade Tomo Medved i Davor Božinović.",
-  "image": "https://023.hr/wp-content/uploads/2026/11/20261128055052_889731.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/11/20261128055052_889731.avif"
- },
- {
-  "title": "Hrvatski košarkaši nakon 13 godina idu na Svjetsko prvenstvo, u Poljskoj su igrali i Zadrani Dominik Mavra i Niko Šare",
-  "link": "https://023.hr/2026/11/hrvatski-kosarkasi-nakon-13-godina-idu-na-svjetsko-prvenstvo-u-poljskoj-su-igrali-i-zadrani-dominik-mavra-i-niko-sare/",
-  "date": "2026-11-28T04:45:27+00:00",
-  "summary": "Hrvatska je u Gliwicama pobijedila Poljsku 80:69 i tri kola prije kraja kvalifikacija osigurala nastup u Kataru. Prvi put od 2014. igrat će na svjetskoj smotri.",
-  "image": "https://023.hr/wp-content/uploads/2026/11/20261128060959_309857.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/11/20261128060959_309857.avif"
- },
- {
-  "title": "Bura ne popušta ni u nedjelju, a sredinom tjedna jutarnja temperatura u Zadru pada ispod nule",
-  "link": "https://023.hr/2026/11/bura-ne-popusta-ni-u-nedjelju-a-sredinom-tjedna-jutarnja-temperatura-u-zadru-pada-ispod-nule/",
-  "date": "2026-11-28T03:45:20+00:00",
-  "summary": "Vikend donosi puno sunca, ali i vjetar koji će se dobro osjetiti na otvorenom. Pravo zahlađenje stiže tek za nekoliko dana. Subota u Zadru počinje uz oblake i oko 7°C.",
-  "image": "https://023.hr/wp-content/uploads/2026/03/20260304075812_824209.webp",
-  "source": "023 portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/03/20260304075812_824209.webp"
- },
- {
-  "title": "Od Škabrnje do zadarske bolnice: Donosimo pregled najvažnijih vijesti koje su obilježile petak",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/od-skabrnje-do-zadarske-bolnice-donosimo-pregled-najvaznijih-vijesti-koje-su-obiljezile-petak/",
-  "date": "2026-11-27T20:30:24+00:00",
-  "summary": "Donosimo pregled dana i najvažnijih događaja iz Zadra i Zadarske županije: Plenković u Škabrnji odao počast žrtvama, Medved najavio dolaske učenika osmih razreda Predsjednik Vlade Andrej Plenković boravio je u petak u Škabrnji, gdje je odao počast žrtvama Domovinskog rata i obišao novouređeni memorijalni prostor i…",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/Rezultat-analize-1.png",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   54.5,
-   75.1,
-   24.4,
-   30.8
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/Rezultat-analize-1.png"
  },
  {
   "title": "Košarka bez prepreka: Sport koji spaja i uključuje",
