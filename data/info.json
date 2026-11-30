@@ -96,7 +96,64 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "30.11.2026",
+   "place": "Vir",
+   "street": "Lučica XXXV",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "30.11.2026",
+   "place": "Vir",
+   "street": "Luka XVII",
+   "note": "Povremeni prekidi",
+   "time": "12:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "30.11.2026",
+   "place": "Zadar",
+   "street": "Rampada",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Vir",
+   "street": "Biskupljača X",
+   "note": "",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Jasenice",
+   "street": "predjeli Šarlije, Zelenikovac, Vučipolje i centar mjesta",
+   "note": "",
+   "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Olib",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "10:00 - 15:00",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Vir",
+   "street": "Lučica XXV",
+   "note": "Povremeni prekidi",
+   "time": "12:00 - 14:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-11-30",
