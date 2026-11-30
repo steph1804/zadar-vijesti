@@ -183,6 +183,13 @@
  "reddit": null,
  "retro": [
   {
+   "title": "Gastronomija Antonija Papadopolija: Recepti zadarskog glumca koji je obožavao dobru hranu",
+   "link": "https://www.retrozadar.com/posts/gastronomija-antonija-papadopolija",
+   "date": "2026-11-26T12:29:00.000Z",
+   "summary": "Gastronomia sperimentale donosi nam mali uvid u gastronomski svijet 19. stoljeća. Predstavlja i jednu od najosebujnijih ličnosti zadarskog javnog života...",
+   "image": "https://cdn.sanity.io/images/3gt4ox59/production/5e8ed394190fe125ca9c8989cdff3b145797e52a-753x546.jpg?w=480&h=300&fit=crop&auto=format"
+  },
+  {
    "title": "2. studenoga 1943.: Zadar u zapisima nakon bombardiranja",
    "link": "https://www.retrozadar.com/posts/2-studenoga-1943-zadar-u-zapisima-nakon-bombardiranja",
    "date": "2026-11-02T21:27:00.000Z",
@@ -458,7 +465,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-11-30T08:01:38.724142+00:00",
+  "fetched": "2026-11-30T09:03:41.939514+00:00",
   "items": [
    {
     "id": "kvMXSPD5a64",
