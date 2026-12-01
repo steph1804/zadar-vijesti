@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:31:17.941343+00:00",
+ "updated": "2026-12-01T11:45:44.277290+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -152,13 +152,10 @@
   },
   {
    "name": "Index.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.index.hr/rss: HTTP Error 503: Service Unavailable",
-    "https://www.index.hr/rss/vijesti: HTTP Error 503: Service Unavailable"
-   ]
+   "errors": []
   },
   {
    "name": "Jutarnji list",
@@ -239,7 +236,7 @@
   },
   {
    "name": "Dalmacija Danas",
-   "count": 11,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
