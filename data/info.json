@@ -87,11 +87,11 @@
  "power": [
   {
    "day": "01.12.2026",
-   "place": "Vir",
-   "street": "Biskupljača X",
-   "note": "",
-   "time": "08:00 - 12:00",
-   "unplanned": false
+   "place": "Popovići",
+   "street": "",
+   "note": "predjeli Krč i Čirjaci",
+   "time": "12:00 - 14:00",
+   "unplanned": true
   },
   {
    "day": "01.12.2026",
@@ -99,6 +99,14 @@
    "street": "predjeli Šarlije, Zelenikovac, Vučipolje i centar mjesta",
    "note": "",
    "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "01.12.2026",
+   "place": "Vir",
+   "street": "Biskupljača X",
+   "note": "",
+   "time": "08:00 - 12:00",
    "unplanned": false
   },
   {
