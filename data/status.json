@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:31:00.033127+00:00",
+ "updated": "2026-12-01T18:45:53.520855+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -31,7 +31,7 @@
   },
   {
    "name": "eZadar",
-   "count": 21,
+   "count": 20,
    "ok": true,
    "feed": null,
    "errors": []
@@ -205,7 +205,7 @@
    "ok": false,
    "feed": "https://www.novilist.hr/feed/",
    "errors": [
-    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 229, column 44"
+    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 298, column 44"
    ]
   },
   {
