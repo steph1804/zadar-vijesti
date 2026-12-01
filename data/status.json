@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:45:44.706393+00:00",
+ "updated": "2026-12-01T20:01:14.442618+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Znet",
-   "count": 9,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -168,8 +166,8 @@
   },
   {
    "name": "Večernji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -205,10 +203,8 @@
    "name": "Novi list",
    "count": 0,
    "ok": false,
-   "feed": "https://www.novilist.hr/feed/",
-   "errors": [
-    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 414, column 44"
-   ]
+   "feed": null,
+   "errors": []
   },
   {
    "name": "HRT",
