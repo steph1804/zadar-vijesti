@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:15:50.811532+00:00",
+ "updated": "2026-12-01T21:31:00.681626+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -119,12 +119,10 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 7,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.bolnica-zadar.hr/feed/: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
@@ -191,8 +189,8 @@
   },
   {
    "name": "Net.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
