@@ -103,14 +103,6 @@
   },
   {
    "day": "01.12.2026",
-   "place": "Olib",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "10:00 - 15:00",
-   "unplanned": false
-  },
-  {
-   "day": "01.12.2026",
    "place": "Vir",
    "street": "Lučica XXV",
    "note": "Povremeni prekidi",
@@ -152,6 +144,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-01",
+   "text": "Obavještavaju se potrošači da je analizom uzoraka vode od strane Vodovoda d.o.o. Zadar   utvrđeno  da je voda u potpunosti zdravstveno ispravna ,  te   nema više znakova      zamućenosti,    stoga obavijest od 13. studenog 2026. godine prestaje važiti."
+  },
+  {
    "day": "2026-11-30",
    "text": "Zbog hitne intervencije zbog puknuća cijevi, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:  - Braće Miroslava i Janka Perice, između Puta Kotlara i kućnog broja 10 (trafika)  - Vlatka Mačeka, između Šestanskog Prolaza i Puta Kotlara  - Tita Strozzija  - Vanje Radauša  - Nikole Jerolimova  - Galovačka  Poteškoće u vodoopskrbi moguće su i u okolnim ulicama  Ekipe Vodovoda nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo do 15:00 sati."
   },
@@ -170,10 +166,6 @@
   {
    "day": "2026-11-25",
    "text": "Srijeda, 25. 11. 2026.  Zbog hitne intervencije zbog puknuća cijevi, opskrba vodom trenutno je obustavljena u gradu Zadru, predio Poluotok.   Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom večernjih sati.  Cisterna sa vodom za ljudsku potrošnju postavljena je između stare Tehničke Škole i Trga Pet Bunara (adventa)  Molimo stanovnike za strpljenje i razumijevanje."
-  },
-  {
-   "day": "2026-11-24",
-   "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru, predio Poluotok.   Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom večernjih sati.  Molimo stanovnike za strpljenje i razumijevanje."
   }
  ],
  "reddit": null,
