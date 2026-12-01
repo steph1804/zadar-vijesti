@@ -127,10 +127,10 @@
   },
   {
    "day": "02.12.2026",
-   "place": "Olib",
-   "street": "cijelo mjesto",
+   "place": "Tribanj",
+   "street": "predjeli Kozjača, Klačina, Šibuljine i Kopovine",
    "note": "",
-   "time": "10:00 - 15:00",
+   "time": "08:30 - 13:30",
    "unplanned": false
   },
   {
@@ -139,6 +139,14 @@
    "street": "Nikice Gundić, Braće Dežmalj sa okolinim ulicama i istočni dio mjesta oko Jadranske magistrale",
    "note": "",
    "time": "09:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Olib",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "10:00 - 15:00",
    "unplanned": false
   },
   {
