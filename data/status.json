@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:15:50.679319+00:00",
+ "updated": "2026-12-01T08:31:01.515848+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -31,7 +31,7 @@
   },
   {
    "name": "eZadar",
-   "count": 21,
+   "count": 22,
    "ok": true,
    "feed": null,
    "errors": []
@@ -45,7 +45,7 @@
   },
   {
    "name": "023 portal",
-   "count": 6,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -96,7 +96,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 11,
+   "count": 12,
    "ok": true,
    "feed": null,
    "errors": []
@@ -119,7 +119,7 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 8,
+   "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
@@ -154,8 +154,8 @@
   },
   {
    "name": "Index.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
