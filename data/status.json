@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:45:53.520855+00:00",
+ "updated": "2026-12-01T19:01:17.666366+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -94,7 +94,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 10,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -205,13 +205,13 @@
    "ok": false,
    "feed": "https://www.novilist.hr/feed/",
    "errors": [
-    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 298, column 44"
+    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 324, column 44"
    ]
   },
   {
    "name": "HRT",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
