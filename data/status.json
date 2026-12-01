@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:45:53.750044+00:00",
+ "updated": "2026-12-01T18:01:26.096676+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 8,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -24,7 +24,7 @@
   },
   {
    "name": "Znet",
-   "count": 8,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -257,7 +257,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 3,
+   "count": 4,
    "ok": true,
    "feed": null,
    "errors": []
