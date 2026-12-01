@@ -119,6 +119,22 @@
   },
   {
    "day": "02.12.2026",
+   "place": "Prkos",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
+   "place": "Olib",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "10:00 - 15:00",
+   "unplanned": false
+  },
+  {
+   "day": "02.12.2026",
    "place": "Posedarje",
    "street": "Nikice Gundić, Braće Dežmalj sa okolinim ulicama i istočni dio mjesta oko Jadranske magistrale",
    "note": "",
@@ -131,14 +147,6 @@
    "street": "predio Perići",
    "note": "",
    "time": "08:00 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Prkos",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "08:30 - 13:30",
    "unplanned": false
   }
  ],
@@ -453,7 +461,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-01T07:03:30.530480+00:00",
+  "fetched": "2026-12-01T08:03:27.130014+00:00",
   "items": [
    {
     "id": "CBMtmW1SZVo",
