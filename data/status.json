@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:31:01.687100+00:00",
+ "updated": "2026-12-02T06:45:48.227371+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -31,7 +31,7 @@
   },
   {
    "name": "eZadar",
-   "count": 20,
+   "count": 21,
    "ok": true,
    "feed": null,
    "errors": []
@@ -66,10 +66,12 @@
   },
   {
    "name": "SC Višnjik",
-   "count": 6,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://visnjik.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Naši školji",
@@ -145,10 +147,12 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Index.hr",
