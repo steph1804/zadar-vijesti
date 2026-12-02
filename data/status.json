@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:45:48.227371+00:00",
+ "updated": "2026-12-02T07:01:19.210551+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 10,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -45,7 +45,7 @@
   },
   {
    "name": "023 portal",
-   "count": 8,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
@@ -66,19 +66,19 @@
   },
   {
    "name": "SC Višnjik",
+   "count": 6,
+   "ok": true,
+   "feed": null,
+   "errors": []
+  },
+  {
+   "name": "Naši školji",
    "count": 0,
    "ok": false,
    "feed": null,
    "errors": [
-    "https://visnjik.hr/feed/: <urlopen error timed out>"
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
    ]
-  },
-  {
-   "name": "Naši školji",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -147,12 +147,10 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Index.hr",
@@ -170,7 +168,7 @@
   },
   {
    "name": "Večernji list",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
@@ -240,7 +238,7 @@
   },
   {
    "name": "Dalmacija Danas",
-   "count": 11,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
