@@ -339,7 +339,7 @@
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/objavljeni-detalji-vozac-koji-je-pokusao-pregaziti-policajca-prevozio-je-drogu-tereti-ga-se-i-za-pokusaj-ubojstva-15771067",
   "date": "2026-12-02T18:31:00+00:00",
   "summary": "Zbog kaznenog djela teškog ubojstva u pokušaju, nastavlja se kriminalističko istraživanje i provođenje dokaznih radnji protiv muškarca koji je u srijedu u Poličniku prevozio drogu te automobilom pokušao pregaziti policajca, priopćeno je iz zadarske policije. Prve fotografije s mjesta strašnog incide...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064481_1280.jpg?1796251083",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064481_1280.jpg?1796252017",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -352,7 +352,7 @@
    49.1,
    76.0
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064481_1280.jpg?1796251083"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_40064481_1280.jpg?1796252017"
  },
  {
   "title": "Erlić u Zagrebu predstavio zadarski model razvoja: ‘Kad imaš zdravu bazu za građane, onda i turisti rado dolaze’",
@@ -524,20 +524,6 @@
   "source_url": "https://www.znet.hr/",
   "face": null,
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/5904efb920b46f92d82ad6e67c3d77eb_XL-1000x600.jpg"
- },
- {
-  "title": "Poličnik: Informacija o događaju - nadopuna informacije",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policnik-informacija-o-dogadjaju-nadopuna-informacije/18939",
-  "date": "2026-12-02T17:31:05.507289+00:00",
-  "summary": "Dosadašnjim postupanjem potvrđena je sumnja na prijevoz droge u vozilu",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
  },
  {
   "title": "25-godišnjak osumnjičen za pokušaj teškog ubojstva policajca u Poličniku: Prevozio je drogu, policija ga upucala u glavu",
@@ -1924,6 +1910,46 @@
   "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/1c8af348024f5d6c84703ef3d1a3c4e4_M.jpg"
  },
  {
+  "title": "Poličnik: Informacija o događaju - nadopuna informacije",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policnik-informacija-o-dogadjaju-nadopuna-informacije/18939",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "Dosadašnjim postupanjem potvrđena je sumnja na prijevoz droge u vozilu",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Vozač prekoračio dopuštenu brzinu u naseljenom mjestu",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-prekoracio-dopustenu-brzinu-u-naseljenom-mjestu-18938/18938",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "Na mjestu na kojem je brzina ograničena na 50 km/h, vozač je upravljao brzinom od 115 km/h",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 2. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18937/18937",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
+ },
+ {
   "title": "Više od 16 tisuća PAPA uzoraka godišnje: OB Zadar uvodi novu tehnologiju za PAPA testove!",
   "link": "https://ezadar.net.hr/info/3593177/vise-od-16-tisuca-papa-uzoraka-godisnje-ob-zadar-uvodi-novu-tehnologiju-za-papa-testove/",
   "date": "2026-12-02T10:59:00+00:00",
@@ -2385,32 +2411,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261202090428_826272-scaled.avif"
- },
- {
-  "title": "Vozač prekoračio dopuštenu brzinu u naseljenom mjestu",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-prekoracio-dopustenu-brzinu-u-naseljenom-mjestu-18938/18938",
-  "date": "2026-12-02T08:01:16.239819+00:00",
-  "summary": "Na mjestu na kojem je brzina ograničena na 50 km/h, vozač je upravljao brzinom od 115 km/h",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 2. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18937/18937",
-  "date": "2026-12-02T08:01:16.239819+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
  },
  {
   "title": "Zadrane čekaju brojne novosti: 23.000 eura potpore za otočane, adventski vlakić i još 120 stabala",

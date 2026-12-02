@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-02T15:50:00",
-   "est": "2026-12-02T15:43:00",
-   "act": "2026-12-02T15:31:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-02T16:20:00",
-   "est": "2026-12-02T16:20:00",
-   "act": "2026-12-02T16:00:00",
-   "status": "Departed",
-   "gate": "07"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -94,57 +70,45 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-04T06:30:00",
+   "est": "2026-12-04T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-04T15:10:00",
+   "est": "2026-12-04T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-04T15:40:00",
+   "est": "2026-12-04T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "02.12.2026",
-   "place": "Privlaka",
-   "street": "Put Bilotinjaka",
-   "note": "",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Prkos",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "08:30 - 13:30",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Tribanj",
-   "street": "predjeli Kozjača, Klačina, Šibuljine i Kopovine",
-   "note": "",
-   "time": "08:30 - 13:30",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Posedarje",
-   "street": "Nikice Gundić, Braće Dežmalj sa okolinim ulicama i istočni dio mjesta oko Jadranske magistrale",
-   "note": "",
-   "time": "09:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Olib",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "10:00 - 15:00",
-   "unplanned": false
-  },
-  {
-   "day": "02.12.2026",
-   "place": "Visočane",
-   "street": "predio Perići",
-   "note": "",
-   "time": "08:00 - 10:00",
-   "unplanned": false
-  },
   {
    "day": "03.12.2026",
    "place": "Tinj",
@@ -207,6 +171,38 @@
    "street": "Smratina 10",
    "note": "Povremeni prekidi",
    "time": "10:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Vir",
+   "street": "Put Spavalice",
+   "note": "",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Gornje Raštane",
+   "street": "predjeli Lužine i Tičevo",
+   "note": "",
+   "time": "08:30 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Kožino",
+   "street": "Put sv.Bartula",
+   "note": "",
+   "time": "08:30 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Petrčane Donje",
+   "street": "Punta Radman",
+   "note": "",
+   "time": "12:00 - 14:00",
    "unplanned": false
   }
  ],
@@ -521,7 +517,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-02T22:01:47.833197+00:00",
+  "fetched": "2026-12-02T23:03:35.033425+00:00",
   "items": [
    {
     "id": "sOSatGLHcZQ",
