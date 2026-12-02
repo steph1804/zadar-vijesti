@@ -1,5 +1,31 @@
 [
  {
+  "title": "Vozač prekoračio dopuštenu brzinu u naseljenom mjestu",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-prekoracio-dopustenu-brzinu-u-naseljenom-mjestu-18938/18938",
+  "date": "2026-12-02T08:01:16.239819+00:00",
+  "summary": "Na mjestu na kojem je brzina ograničena na 50 km/h, vozač je upravljao brzinom od 115 km/h",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/brzina%204.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 2. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18937/18937",
+  "date": "2026-12-02T08:01:16.239819+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
+ },
+ {
   "title": "Veliki jubilej zadarske glazbene škole; Svečani koncert povodom 80. obljetnice u subotu u crkvi sv. Nikole",
   "link": "https://023.hr/2026/12/veliki-jubilej-zadarske-glazbene-skole-svecani-koncert-povodom-80-obljetnice-u-subotu-u-crkvi-sv-nikole/",
   "date": "2026-12-02T07:44:46+00:00",
@@ -45,6 +71,27 @@
    59.3
   ],
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/veceri-talijanskog-filma-scaled.jpg"
+ },
+ {
+  "title": "Učenici OŠ Privlaka zaigrali 3 na 3 s košarkašima Zadra – pogledajte fotogaleriju",
+  "link": "https://ezadar.net.hr/sport/3593125/ucenici-os-privlaka-zaigrali-3-na-3-s-kosarkasima-zadra-pogledajte-fotogaleriju/",
+  "date": "2026-12-02T07:31:16+00:00",
+  "summary": "Igrači prve momčadi KK Zadar Ross Williams, Ivan Vučić i kapetan Marko Ramljak posjetili su u utorak Osnovnu školu Privlaka čiji učenici su ih dočekali ovacijama! Nakon razgovora o košarci",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/posjet-2bdd07088120631655cf0e4e-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Županija",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   52.1,
+   57.7,
+   48.4,
+   87.4
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/posjet-2bdd07088120631655cf0e4e-1052x696.jpg"
  },
  {
   "title": "Četiri romana u tri godine, 24 književna i stručna naslova i niz priznanja: Zadarski književnik osvojio još dvije nagrade",
@@ -291,6 +338,20 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12482997.jpg"
  },
  {
+  "title": "Zima stigla u Zadar: Sunčano, ali jutarnje temperature bit će vrlo niske",
+  "link": "https://ezadar.net.hr/info/3593114/zima-stigla-u-zadar-suncano-ali-jutarnje-temperature-bit-ce-vrlo-niske/",
+  "date": "2026-12-02T06:00:00+00:00",
+  "summary": "Zadar u srijedu čeka još jedno hladno jutro, ali dan će biti sunčan. Temperatura će se jedva popeti do 10 stupnjeva Početak prosinca u Zadru je donio osjetno zahlađenje, a",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg"
+ },
+ {
   "title": "Veliki vodič nastupa u novogodišnjoj noći: Nina Badrić u Zadru, Grše u Osijeku, Grašo u Opatiji, Rozga u Splitu",
   "link": "https://www.vecernji.hr/showbiz/veliki-vodic-nastupa-u-novogodisnjoj-noci-nina-badric-u-zadru-grse-u-osijeku-graso-u-opatiji-rozga-u-splitu-2018791",
   "date": "2026-12-02T06:00:00+00:00",
@@ -308,20 +369,6 @@
    43.8
   ],
   "face_img": "https://www.vecernji.hr/media/img/a4/42/0e0af089fe0908ee1235.jpeg"
- },
- {
-  "title": "Zima stigla u Zadar: Sunčano, ali jutarnje temperature bit će vrlo niske",
-  "link": "https://ezadar.net.hr/info/3593114/zima-stigla-u-zadar-suncano-ali-jutarnje-temperature-bit-ce-vrlo-niske/",
-  "date": "2026-12-02T06:00:00+00:00",
-  "summary": "Zadar u srijedu čeka još jedno hladno jutro, ali dan će biti sunčan. Temperatura će se jedva popeti do 10 stupnjeva Početak prosinca u Zadru je donio osjetno zahlađenje, a",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg"
  },
  {
   "title": "Pet zadarskih ulica do 13 sati bez vode, a struje nema u Prkosu, Tribnju, Posedarju i na Olibu",
@@ -4895,56 +4942,6 @@
    62.5
   ],
   "face_img": "https://bnm-portal.com/wp-content/uploads/2026/11/1000343116.jpg"
- },
- {
-  "title": "PREMIJER ŽENSKA LIGA Uvjerljiva pobjeda ŽKK Zadar, poraz Plusica u Šibeniku",
-  "link": "https://sport023.hr/2026/11/30/premijer-zenska-liga-osmo-kolo/",
-  "date": "2026-11-30T09:34:06+00:00",
-  "summary": "U susretu 8. kola Premijer ženske lige košarkašice ŽKK Zadra upisale su uvjerljivu pobjedu protiv Medveščaka rezultatom 99:42. Zadranke su... Objava PREMIJER ŽENSKA LIGA Uvjerljiva pobjeda ŽKK Zadar, poraz Plusica u Šibeniku pojavila se prvi puta na Sport023.",
-  "image": "https://sport023.hr/wp-content/uploads/2026/11/zkk-zadar-medvescak-28-11-26.jpg",
-  "source": "Sport023",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://sport023.hr/",
-  "face": [
-   47.1,
-   57.3,
-   21.3,
-   78.9
-  ],
-  "face_img": "https://sport023.hr/wp-content/uploads/2026/11/zkk-zadar-medvescak-28-11-26.jpg"
- },
- {
-  "title": "“Aktivni zauvijek”- Prosinac u znaku zdravlja i aktivnog starenja",
-  "link": "https://bnm-portal.com/aktivni-zauvijek-prosinac-u-znaku-zdravlja-i-aktivnog-starenja/",
-  "date": "2026-11-30T09:30:27+00:00",
-  "summary": "Gradsko društvo Crvenog križa Biograd na Moru i u prosincu nastavlja s provedbom aktivnosti u sklopu projekta „Aktivni zauvijek“, usmjerenog na očuvanje zdravlja, informiranje i poboljšanje kvalitete života osoba starije životne dobi.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/11/921955344_1176318071403940_1988612972411410915_n.jpg",
-  "source": "BNM portal",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": null,
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/11/921955344_1176318071403940_1988612972411410915_n.jpg"
- },
- {
-  "title": "U tri mjesta rok istječe u ponedjeljak: Zadarska županija objavila prijedloge granica pomorskog dobra",
-  "link": "https://ezadar.net.hr/info/3592873/u-tri-mjesta-rok-istjece-u-ponedjeljak-zadarska-zupanija-objavila-prijedloge-granica-pomorskog-dobra/",
-  "date": "2026-11-30T09:30:00+00:00",
-  "summary": "U Posedarju, Pridragi i Privlaci zainteresirani imaju još samo do ponedjeljka, 30. studenoga, za dostavu primjedbi na prijedloge granica pomorskog dobra. Za Bibinje je javni uvid otvoren nešto dulje, do",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/shutterstock_252398266-002-9145d5f5feffbe7fba76d971-1052x679.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/shutterstock_252398266-002-9145d5f5feffbe7fba76d971-1052x679.jpg"
  },
  {
   "title": "VIDEO / Bivši centar Zadra i Cedevite ušao u povijest NBA-a, za podvig mu je trebala tek 21 minuta",
