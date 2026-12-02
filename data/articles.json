@@ -1,8 +1,58 @@
 [
  {
-  "title": "Grad Zadar kreće u uklanjanje 1.300 tona ruševina, a račun šalje neodgovornim vlasnicima",
+  "title": "Vozač automobilom ozlijedio policajca, policija otvorila vatru",
+  "link": "https://vijesti.hrt.hr/hrvatska/vozac-automobilom-ozlijedio-policajca-policija-otvorila-vatru-13040069",
+  "date": "2026-12-02T13:58:20+00:00",
+  "summary": "Na državnoj cesti na području Poličnika, u srijedu oko 11 sati, vozač automobila sisačkih registarskih oznaka vozilom je ozlijedio policajca čije su kolege zapucale kako bi ga spriječile u bijegu, potvrdila je zadarska policija.",
+  "image": "https://api.hrt.hr/media/d3/da/740x438-policija-natpis4-20251008073635.jpg",
+  "source": "HRT",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://vijesti.hrt.hr/",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/d3/da/740x438-policija-natpis4-20251008073635.jpg"
+ },
+ {
+  "title": "RK ZADAR 1954 U Mocire stiže drugoplasirani Zamet, Nino Jerak poručuje: “Možemo ih pobijediti!”",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/rk-zadar-1954-u-mocire-stize-drugoplasirani-zamet-nino-jerak-porucuje-mozemo-ih-pobijediti/",
+  "date": "2026-12-02T13:57:44+00:00",
+  "summary": "U gradskom rukometnom derbiju mladih momčadi Zadar 1954 i Zadar 2013 nije bilo pobjednika. U zaostaloj utakmici prvog kola 1. HL, kategorija U-17, odigranoj u Mocirama, susjedi su odigrali zanimljiv i neizvjestan susret koji je završio rezultatom (24:24).",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/nino-jerak.jpg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": [
+   3.7,
+   41.7,
+   41.1,
+   56.2
+  ],
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/nino-jerak.jpg"
+ },
+ {
+  "title": "DRAMA KOD POLIČNIKA Pokušao pregaziti policajca kod Zadra, policija zapucala!",
+  "link": "https://023.hr/2026/12/drama-kod-policnila-pokusao-pregaziti-policajca-kod-zadra-policija-zapucala/",
+  "date": "2026-12-02T13:47:43+00:00",
+  "summary": "Danas, 2. prosinca oko 11 sati na državnoj cesti DC-08 na području Poličnika policijski službenici Policijske uprave zadarske postupali su prema vozaču automobila sisačkih registarskih oznaka koji se prethodno oglušio na izdane naredbe i vozilom krenuo prema policijskom službeniku u namjeri da ga pregazi pri čemu je…",
+  "image": "https://023.hr/wp-content/uploads/2024/11/20241108115218_950207-jpg.webp",
+  "source": "023 portal",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://023.hr/",
+  "face": null,
+  "face_img": "https://023.hr/wp-content/uploads/2024/11/20241108115218_950207-jpg.webp"
+ },
+ {
+  "title": "Grad Zadar uklanja 1300 tona ruševina, a račun šalje neodgovornim vlasnicima",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/grad-zadar-krece-u-uklanjanje-1-300-tona-rusevina-a-racun-salje-neodgovornim-vlasnicima-1593572",
-  "date": "2026-12-02T13:42:32+00:00",
+  "date": "2026-12-02T13:42:00+00:00",
   "summary": "Grad Zadar napravio je ključan korak prema rješavanju dugogodišnjeg problema zapuštenih i opasnih objekata. Danas, 2. prosinca, službeno je objavljen javni poziv za odabir izvođača koji će u sljedeće dvije godine biti zadužen za uklanjanje ruševnih kuća i drugih oštećenih objekata koji izravno ugrož...",
   "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/27536913.jpg",
   "source": "Slobodna Dalmacija/Zadar",
@@ -320,7 +370,7 @@
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/policajci-pucali-kako-bi-zaustavili-vozaca-on-autom-pregazio-njihovog-kolegu-15770961",
   "date": "2026-12-02T12:44:00+00:00",
   "summary": "Policijski službenik Policijske uprave zadarske ozlijeđen je u srijedu oko 11 sati na Jadranskoj magistrali na području Poličnika nakon što je na njega naletio automobil sisačkih registarskih oznaka. Policija je potvrdila da su tijekom postupanja policijski službenici uporabili vatreno oružje. Kako...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_34016381_1280.jpg?1796219052",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_34016381_1280.jpg?1796219975",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -328,7 +378,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_34016381_1280.jpg?1796219052"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_34016381_1280.jpg?1796219975"
  },
  {
   "title": "PREKRŠAJNI NALOG Vozač prekoračio dopuštenu brzinu",
@@ -362,6 +412,25 @@
    80.4
   ],
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/OTOK-CUVARA-OLUJA.jpg"
+ },
+ {
+  "title": "“Veliko putovanje kapljice Tiki” druga je ovosezonska premijera u zadarskoj tvornici lutkarskih čarolija",
+  "link": "https://ezadar.net.hr/kultura/3593115/veliko-putovanje-kapljice-tiki-druga-je-ovosezonska-premijera-u-zadarskoj-tvornici-lutkarskih-carolija/",
+  "date": "2026-12-02T12:35:00+00:00",
+  "summary": "“Veliko putovanje kapljice Tiki” druga je ovosezonska premijera u zadarskoj tvornici lutkarskih čarolija. Tekst: Jelena Brkić Redatelj: Lovro Ivanković Idejno rješenje scenografije: Lovro Ivanković Glazba: Tomislav Pehar Kostimograf: Ajdin Hirkić",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/2038e3d3a6516f987cfdf35f62618506-view_article_new.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   33.0,
+   63.0,
+   11.5,
+   34.4
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/2038e3d3a6516f987cfdf35f62618506-view_article_new.jpg"
  },
  {
   "title": "Vozač kod Zadra naletio na policajca, kolege pucale na auto. Sletio je s ceste",
@@ -429,25 +498,6 @@
    88.0
   ],
   "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36132/SIZ_1412.jpg"
- },
- {
-  "title": "“Veliko putovanje kapljice Tiki” druga je ovosezonska premijera u zadarskoj tvornici lutkarskih čarolija",
-  "link": "https://ezadar.net.hr/kultura/3593115/veliko-putovanje-kapljice-tiki-druga-je-ovosezonska-premijera-u-zadarskoj-tvornici-lutkarskih-carolija/",
-  "date": "2026-12-02T12:00:00+00:00",
-  "summary": "“Veliko putovanje kapljice Tiki” druga je ovosezonska premijera u zadarskoj tvornici lutkarskih čarolija. Tekst: Jelena Brkić Redatelj: Lovro Ivanković Idejno rješenje scenografije: Lovro Ivanković Glazba: Tomislav Pehar Kostimograf: Ajdin Hirkić",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/2038e3d3a6516f987cfdf35f62618506-view_article_new.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   33.0,
-   63.0,
-   11.5,
-   34.4
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/2038e3d3a6516f987cfdf35f62618506-view_article_new.jpg"
  },
  {
   "title": "NAJAVA 10. sjednice Županijske skupštine Zadarske županije",
@@ -4879,59 +4929,6 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/12468919.jpg"
- },
- {
-  "title": "Radeta traži ispravak zapisnika: ‘Nasilno su me udaljili iz vijećnice, tražim da se utvrdi tko je izdao nalog’",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/radeta-trazi-ispravak-zapisnika-nasilno-su-me-udaljili-iz-vijecnice-trazim-da-se-utvrdi-tko-je-izdao-nalog/",
-  "date": "2026-11-30T16:29:58+00:00",
-  "summary": "Nezavisni gradski vijećnik Daniel Radeta podnio je službenu primjedbu na zapisnik 15. sjednice Gradskog vijeća Grada Zadra, održane 12. i 13. studenoga, tražeći njegovu ispravku i dopunu zbog, kako navodi, nepotpunog i nepreciznog prikaza događaja koji su prethodili njegovu udaljavanju iz Gradske vijećnice.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/ae8d9f50-5154-42be-80a6-978a7bf39b65.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/ae8d9f50-5154-42be-80a6-978a7bf39b65.jpg"
- },
- {
-  "title": "Laganim priborom na cara. Kad se pametno poslože karte tada padaju velike carske glave",
-  "link": "https://www.novilist.hr/more/laganim-priborom-na-cara-kad-se-pametno-posloze-karte-tada-padaju-velike-carske-glave/",
-  "date": "2026-11-30T16:11:16+00:00",
-  "summary": "S Paga nam se javio Ante Pekas, ribolovac koji u ribolov uvijek odlazi krajnje pripremljen kao da u glavi ima i sonder i sve meteorološke portale. U jednom od svojih posljednjih ribolovnih pohoda je nasukao cara vrijednog pažnje. Objava Laganim priborom na cara.",
-  "image": "https://www.novilist.hr/wp-content/uploads/2026/11/NLR3580-UVODNA.jpg",
-  "source": "Novi list",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://www.novilist.hr/",
-  "face": [
-   0.0,
-   38.2,
-   51.8,
-   73.8
-  ],
-  "face_img": "https://www.novilist.hr/wp-content/uploads/2026/11/NLR3580-UVODNA.jpg"
- },
- {
-  "title": "Policija za vikend zaustavila 761 vozača, utvrđeno je 111 prometnih prekršaja",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/policija-za-vikend-zaustavila-761-vozaca-utvrdeno-je-111-prometnih-prekrsaja/",
-  "date": "2026-11-30T16:01:39+00:00",
-  "summary": "Policija je i proteklog vikenda na zadarskim prometnicama provodila pojačani nadzor prometa, a u akciju je bio uključen maksimalno raspoloživi broj policijskih službenika, kao i svi raspoloživi uređaji i oprema koja se koristi u nadzoru i kontroli prometa: uređaji za utvrđivanje stupnja alkoholiziranosti, uređaji za…",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/10855918.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   11.1,
-   27.7,
-   69.9,
-   75.5
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/10855918.jpg"
  },
  {
   "title": "VIDEO / Bivši centar Zadra i Cedevite ušao u povijest NBA-a, za podvig mu je trebala tek 21 minuta",
