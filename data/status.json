@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:01:20.261192+00:00",
+ "updated": "2026-12-02T11:45:44.710483+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -45,7 +45,7 @@
   },
   {
    "name": "023 portal",
-   "count": 5,
+   "count": 4,
    "ok": true,
    "feed": null,
    "errors": []
@@ -96,7 +96,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 11,
+   "count": 12,
    "ok": true,
    "feed": null,
    "errors": []
@@ -154,7 +154,7 @@
   },
   {
    "name": "Index.hr",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
@@ -224,8 +224,8 @@
   },
   {
    "name": "Morski.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -259,7 +259,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 4,
+   "count": 3,
    "ok": true,
    "feed": null,
    "errors": []
