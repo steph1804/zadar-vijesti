@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:15:53.329075+00:00",
+ "updated": "2026-12-02T12:31:09.569221+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -154,7 +154,7 @@
   },
   {
    "name": "Index.hr",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
