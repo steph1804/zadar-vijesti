@@ -521,8 +521,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-02T16:03:37.865928+00:00",
+  "fetched": "2026-12-02T17:03:33.974861+00:00",
   "items": [
+   {
+    "id": "sOSatGLHcZQ",
+    "title": "Zadarska županija traži studiju utjecaja na okoliš",
+    "channel": "HRT vijesti",
+    "date": "2026-12-02T16:07:49+00:00",
+    "link": "https://www.youtube.com/watch?v=sOSatGLHcZQ",
+    "image": "https://i.ytimg.com/vi/sOSatGLHcZQ/mqdefault.jpg"
+   },
    {
     "id": "gxmwRcrt0Oo",
     "title": "Advent u Zadru ✨️ Grdovići ribari 🎶 Mladen Grdović #dalmacija #zadar #hrvatska #dalmatia #croatia",
@@ -634,14 +642,6 @@
     "date": "2026-11-24T16:18:20+00:00",
     "link": "https://www.youtube.com/watch?v=Iu3bvCfbGMc",
     "image": "https://i.ytimg.com/vi/Iu3bvCfbGMc/mqdefault.jpg"
-   },
-   {
-    "id": "QEiYoqAQNQg",
-    "title": "Šime Erlić povodom Dana grada Zadra:Iza nas je uspješna godina Zadar je Smart City i šampion turizma",
-    "channel": "Portal 023 - Zadar",
-    "date": "2026-11-24T14:17:25+00:00",
-    "link": "https://www.youtube.com/watch?v=QEiYoqAQNQg",
-    "image": "https://i.ytimg.com/vi/QEiYoqAQNQg/mqdefault.jpg"
    }
   ]
  }
