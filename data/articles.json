@@ -1,10 +1,73 @@
 [
  {
+  "title": "Poličnik: Informacija o događaju",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policnik-informacija-o-dogadjaju/18939",
+  "date": "2026-12-02T13:01:24.365648+00:00",
+  "summary": "Na mjestu događaja u tijeku je očevid kojim rukovodi županijski državni odvjetnik u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Drama na Jadranskoj magistrali: Vozač naletio na policajca, odjeknuli hici",
+  "link": "https://n1info.hr/vijesti/drama-na-jadranskoj-magistrali-vozac-naletio-na-policajca-policija-pucala/",
+  "date": "2026-12-02T12:59:25+00:00",
+  "summary": "Jedan policajac iz PU zadarske ozlijeđen je u incidentu koji se u srijedu oko podneva odigrao na Jadranskoj magistrali kod Poličnika.",
+  "image": "https://n1info.hr/media/images/2026/12/2/1796216319_PXL_231025_140631645.width-1200.jpg",
+  "source": "N1",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://n1info.hr/",
+  "face": [
+   17.2,
+   23.3,
+   38.1,
+   41.3
+  ],
+  "face_img": "https://n1info.hr/media/images/2026/12/2/1796216319_PXL_231025_140631645.width-1200.jpg"
+ },
+ {
+  "title": "Drama kod Zadra: Policajci pucali kako bi zaustavili vozača, on autom pregazio njihova kolegu",
+  "link": "https://www.vecernji.hr/vijesti/drama-kod-zadra-policajci-pucali-kako-bi-zaustavili-vozaca-on-autom-pregazio-njihova-kolegu-2018993",
+  "date": "2026-12-02T12:57:00+00:00",
+  "summary": "Policajac i vozač prevezeni su u zadarsku bolnicu",
+  "image": "https://www.vecernji.hr/media/img/0f/0e/eb2497c04106bd4793a2.jpg",
+  "source": "Večernji list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.vecernji.hr/",
+  "face": null,
+  "face_img": "https://www.vecernji.hr/media/img/0f/0e/eb2497c04106bd4793a2.jpg"
+ },
+ {
+  "title": "Drama na Jadranskoj magistrali: Vozač naletio na policajca, kolege zapucale",
+  "link": "https://net.hr/danas/vijesti/drama-na-jadranskoj-magistrali-vozac-naletio-na-policajca-kolege-zapucale-50463a10-ee4d-11f1-96ed-9600040c8f8e",
+  "date": "2026-12-02T12:55:59+00:00",
+  "summary": "Iz PU zadarske su najavili da će se oglasiti i izvijestiti o okolnostima incidenta te stanju ozlijeđenog policajca",
+  "image": "https://net.hr/media/2026/12/02/1646588/H-174fe036-0bc7-4890-b698-fe83ceec83e9-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": null,
+  "face_img": "https://net.hr/media/2026/12/02/1646588/H-174fe036-0bc7-4890-b698-fe83ceec83e9-1200.webp"
+ },
+ {
   "title": "Policajci pucali kako bi zaustavili vozača, on autom pregazio njihovog kolegu!",
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/policajci-pucali-kako-bi-zaustavili-vozaca-on-autom-pregazio-njihovog-kolegu-15770961",
   "date": "2026-12-02T12:44:31+00:00",
   "summary": "Policajac iz PU zadarske ozlijeđen je u incidentu koji se u srijedu oko podneva odigrao na Jadranskoj magistrali kod Poličnika, neslužbeno doznaje Slobodna Dalmacija. Policajac je ozlijeđen nakon što je na njega naletio automobil sisačkih registarskih oznaka, a za upravljačem je bio vozač s područja...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_38899109_1280.jpg?1796215515",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/02/f_38899109_1280.jpg?1796216426",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -12,7 +75,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_38899109_1280.jpg?1796215515"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/02/f_38899109_1280.jpg?1796216426"
  },
  {
   "title": "PREKRŠAJNI NALOG Vozač prekoračio dopuštenu brzinu",
@@ -29,7 +92,7 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/brzina-4.jpg"
  },
  {
-  "title": "PREMIJERA Mlađa skupina HNK Zadar vodi nas na tajenstveni otok",
+  "title": "PREMIJERA Mlađa skupina HNK Zadar vodi nas na tajanstveni otok",
   "link": "https://www.antenazadar.hr/clanak/2026/12/premijera-mlada-skupina-hnk-zadar-vodi-nas-na-tajenstveni-otok/",
   "date": "2026-12-02T12:41:17+00:00",
   "summary": "Hrvatsko narodno kazalište pozivamo na premijeru predstave OTOK ČUVARA OLUJA, u izvedbi mlađe skupine Glumačkog studija HNK Zadar, koja će se održati u HNK Zadar, u petak, 4. prosinca s početkom u 19:30 sati. Predstava je nastala prema motivima romana Catherine Doyle u režiji Žane Bumber.",
@@ -4881,67 +4944,6 @@
    100.0
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/matus-369bfdc7e2e1902d21aa048b-1052x696.jpg"
- },
- {
-  "title": "Zrakoplovi iz Srbije letjeli neobičnim putanjama iznad zadarskog područja; MORH: Nismo nadležni",
-  "link": "https://www.jutarnji.hr/vijesti/hrvatska/zrakoplovi-iz-srbije-letjeli-neobicnim-putanjama-iznad-zadarskog-podrucja-morh-nismo-nadlezni-15770300",
-  "date": "2026-11-30T14:11:00+00:00",
-  "summary": "Neobične putanje nekoliko zrakoplova registriranih u Srbiji, koji su 20. studenoga nadlijetali zadarsko područje, privukle su pozornost jednog čitatelja portala 057info i otvorile niz pitanja o svrsi njihovih letova. Prema podacima platforme Flightradar24, iznad ovog područja zabilježeno je čak pet...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796072175",
-  "source": "Jutarnji list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.jutarnji.hr/",
-  "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/11/30/f_40054746_1280.jpg?1796072175"
- },
- {
-  "title": "Od male kutije akrilnih boja do prve samostalne izložbe: Erna Pejković predstavlja “Šarenilo duše”",
-  "link": "https://ezadar.net.hr/kultura/3592954/od-male-kutije-akrilnih-boja-do-prve-samostalne-izlozbe-erna-pejkovic-predstavlja-sarenilo-duse/",
-  "date": "2026-11-30T14:05:00+00:00",
-  "summary": "Ponekad je potrebno proći cijeli jedan život da bismo se vratili onome što nas je oduvijek veselilo. Upravo takvu priču donosi Erna Pejković, zadarska autorica koja je ljubav prema slikarstvu",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/926282962_3464497700524301_792725321386566762_n-05fe5befa6b86fb1742ffa25-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   53.1,
-   74.0,
-   38.8,
-   47.4
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/926282962_3464497700524301_792725321386566762_n-05fe5befa6b86fb1742ffa25-1052x696.jpg"
- },
- {
-  "title": "OBAVIJEST: U srijedu bez vode pet ulica u Zadru!",
-  "link": "https://www.znet.hr/2026/11/30/obavijest-u-srijedu-bez-vode-pet-ulica-u-zadru/",
-  "date": "2026-11-30T14:03:00+00:00",
-  "summary": "Zbog radova na vodoopskrbnom sustavu, u srijedu 02.12.2026., u vremenu od 08:00 do 13:00 sati, opskrba vodom će biti privremeno obustavljena u gradu Zadru, u sljedećim ulicama:• Josipa Jurja Strossmayera – od kućnog broja 12 pa do kraja ulice• Brodarska ulica• Prilaz Stara Voštarnica• Ivana Brkanovića• Rikarda…",
-  "image": "https://www.znet.hr/wp-content/uploads/2024/08/sudoper-voda-pixabay-1000x600.jpg",
-  "source": "Znet",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.znet.hr/",
-  "face": null,
-  "face_img": "https://www.znet.hr/wp-content/uploads/2024/08/sudoper-voda-pixabay-1000x600.jpg"
- },
- {
-  "title": "CARITAS POČEO PRIKUPLJATI DONACIJE Motušić: Nadamo se i ove ove godine velikom odazivu jer su Zadrani pokazali da su ljudi velikog srca",
-  "link": "https://www.antenazadar.hr/clanak/2026/11/caritas-poceo-prikupljati-donacije-motusic-nadamo-se-i-ove-ove-godine-velikom-odazivu-jer-su-zadrani-pokazali-da-su-ljudi-velikog-srca/",
-  "date": "2026-11-30T13:56:03+00:00",
-  "summary": "Zadarski Caritas počeo je prikupljati donacije za božićne blagdane kako bi svim Zadranima koji ne mogu bez njihove pomoći, osigurao blagdanski stol, ali i božićne poklone.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/04/socijalna-samoposluga-mvlakic-scaled-01.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/04/socijalna-samoposluga-mvlakic-scaled-01.jpg"
  },
  {
   "title": "VIDEO / Bivši centar Zadra i Cedevite ušao u povijest NBA-a, za podvig mu je trebala tek 21 minuta",
