@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:01:19.600935+00:00",
+ "updated": "2026-12-02T23:15:58.654578+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -189,8 +187,8 @@
   },
   {
    "name": "Net.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -252,10 +250,13 @@
   },
   {
    "name": "Sportklub",
-   "count": 30,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://sportklub.hr/feed/: HTTP Error 502: Bad Gateway",
+    "https://sportklub.hr/?s=zadar&feed=rss2: HTTP Error 502: Bad Gateway"
+   ]
   },
   {
    "name": "Dalmacija News",
