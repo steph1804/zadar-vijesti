@@ -1,5 +1,39 @@
 [
  {
+  "title": "Novi detalji krvave pucnjave kod Zadra: Policija potvrdila ono na što je od početka sumnjala",
+  "link": "https://net.hr/danas/crna-kronika/policija-potvrdila-sumnju-da-je-vozac-25-prevozio-drogu-37f4b9fe-ee78-11f1-96ed-9600040c8f8e",
+  "date": "2026-12-02T17:58:50+00:00",
+  "summary": "O vrsti i količini droge policija zasad nije iznijela detalje",
+  "image": "https://net.hr/media/2026/12/02/1646836/H-7e7ae9c0-2ed0-47e2-8a71-17112984c462-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": null,
+  "face_img": "https://net.hr/media/2026/12/02/1646836/H-7e7ae9c0-2ed0-47e2-8a71-17112984c462-1200.webp"
+ },
+ {
+  "title": "Policija potvrdila: vozač koji je naletio na policajca prevozio je drogu. Tereti se i za pokušaj ubojstva",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/policija-potvrdila-vozac-koji-je-naletio-na-policajca-prevozio-je-drogu-tereti-se-i-za-pokusaj-ubojstva-1593611",
+  "date": "2026-12-02T17:56:18+00:00",
+  "summary": "Policijska intervencija na području Poličnika danas je završila prometnom nesrećom, ozlijeđenim policijskim službenikom i 25-godišnjim vozačem koji je nakon prevrtanja automobila završio u zadarskoj bolnici zbog propucane glave. DRAMA KOD ZADRA Automobilom nasrnuo na policajca, kolege zapucale i pog...",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32956956.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
+  "face": [
+   86.3,
+   98.0,
+   65.0,
+   68.5
+  ],
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32956956.jpg"
+ },
+ {
   "title": "DETALJI DRAME KOD POLIČNIKA Zbog droge bježao pod mecima pa se prevrnuo autom",
   "link": "https://www.antenazadar.hr/clanak/2026/12/detalji-drame-kod-policnika-zbog-droge-bjezao-pod-mecima-pa-se-prevrnuo-autom/",
   "date": "2026-12-02T17:37:59+00:00",
@@ -60,8 +94,8 @@
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
  },
  {
-  "title": "Policija istražuje pokušaj teškog ubojstva policajca kod Poličnika, potvrđena sumnja na prijevoz droge",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/policija-istrazuje-pokusaj-teskog-ubojstva-policajca-kod-policnika-potvrdena-sumnja-na-prijevoz-droge/",
+  "title": "25-godišnjak osumnjičen za pokušaj teškog ubojstva policajca kod Poličnika, potvrđena sumnja na prijevoz droge",
+  "link": "https://zadarskilist.novilist.hr/crna-kronika/25-godisnjak-osumnjicen-za-pokusaj-teskog-ubojstva-policajca-kod-policnika-potvrdena-sumnja-na-prijevoz-droge/",
   "date": "2026-12-02T17:26:48+00:00",
   "summary": "Policijski službenici u suradnji sa Županijskim državnim odvjetništvom u Zadru nastavljaju s kriminalističkim istraživanjem i provođenjem dokaznih radnji zbog kaznenog djela teškog ubojstvo u pokušaju na štetu policijskog službenika, priopćeno je iz Policijske uprave zadarske.",
   "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/IMG_6364.gif",
@@ -73,6 +107,25 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/IMG_6364.gif"
+ },
+ {
+  "title": "Tko je ostvario pravo na subvenciju najma u Zadru? Objavljene privremene liste",
+  "link": "https://ezadar.net.hr/info/3593217/tko-je-ostvario-pravo-na-subvenciju-najma-u-zadru-objavljene-privremene-liste/",
+  "date": "2026-12-02T17:25:00+00:00",
+  "summary": "Studenti koji su se prijavili na natječaj za subvencioniranje smještaja kod privatnih stanodavaca u Zadru i Gospiću od sada mogu provjeriti svoje mjesto na privremenim rang-listama. Oni koji smatraju da",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/prijem-brucosi-2026-117-e583bbb52fe518f0bfa9b367-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   40.6,
+   52.9,
+   16.8,
+   87.2
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/prijem-brucosi-2026-117-e583bbb52fe518f0bfa9b367-1052x696.jpg"
  },
  {
   "title": "Advent u Viru donosi bogat vikend: Lignjolov, morska fešta i koncert 023 Banda",
@@ -4912,54 +4965,6 @@
    67.4
   ],
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/ebcbbcfb-54f7-4f7d-b0fe-b08930df15b9.jpeg"
- },
- {
-  "title": "Doznajemo što su srpski zrakoplovi radili iznad Zadra: Izdano im je odobrenje do 15. prosinca",
-  "link": "https://www.vecernji.hr/vijesti/doznajemo-sto-su-srpski-zrakoplovi-radili-iznad-zadra-izdano-im-je-odobrenje-do-15-prosinca-2018487",
-  "date": "2026-12-01T08:09:00+00:00",
-  "summary": "Pet zrakoplova sa srpskim registracijskim oznakama 20. studenoga nadlijetalo je zadarsko područje, a pravilne i gotovo paralelne putanje izazvale su pitanja o svrsi njihovih letova. Hrvatska agencija za civilno zrakoplovstvo potvrdila nam je da je riječ o akciji izbacivanja oralnih cjepiva protiv bjesnoće",
-  "image": "https://www.vecernji.hr/media/img/b0/cc/e60923e97560c1388b11.png",
-  "source": "Večernji list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.vecernji.hr/",
-  "face": null,
-  "face_img": "https://www.vecernji.hr/media/img/b0/cc/e60923e97560c1388b11.png"
- },
- {
-  "title": "Uspjeh i brige paških sirara u Saboru; Sirana MIH osvojila svjetsko zlato, proizvodnja mlijeka pala za 20 posto",
-  "link": "https://023.hr/2026/12/uspjeh-i-brige-paskih-sirara-u-saboru-sirana-mih-osvojila-svjetsko-zlato-proizvodnja-mlijeka-pala-za-20-posto/",
-  "date": "2026-12-01T08:07:59+00:00",
-  "summary": "Predsjednica Odbora za poljoprivredu Hrvatskoga sabora Marijana Petir primila je jučer direktora Sirane MIH s otoka Paga Marina Zubovića, kako bi mu čestitala na iznimnom međunarodnom uspjehu – osvajanju zlatne medalje za Paški sir na prestižnom svjetskom natjecanju World Cheese Awards 2026. u španjolskoj Córdobi, na…",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261201090524_012524.avif",
-  "source": "023 portal",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261201090524_012524.avif"
- },
- {
-  "title": "Uspjeh Ante Verunice je ponos cijele županije: Bilaver primio zlatnog kickboksača",
-  "link": "https://ezadar.net.hr/info/3592969/uspjeh-ante-verunice-je-ponos-cijele-zupanije-bilaver-primio-zlatnog-kickboksaca/",
-  "date": "2026-12-01T08:00:00+00:00",
-  "summary": "Župan Josip Bilaver sa suradnicima primio je u Domu županije zadarskog kickboksača Antu Verunicu, osvajača zlatne medalje na nedavno održanom Europskom prvenstvu, te njegova trenera Mentora Topallija iz Kickboxing kluba Pretorian",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000344580-068d7f4792b66faaac6abd73-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   5.7,
-   36.4,
-   34.9,
-   65.4
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000344580-068d7f4792b66faaac6abd73-1052x696.jpg"
  },
  {
   "title": "VIDEO / Bivši centar Zadra i Cedevite ušao u povijest NBA-a, za podvig mu je trebala tek 21 minuta",
