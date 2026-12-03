@@ -111,11 +111,11 @@
  "power": [
   {
    "day": "03.12.2026",
-   "place": "Tinj",
-   "street": "predio zapadno od crkve i predio Mitrovići",
-   "note": "",
-   "time": "08:30 - 14:00",
-   "unplanned": false
+   "place": "Crno (zapadni dio mjesta)",
+   "street": "",
+   "note": "kvar na postrojenju",
+   "time": "09:50 - 12:00",
+   "unplanned": true
   },
   {
    "day": "03.12.2026",
@@ -135,18 +135,10 @@
   },
   {
    "day": "03.12.2026",
-   "place": "Sabunike",
-   "street": "5 ulica",
-   "note": "",
-   "time": "11:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
    "place": "Vir",
-   "street": "Put Brižina",
+   "street": "Smratina 10",
    "note": "Povremeni prekidi",
-   "time": "12:00 - 14:00",
+   "time": "10:00 - 12:00",
    "unplanned": false
   },
   {
@@ -167,10 +159,26 @@
   },
   {
    "day": "03.12.2026",
+   "place": "Sabunike",
+   "street": "5 ulica",
+   "note": "",
+   "time": "11:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "03.12.2026",
+   "place": "Tinj",
+   "street": "predio zapadno od crkve i predio Mitrovići",
+   "note": "",
+   "time": "08:30 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "03.12.2026",
    "place": "Vir",
-   "street": "Smratina 10",
+   "street": "Put Brižina",
    "note": "Povremeni prekidi",
-   "time": "10:00 - 12:00",
+   "time": "12:00 - 14:00",
    "unplanned": false
   },
   {
