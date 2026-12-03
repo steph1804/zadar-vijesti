@@ -4,7 +4,7 @@
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/pregled-dana-u-fokusu-i-dalje-pucnjava-u-policniku-i-borba-za-zastitu-velebitskog-kanala/",
   "date": "2026-12-03T20:45:24+00:00",
   "summary": "Donosimo pregled vijesti koje su obilježile dan u Zadru i županiji: OBJAVLJEN DUGOOČEKIVANI POPIS U crnom izgrađeno 412 grobnica, na popisu čak 1.853 podnositelja zahtjeva Tvrtka Nasadi objavila je Popis podnositelja zahtjeva za dodjelu grobnih mjesta i prodaju grobnica na Novom gradskom groblju grada Zadra u Crnom.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/12436894.jpg",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-66.jpg",
   "source": "Zadarski list",
   "topics": [
    "Zadar",
@@ -12,8 +12,13 @@
    "Otoci"
   ],
   "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/12436894.jpg"
+  "face": [
+   42.0,
+   83.0,
+   9.9,
+   86.3
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-66.jpg"
  },
  {
   "title": "Nakon tehničkih problema, ponovo krenuo adventski vlakić u Zadru",
@@ -774,7 +779,7 @@
   "link": "https://www.jutarnji.hr/sportske/sport-mix/chess/solin-draga-i-vukovar-ekipni-prvaci-hrvatske-15771359",
   "date": "2026-12-03T13:00:00+00:00",
   "summary": "U hotelu Pinija u Petrčanama od 21. do 29. studenoga održano je ekipno prvenstvo Hrvatske u šahu za 2026. godinu. Na prvenstvu su odigrane tri lige – I. A i I.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40070410_1280.jpg?1796329760",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40070410_1280.jpg?1796331324",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -788,7 +793,7 @@
    2.3,
    92.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40070410_1280.jpg?1796329760"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40070410_1280.jpg?1796331324"
  },
  {
   "title": "U spomen na Mladena Malika Barbu: Zadarski sportaši 12. put pune police Socijalne samoposluge",
@@ -5177,24 +5182,5 @@
   "source_url": "https://hrturizam.hr/",
   "face": null,
   "face_img": "https://hrturizam.hr/storage/images/2026/11/whatsapp-image-2026-11-20-at-21-800x600.jpg"
- },
- {
-  "title": "Falkensteiner u domaći turizam ulaže do 300 milijuna eura, najviše u Punta Skalu i Zadar",
-  "link": "https://www.poslovni.hr/kompanije/falkensteiner-u-domaci-turizam-ulaze-do-300-milijuna-eura-najvise-u-punta-skalu-i-zadar-4565023",
-  "date": "2026-11-19T21:00:00+00:00",
-  "summary": "Cijene rastu brže od kvalitete, upozorenje je Hrvatskoj uz najavu velikih razvojnih projekata.",
-  "image": "https://www.poslovni.hr/wp-content/uploads/2026/11/5falken-800x500.jpg",
-  "source": "Poslovni dnevnik",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.poslovni.hr/",
-  "face": [
-   37.4,
-   58.0,
-   35.2,
-   43.1
-  ],
-  "face_img": "https://www.poslovni.hr/wp-content/uploads/2026/11/5falken-800x500.jpg"
  }
 ]
