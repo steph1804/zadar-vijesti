@@ -119,11 +119,11 @@
   },
   {
    "day": "03.12.2026",
-   "place": "Kali",
-   "street": "predio oko škole i male lamjane",
-   "note": "",
-   "time": "08:30 - 12:30",
-   "unplanned": false
+   "place": "Bibinje",
+   "street": "",
+   "note": "predio Režani - popravak kvara",
+   "time": "13:45 - 14:45",
+   "unplanned": true
   },
   {
    "day": "03.12.2026",
@@ -163,6 +163,14 @@
    "street": "5 ulica",
    "note": "",
    "time": "11:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "03.12.2026",
+   "place": "Kali",
+   "street": "predio oko škole i male lamjane",
+   "note": "",
+   "time": "08:30 - 12:30",
    "unplanned": false
   },
   {
@@ -525,7 +533,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-03T12:01:59.930739+00:00",
+  "fetched": "2026-12-03T13:02:46.166325+00:00",
   "items": [
    {
     "id": "sOSatGLHcZQ",
