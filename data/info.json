@@ -225,6 +225,10 @@
  "water": [
   {
    "day": "2026-12-03",
+   "text": "Građevinski radovi tvrtke TIM d.o.o. Nadin planirani za petak 04.12.2026. odgađaju se za ponedjeljak 07.12.2026. U vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
+  },
+  {
+   "day": "2026-12-03",
    "text": "Zbog izvođenja građevinskih radova tvrtke TIM d.o.o. Nadin, u petak 04. 12. 2026., u vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
   },
   {
@@ -242,10 +246,6 @@
   {
    "day": "2026-11-26",
    "text": "Zbog hitne intervencije zbog puknuća cijevi, opskrba vodom trenutno je obustavljena u gradu Zadru, na Poluotoku, u predjelu Kampo Kaštelo.  Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom ranih poslijepodnevnih sati."
-  },
-  {
-   "day": "2026-11-25",
-   "text": "Srijeda, 25. 11. 2026.  Zbog oštećenja cijevi nastalog tijekom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., bez opskrbe vodom su potrošači u gradu Zadru, u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe se očekuje do 16:00 sati."
   }
  ],
  "reddit": null,
