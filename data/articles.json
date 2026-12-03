@@ -1,5 +1,54 @@
 [
  {
+  "title": "Vozača koji je krenuo na policajca upucali u glavu, metak ostao u lubanji: 'Dio zrna izašao je kroz kožu'",
+  "link": "https://www.vecernji.hr/vijesti/vozaca-koji-je-krenuo-na-policajca-upucali-u-glavu-metak-ostao-u-lubanji-dio-zrna-izasao-je-kroz-kozu-2019294",
+  "date": "2026-12-03T11:29:00+00:00",
+  "summary": "Vozaču je pomoć pružena u zadarskoj bolnici.",
+  "image": "https://www.vecernji.hr/media/img/4c/41/f6cb4173d8946b11f949.jpeg",
+  "source": "Večernji list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.vecernji.hr/",
+  "face": null,
+  "face_img": "https://www.vecernji.hr/media/img/4c/41/f6cb4173d8946b11f949.jpeg"
+ },
+ {
+  "title": "VELIKO SRCE ZADARSKIH MASLINARA Prikupili više od 500 litara ulja za kolege kojima je omiški požar uništio maslinike",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/veliko-srce-zadarskih-maslinara-prikupili-vise-od-500-litara-ulja-za-kolege-kojima-je-omiski-pozar-unistio-maslinike/",
+  "date": "2026-12-03T11:25:37+00:00",
+  "summary": "U vrijeme došašća, kada se u iščekivanju Božića posebno okrećemo jedni drugima, iz Zadra u Omiš stiže istinsko svjedočanstvo solidarnosti, dobrote i ljudske blizine.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Dr.-Sime-Marcelic-i-Branimir-Sunic.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   11.3,
+   29.0,
+   20.1,
+   77.1
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Dr.-Sime-Marcelic-i-Branimir-Sunic.jpg"
+ },
+ {
+  "title": "Veliko srce zadarskih maslinara; Prikupili više od 500 litara ulja za omiške kolege kojima je požar uništio maslinike!",
+  "link": "https://023.hr/2026/12/veliko-srce-zadarskih-maslinara-prikupili-vise-od-500-litara-ulja-za-omiske-kolege-kojima-je-pozar-unistio-maslinike/",
+  "date": "2026-12-03T11:16:45+00:00",
+  "summary": "U vrijeme došašća, kada se u iščekivanju Božića posebno okrećemo jedni drugima, iz Zadra u Omiš stiže istinsko svjedočanstvo solidarnosti, dobrote i ljudske blizine.",
+  "image": "https://023.hr/wp-content/uploads/2026/12/20261203121543_330813.avif",
+  "source": "023 portal",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://023.hr/",
+  "face": null,
+  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261203121543_330813.avif"
+ },
+ {
   "title": "Marko Vučetić o Štimčevu ulasku u politiku: “Neka i u vlastiti život unese kršćanski moral”",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/marko-vucetic-o-stimcevu-ulasku-u-politiku-neka-i-u-vlastiti-zivot-unese-krscanski-moral/",
   "date": "2026-12-03T11:00:55+00:00",
@@ -101,7 +150,7 @@
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/lijecnici-otkrili-kako-je-uspio-prezivjeti-vozac-kojeg-je-policija-upucala-u-glavu-15771237",
   "date": "2026-12-03T10:33:00+00:00",
   "summary": "Vozač automobila kojeg je policija jučer kod Poličnika upucala u glavu nakon što je pokušao pregaziti policijskog službenika operiran je i nalazi se u jedinici intenzivnog liječenja Opće bolnice u Zadru, piše Slobodna Dalmacija. --- --- - Operacija je trajala dva sata i pacijent je uspješno operiran...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40064481_1280.jpg?1796296452",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40064481_1280.jpg?1796297452",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -114,7 +163,7 @@
    49.1,
    76.0
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40064481_1280.jpg?1796296452"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_40064481_1280.jpg?1796297452"
  },
  {
   "title": "GESTA ZA PRIMJER Kako je hotel A’mare odao počast Zokiju s Voštarnice",
@@ -4932,65 +4981,6 @@
    92.3
   ],
   "face_img": "https://api.hrt.hr/media/83/c7/sv-nikola-u-nikoli-plakat-20261201143019.webp"
- },
- {
-  "title": "Đirada osvojila nagradu „Premium turizam” Zadarske županije za aktivni turizam",
-  "link": "https://bnm-portal.com/dirada-osvojila-nagradu-premium-turizam-zadarske-zupanije-za-aktivni-turizam/",
-  "date": "2026-12-01T14:29:58+00:00",
-  "summary": "U Providurovoj palači u Zadru održana je svečana dodjela „Premium turizam“ nagrada Zadarske županije.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/Dirada-nagrada.jpg",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": [
-   5.3,
-   32.0,
-   20.2,
-   78.1
-  ],
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/Dirada-nagrada.jpg"
- },
- {
-  "title": "Arheološki muzej Zadar slavi 30 godina muzejske pedagogije: Tri desetljeća igre, učenja i ljubavi prema baštini",
-  "link": "https://zadarskilist.novilist.hr/ostalo/kultura/arheoloski-muzej-zadar-slavi-30-godina-muzejske-pedagogije-tri-desetljeca-igre-ucenja-i-ljubavi-prema-bastini/",
-  "date": "2026-12-01T14:29:15+00:00",
-  "summary": "Arheološki muzej Zadar (AMZd) obilježio je 30 godina muzejske pedagogije izložbom »S vama: 30 godina muzejske pedagogije u Arheološkom muzeju Zadar« povodom 194. rođendana. Izložba donosi presjek edukativnih programa, radionica i susreta s publikom od 1996. godine do danas.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12484026.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   40.4,
-   49.6,
-   43.8,
-   63.0
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12484026.jpg"
- },
- {
-  "title": "Grad Zadar odobrio više od 23.000 eura za deset otočnih poduzetnika",
-  "link": "https://ezadar.net.hr/info/3593062/grad-zadar-odobrio-vise-od-23-000-eura-za-deset-otocnih-poduzetnika/",
-  "date": "2026-12-01T14:27:46+00:00",
-  "summary": "Na kolegiju zadarskog gradonačelnika Šime Erlića, održanom u utorak, 1. prosinca, odobrene su bespovratne potpore za deset otočnih poduzetnika. Ukupno će dobiti 23.316,35 eura za podmirenje dijela troškova poslovanja, nabavu",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/siz_13941-1-5db25d58dfa1750d6c64befe.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   34.3,
-   45.4,
-   21.8,
-   96.9
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/siz_13941-1-5db25d58dfa1750d6c64befe.jpg"
  },
  {
   "title": "Zahtjevi za božićnice za umirovljenike od 7. do 23. prosinca",
