@@ -42,42 +42,6 @@
  ],
  "flights": [
   {
-   "dir": "dolazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-03T14:55:00",
-   "est": "2026-12-03T15:00:00",
-   "act": "2026-12-03T14:58:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-03T15:20:00",
-   "est": "2026-12-03T15:20:00",
-   "act": "",
-   "status": "",
-   "gate": "07"
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-03T23:00:00",
-   "est": "2026-12-03T23:00:00",
-   "act": "",
-   "status": "",
-   "gate": ""
-  },
-  {
    "dir": "odlazak",
    "flight": "OU4674",
    "airline": "Croatia Airlines",
@@ -115,86 +79,6 @@
   }
  ],
  "power": [
-  {
-   "day": "03.12.2026",
-   "place": "Crno (zapadni dio mjesta)",
-   "street": "",
-   "note": "kvar na postrojenju",
-   "time": "09:50 - 12:00",
-   "unplanned": true
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Bibinje",
-   "street": "",
-   "note": "predio Režani - popravak kvara",
-   "time": "13:45 - 14:45",
-   "unplanned": true
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Sabunike",
-   "street": "sjeverni dio naselja",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Vir",
-   "street": "Smratina 10",
-   "note": "Povremeni prekidi",
-   "time": "10:00 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Islam Grčki",
-   "street": "predio Kožili, oko škole i Gagići",
-   "note": "",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Vir",
-   "street": "Put Smartina",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Sabunike",
-   "street": "5 ulica",
-   "note": "",
-   "time": "11:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Kali",
-   "street": "predio oko škole i male lamjane",
-   "note": "",
-   "time": "08:30 - 12:30",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Tinj",
-   "street": "predio zapadno od crkve i predio Mitrovići",
-   "note": "",
-   "time": "08:30 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "03.12.2026",
-   "place": "Vir",
-   "street": "Put Brižina",
-   "note": "Povremeni prekidi",
-   "time": "12:00 - 14:00",
-   "unplanned": false
-  },
   {
    "day": "04.12.2026",
    "place": "Vir",
@@ -539,7 +423,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-03T22:02:39.066395+00:00",
+  "fetched": "2026-12-03T23:03:31.475391+00:00",
   "items": [
    {
     "id": "sOSatGLHcZQ",

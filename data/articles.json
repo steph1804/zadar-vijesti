@@ -1179,6 +1179,34 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/stimac.jpg"
  },
  {
+  "title": "Prometna nesreća s ozlijeđenom osobom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18941/18941",
+  "date": "2026-12-03T11:00:00+00:00",
+  "summary": "Vrsi - u prometnoj nesreći vozač osobnog automobila zadobio teške tjelesne ozljede",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 3. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18940/18940",
+  "date": "2026-12-03T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg"
+ },
+ {
   "title": "Od davno izumrlih životinja do bića koja nikada nisu postojala: Mladi zadarski umjetnik predstavlja fascinantan svijet ilustracija",
   "link": "https://zadarskilist.novilist.hr/ostalo/kultura/od-davno-izumrlih-zivotinja-do-bica-koja-nikada-nisu-postojala-mladi-zadarski-umjetnik-predstavlja-fascinantan-svijet-ilustracija/",
   "date": "2026-12-03T10:50:43+00:00",
@@ -1635,34 +1663,6 @@
    91.0
   ],
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/anksioznost-5-1000x600.jpg"
- },
- {
-  "title": "Prometna nesreća s ozlijeđenom osobom",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18941/18941",
-  "date": "2026-12-03T08:31:09.968530+00:00",
-  "summary": "Vrsi - u prometnoj nesreći vozač osobnog automobila zadobio teške tjelesne ozljede",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 3. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18940/18940",
-  "date": "2026-12-03T08:31:09.968530+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg"
  },
  {
   "title": "Zadarski rukomet nakon 16 godina dobio klub u osmini finala Hrvatskog kupa!",
