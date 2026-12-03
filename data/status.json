@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:15:51.380536+00:00",
+ "updated": "2026-12-03T23:31:00.230618+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -112,12 +112,10 @@
   },
   {
    "name": "Čistoća Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.cistoca-zadar.hr/novosti/novosti-1/: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "name": "Opća bolnica Zadar",
