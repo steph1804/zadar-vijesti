@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:45:46.722690+00:00",
+ "updated": "2026-12-03T15:01:20.666907+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 6,
+   "count": 5,
    "ok": true,
    "feed": null,
    "errors": []
@@ -273,8 +273,8 @@
   },
   {
    "name": "Hrvatska danas",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
