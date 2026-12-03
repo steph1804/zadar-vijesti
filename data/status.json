@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:45:47.483370+00:00",
+ "updated": "2026-12-03T01:01:19.118688+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -252,10 +250,13 @@
   },
   {
    "name": "Sportklub",
-   "count": 30,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://sportklub.hr/feed/: HTTP Error 503: Service Unavailable",
+    "https://sportklub.hr/?s=zadar&feed=rss2: HTTP Error 503: Service Unavailable"
+   ]
   },
   {
    "name": "Dalmacija News",
