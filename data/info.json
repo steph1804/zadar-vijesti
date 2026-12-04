@@ -83,11 +83,11 @@
   },
   {
    "day": "04.12.2026",
-   "place": "Petrčane Donje",
-   "street": "Punta Radman",
-   "note": "",
-   "time": "12:00 - 14:00",
-   "unplanned": false
+   "place": "Galovac",
+   "street": "",
+   "note": "centar mjesta kvar u TS",
+   "time": "10:00 - 13:00",
+   "unplanned": true
   },
   {
    "day": "04.12.2026",
@@ -95,6 +95,14 @@
    "street": "predjeli Lužine i Tičevo",
    "note": "",
    "time": "08:30 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Petrčane Donje",
+   "street": "Punta Radman",
+   "note": "",
+   "time": "12:00 - 14:00",
    "unplanned": false
   },
   {
