@@ -98,7 +98,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-prezivio-sinjski-juris-i-ostao-neporazen-u-domacem-prvenstvu-15771792",
   "date": "2026-12-04T20:04:55+00:00",
   "summary": "ZADAR – ALKAR 85:79 (23:31, 19:16, 21:13, 22:19) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 800. Suci: Roglić, Bajramović, Copić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796423662",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796425246",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -112,7 +112,7 @@
    28.3,
    87.2
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796423662"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796425246"
  },
  {
   "title": "Zadrani na teškoj muci protiv Sinjana, Ogden i Mihailović u samoj završnici slomili nadanja gostiju",
@@ -1007,20 +1007,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12486604.jpg"
  },
  {
-  "title": "Poličnik: Teško ubojstvo u pokušaju na štetu policijskog službenika- nadopuna informacije",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policnik-tesko-ubojstvo-u-pokusaju-na-stetu-policijskog-sluzbenika-nadopuna-informacije/18939",
-  "date": "2026-12-04T12:31:03.149912+00:00",
-  "summary": "Na mjestu događaja je proveden očevid, a obavljenom pretragom automobila je pronađen kokain i marihuana",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
- },
- {
   "title": "SICU slavi jubilej: pola stoljeća \"zlata i srebra Zadra\"",
   "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/sicu-slavi-jubilej-pola-stoljeca-zlata-i-srebra-zadra-10203.html",
   "date": "2026-12-04T12:28:00+00:00",
@@ -1349,11 +1335,87 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/SIZ_1739.jpg"
  },
  {
+  "title": "Poličnik: Teško ubojstvo u pokušaju na štetu policijskog službenika- nadopuna informacije",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policnik-tesko-ubojstvo-u-pokusaju-na-stetu-policijskog-sluzbenika-nadopuna-informacije/18939",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Na mjestu događaja je proveden očevid, a obavljenom pretragom automobila je pronađen kokain i marihuana",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Na brzoj cesti upravljao teretnim automobilom pod utjecajem alkohola od 2,78 promila,  prepraćen na sud i zadržan u zatvoru",
+  "link": "https://zadarska-policija.gov.hr/vijesti/na-brzoj-cesti-upravljao-teretnim-automobilom-pod-utjecajem-alkohola-od-2-78-promila-prepracen-na-sud-i-zadrzan-u-zatvoru/18948",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Nakon saslušanja na sudu, vozaču je određena mjera zadržavanja u zatvoru u trajanju od deset dana",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/PALICA.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/PALICA.jpg"
+ },
+ {
+  "title": "Maloljetne osobe zatečene na romobilu snage motora veće od zakonski dopuštene, policija im oduzela romobile",
+  "link": "https://zadarska-policija.gov.hr/vijesti/maloljetne-osobe-zatecene-na-romobilu-snage-motora-vece-od-zakonski-dopustene-policija-im-oduzela-romobile/18947",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Policijska uprava zadarska apelira na maloljetne vozače električnih romobila i njihove roditelje, da poštuju prometne propise i odgovornim ponašanjem doprinesu većoj sigurnosti na cestama",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/oduzeti%20romobili-1.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/oduzeti%20romobili-1.jpg"
+ },
+ {
+  "title": "Operativna akcija „Mir i dobro“ 2026./2027.: Policija upozorava na opasnosti pirotehnike",
+  "link": "https://zadarska-policija.gov.hr/vijesti/operativna-akcija-mir-i-dobro-2026-2027-policija-upozorava-na-opasnosti-pirotehnike/18946",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događaja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjaja-18943/18943",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg"
+ },
+ {
+  "title": "Najava snimanja javnog okupljanja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-18944/18944",
+  "date": "2026-12-04T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg"
+ },
+ {
   "title": "Klupska košarka se vraća: Zadar želi produžiti pobjednički niz i potvrditi dominaciju na domaćem parketu",
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/klupska-kosarka-se-vraca-zadar-zeli-produziti-pobjednicki-niz-i-potvrditi-dominaciju-na-domacem-parketu-15771582",
   "date": "2026-12-04T10:47:00+00:00",
   "summary": "Nakon reprezentativne stanke i velikog uspjeha nacionalne vrste konačno se vraća klupska košarka. A Zadrani, kojima je pauza došla u krivom trenutku, na parket se vraćaju u petak u desetom kolu SuperSport Premijer lige, kada od 19 sati u dvorani Krešimira Ćosića gostuje Alkar. Rekosmo da je Zadranim...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_39966816_1280.jpg?1796423662",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/03/f_39966816_1280.jpg?1796425246",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1367,7 +1429,7 @@
    0.3,
    61.6
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_39966816_1280.jpg?1796423662"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/03/f_39966816_1280.jpg?1796425246"
  },
  {
   "title": "Drska krađa u Povljani: lopov iz objekta odnio više klima uređaja, vlasnik oštećen za tisuće eura!",
@@ -1399,18 +1461,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/IMG_9732.jpeg"
- },
- {
-  "title": "Na brzoj cesti upravljao teretnim automobilom pod utjecajem alkohola od 2,78 promila,  prepraćen na sud i zadržan u zatvoru",
-  "link": "https://zadarska-policija.gov.hr/vijesti/na-brzoj-cesti-upravljao-teretnim-automobilom-pod-utjecajem-alkohola-od-2-78-promila-prepracen-na-sud-i-zadrzan-u-zatvoru/18948",
-  "date": "2026-12-04T10:31:07.127844+00:00",
-  "summary": "Nakon saslušanja na sudu, vozaču je određena mjera zadržavanja u zatvoru u trajanju od deset dana",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/PALICA.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/PALICA.jpg"
  },
  {
   "title": "POSEBNA VEČER / Glazbena škola Blagoje Bersa sutra slavi velikih 80 godina rada",
@@ -1679,20 +1729,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/lgp_1247-d3a044b3fc3a490c5d173d05.jpg"
  },
  {
-  "title": "Maloljetne osobe zatečene na romobilu snage motora veće od zakonski dopuštene, policija im oduzela romobile",
-  "link": "https://zadarska-policija.gov.hr/vijesti/maloljetne-osobe-zatecene-na-romobilu-snage-motora-vece-od-zakonski-dopustene-policija-im-oduzela-romobile/18947",
-  "date": "2026-12-04T09:30:59.235361+00:00",
-  "summary": "Policijska uprava zadarska apelira na maloljetne vozače električnih romobila i njihove roditelje, da poštuju prometne propise i odgovornim ponašanjem doprinesu većoj sigurnosti na cestama",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/oduzeti%20romobili-1.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/oduzeti%20romobili-1.jpg"
- },
- {
   "title": "NESVAKIDAŠNJA KRAĐA NA PAGU Lopov iz građevinskog objekta odnio više klima uređaja, šteta se mjeri u tisućama eura",
   "link": "https://zadarskilist.novilist.hr/crna-kronika/nesvakidasnja-krada-na-pagu-lopov-iz-gradevinskog-objekta-odnio-vise-klima-uredaja-steta-se-mjeri-u-tisucama-eura/",
   "date": "2026-12-04T09:15:21+00:00",
@@ -1819,30 +1855,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/06/gradska-uprava.jpg"
  },
  {
-  "title": "Operativna akcija „Mir i dobro“ 2026./2027.: Policija upozorava na opasnosti pirotehnike",
-  "link": "https://zadarska-policija.gov.hr/vijesti/operativna-akcija-mir-i-dobro-2026-2027-policija-upozorava-na-opasnosti-pirotehnike/18946",
-  "date": "2026-12-04T08:45:48.281475+00:00",
-  "summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg"
- },
- {
-  "title": "Sažetak dnevnih događaja",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjaja-18943/18943",
-  "date": "2026-12-04T08:45:48.281475+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg"
- },
- {
   "title": "Akcija dobrovoljnog darivanja krvi u Srednjoj školi Biograd",
   "link": "https://bnm-portal.com/akcija-dobrovoljnog-darivanja-krvi-u-srednjoj-skoli-biograd/",
   "date": "2026-12-04T08:43:07+00:00",
@@ -1955,18 +1967,6 @@
    52.7
   ],
   "face_img": "https://api.hrt.hr/media/a3/8a/pxl-010526-151039559-20261204081627.webp"
- },
- {
-  "title": "Najava snimanja javnog okupljanja",
-  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-18944/18944",
-  "date": "2026-12-04T08:15:48.846416+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg"
  },
  {
   "title": "Zadrane očekuje bogata adventska subota: Najprije Mia Dimšić na Forumu, potom TBF na Trgu Petra Zoranića",
