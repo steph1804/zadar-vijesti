@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu,04.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu04122026",
+   "date": "2026-12-03T19:40:00+00:00",
+   "summary": "Red plovidbe za Petak 04.12.2026"
+  }
+ ],
  "buses": [
   {
    "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
@@ -418,7 +425,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-04T07:03:37.224344+00:00",
+  "fetched": "2026-12-04T08:03:35.758154+00:00",
   "items": [
    {
     "id": "sOSatGLHcZQ",
