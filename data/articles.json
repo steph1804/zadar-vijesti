@@ -1,5 +1,77 @@
 [
  {
+  "title": "Operativna akcija „Mir i dobro“ 2026./2027.: Policija upozorava na opasnosti pirotehnike",
+  "link": "https://zadarska-policija.gov.hr/vijesti/operativna-akcija-mir-i-dobro-2026-2027-policija-upozorava-na-opasnosti-pirotehnike/18946",
+  "date": "2026-12-04T08:45:48.281475+00:00",
+  "summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događaja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjaja-18943/18943",
+  "date": "2026-12-04T08:45:48.281475+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.4.jpg"
+ },
+ {
+  "title": "Akcija dobrovoljnog darivanja krvi u Srednjoj školi Biograd",
+  "link": "https://bnm-portal.com/akcija-dobrovoljnog-darivanja-krvi-u-srednjoj-skoli-biograd/",
+  "date": "2026-12-04T08:43:07+00:00",
+  "summary": "Hrvatski Crveni križ Gradsko društvo Crvenog križa Biograd na Moru u suradnji s Općom bolnicom Zadar, Odjelom za transfuzijsku medicinu, organizira akciju dobrovoljnog darivanja krvi u Biogradu na Moru.",
+  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/Slika1.png",
+  "source": "BNM portal",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://bnm-portal.com/",
+  "face": null,
+  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/Slika1.png"
+ },
+ {
+  "title": "Zbog radova na raskrižju Gundulićeve i Meštrovićeve mijenjaju se trase linija za Puntamiku i Diklo",
+  "link": "https://023.hr/2026/12/zbog-radova-na-raskrizju-gunduliceve-i-mestroviceve-mijenjaju-se-trase-linija-za-puntamiku-i-diklo/",
+  "date": "2026-12-04T08:42:26+00:00",
+  "summary": "Iz Prometnog odjela Liburnije obavještavaju građane i korisnike javnog prijevoza da će zbog spomenutih radova od ponedjeljka do njihova završetka vrijediti nove, izmijenjene trase prometovanja za gradske linije koje povezuju Kolodvor s Puntamikom i Diklom.",
+  "image": "https://023.hr/wp-content/uploads/2026/06/20260625090838_247414.avif",
+  "source": "023 portal",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://023.hr/",
+  "face": null,
+  "face_img": "https://023.hr/wp-content/uploads/2026/06/20260625090838_247414.avif"
+ },
+ {
+  "title": "Sveučilište u Zadru i Institut za turizam potpisali sporazume o suradnji",
+  "link": "https://ezadar.net.hr/info/3593360/sveuciliste-u-zadru-i-institut-za-turizam-potpisali-sporazume-o-suradnji/",
+  "date": "2026-12-04T08:33:00+00:00",
+  "summary": "Rektor Sveučilišta u Zadru prof. dr. sc. Josip Faričić i ravnatelj Instituta za turizam dr. sc. Damir Krešić jučer su potpisali dva sporazuma o suradnji, kojima je otvaren prostor za",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/sporazum-institut-za-turizam-1-dc6fb067975e63784f84df72-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   36.5,
+   53.4,
+   21.7,
+   83.9
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/sporazum-institut-za-turizam-1-dc6fb067975e63784f84df72-1052x696.jpg"
+ },
+ {
   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
   "date": "2026-12-04T08:29:43+00:00",
@@ -4903,87 +4975,6 @@
    37.0
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/935739371_1860799285059121_1880940195951620660_n.jpg"
- },
- {
-  "title": "Nova aplikacija za Zadar: Građani će moći pratiti koliko zelenih površina ima njihov kvart!",
-  "link": "https://radio.hrt.hr/radio-zadar/vijesti/silvija-siljeg-najavljuje-novu-aplikaciju-za-zadar-gradani-ce-moci-pratiti-koliko-zelenih-povrsina-ima-njihov-kvart--13039797",
-  "date": "2026-12-02T10:33:41+00:00",
-  "summary": "Izv. prof. dr. sc. Silvija Šiljeg, profesorica na Odjelu za geografiju Sveučilišta u Zadru, nedavno je preuzela dužnost voditeljice Centra za geoprostorne tehnologije Sveučilišta u Zadru.",
-  "image": "https://api.hrt.hr/media/f5/fa/silje-20261202103101.webp",
-  "source": "HRT Radio Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://radio.hrt.hr/radio-zadar",
-  "face": [
-   34.5,
-   45.8,
-   45.7,
-   52.8
-  ],
-  "face_img": "https://api.hrt.hr/media/f5/fa/silje-20261202103101.webp"
- },
- {
-  "title": "Zadrani žele sačuvati kino Pobjeda! Više od 550 potpisa za očuvanje kultnog prostora kojem se sprema prenamjena",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/zadrani-zele-sacuvati-kino-pobjeda-vise-od-550-potpisa-za-ocuvanje-kultnog-prostora-kojem-se-sprema-prenamjena-1593519",
-  "date": "2026-12-02T10:20:56+00:00",
-  "summary": "Peticija za očuvanje kina Pobjeda u Zadru, pokrenuta nakon vijesti da je prostor nekadašnjeg kina dobio novog zakupca, u svega nekoliko dana premašila je prvotno postavljeni cilj od 500 potpisa. Građani traže konzervatorsku zaštitu prostora, ali i povratak njegove izvorne namjene. Peticija je objavl...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32955806.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/02/32955806.jpg"
- },
- {
-  "title": "Adventski sajam rukotvorina od 11. do 20. prosinca u zadarskoj Gradskoj loži",
-  "link": "https://bnm-portal.com/adventski-sajam-rukotvorina-od-11-do-20-prosinca-u-zadarskoj-gradskoj-lozi/",
-  "date": "2026-12-02T10:02:30+00:00",
-  "summary": "Dvadeset i tri izlagača iz Zadra i okolice predstavit će unikatne rukotvorine, kreativne proizvode i prigodne blagdanske poklone.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/OBJAVA-01-002-plakat.png",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": null,
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/OBJAVA-01-002-plakat.png"
- },
- {
-  "title": "Gripa se širi Zadarskom županijom: imamo jednu od viših stopa prijava u Hrvatskoj",
-  "link": "https://ezadar.net.hr/info/3593191/gripa-se-siri-zadarskom-zupanijom-imamo-jednu-od-visih-stopa-prijava-u-hrvatskoj/",
-  "date": "2026-12-02T10:01:08+00:00",
-  "summary": "Povećava se broj oboljelih od gripe u Hrvatskoj, a podaci HZJZ-a za 48. tjedan pokazuju da je Zadarska županija među područjima s višom stopom prijavljenih slučajeva. Gripa se sve intenzivnije",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/04d1b11acfd6cee7c6be6072b9fa077c-view_article_new.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/04d1b11acfd6cee7c6be6072b9fa077c-view_article_new.jpg"
- },
- {
-  "title": "POČELO SUĐENJE Optuženi za ubojstvo HDZ-ova gradskog vijećnika koje je potreslo Zadar negira krivnju",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/pocelo-sudenje-za-ubojstvo-koje-je-potreslo-zadar-optuzeni-za-ubojstvo-hdz-ova-gradskog-vijecnika-negira-krivnju/",
-  "date": "2026-12-02T09:55:53+00:00",
-  "summary": "Gotovo pola godine nakon teškog zločina koji je potresao zadarsko područje, na Županijskom sudu u Zadru počelo je suđenje 29-godišnjem Stipi Mamiću, piše Radio Zadar. Optužnica ga tereti za ubojstvo 51-godišnjeg Milana Drače, čije je tijelo pronađeno kod groblja na Bokanjcu.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12447372.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   7.4,
-   57.3,
-   32.3,
-   49.5
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12447372.jpg"
  },
  {
   "title": "Agencija za civilno zrakoplovstvo riješila misterij zrakoplova iz Srbije iznad Zadra: Otkrili tko ih je angažirao",
