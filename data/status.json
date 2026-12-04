@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:01:28.522629+00:00",
+ "updated": "2026-12-04T13:16:01.239626+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 7,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
@@ -38,7 +38,7 @@
   },
   {
    "name": "BNM portal",
-   "count": 9,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -173,8 +173,8 @@
   },
   {
    "name": "tportal",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -222,7 +222,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 3,
+   "count": 4,
    "ok": true,
    "feed": null,
    "errors": []
