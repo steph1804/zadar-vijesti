@@ -75,6 +75,14 @@
  "power": [
   {
    "day": "04.12.2026",
+   "place": "Debeljak,Podvršje",
+   "street": "",
+   "note": "kvar u ts",
+   "time": "10:00 - 12:00",
+   "unplanned": true
+  },
+  {
+   "day": "04.12.2026",
    "place": "Brgud, Bruška, Rodaljice, Parčići i Bjelina",
    "street": "",
    "note": "cijela mjesta - slomljeni stupovi na dalekovodu",
@@ -91,8 +99,8 @@
   },
   {
    "day": "04.12.2026",
-   "place": "Gornje Raštane",
-   "street": "predjeli Lužine i Tičevo",
+   "place": "Kožino",
+   "street": "Put sv.Bartula",
    "note": "",
    "time": "08:30 - 13:00",
    "unplanned": false
@@ -115,8 +123,8 @@
   },
   {
    "day": "04.12.2026",
-   "place": "Kožino",
-   "street": "Put sv.Bartula",
+   "place": "Gornje Raštane",
+   "street": "predjeli Lužine i Tičevo",
    "note": "",
    "time": "08:30 - 13:00",
    "unplanned": false
