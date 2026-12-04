@@ -75,10 +75,18 @@
  "power": [
   {
    "day": "04.12.2026",
-   "place": "Vir",
-   "street": "Put Spavalice",
+   "place": "Brgud, Bruška, Rodaljice, Parčići i Bjelina",
+   "street": "",
+   "note": "cijela mjesta - slomljeni stupovi na dalekovodu",
+   "time": "09:00 - 13:00",
+   "unplanned": true
+  },
+  {
+   "day": "04.12.2026",
+   "place": "Petrčane Donje",
+   "street": "Punta Radman",
    "note": "",
-   "time": "08:00 - 12:00",
+   "time": "12:00 - 14:00",
    "unplanned": false
   },
   {
@@ -91,18 +99,18 @@
   },
   {
    "day": "04.12.2026",
-   "place": "Kožino",
-   "street": "Put sv.Bartula",
+   "place": "Vir",
+   "street": "Put Spavalice",
    "note": "",
-   "time": "08:30 - 13:00",
+   "time": "08:00 - 12:00",
    "unplanned": false
   },
   {
    "day": "04.12.2026",
-   "place": "Petrčane Donje",
-   "street": "Punta Radman",
+   "place": "Kožino",
+   "street": "Put sv.Bartula",
    "note": "",
-   "time": "12:00 - 14:00",
+   "time": "08:30 - 13:00",
    "unplanned": false
   }
  ],
