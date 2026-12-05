@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:15:41.920504+00:00",
+ "updated": "2026-12-05T07:31:02.448770+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Slobodna Dalmacija/Zadar",
-   "count": 7,
+   "count": 30,
    "ok": true,
    "feed": null,
    "errors": []
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -94,7 +96,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 13,
+   "count": 12,
    "ok": true,
    "feed": null,
    "errors": []
