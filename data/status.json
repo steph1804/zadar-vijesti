@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T16:45:41.686921+00:00",
+ "updated": "2026-12-05T17:01:13.478948+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -175,8 +175,8 @@
   },
   {
    "name": "tportal",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -287,8 +287,8 @@
   },
   {
    "name": "Sportske novosti",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
