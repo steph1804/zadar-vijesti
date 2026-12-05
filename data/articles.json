@@ -1,5 +1,54 @@
 [
  {
+  "title": "Radio Zadar stiže na Advent! Program uživo u subotu s Foruma, uz glazbu, druženje i blagdansku atmosferu!",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/radio-zadar-stize-na-advent-program-uzivo-u-subotu-s-foruma-uz-glazbu-druzenje-i-blagdansku-atmosferu--13044889",
+  "date": "2026-12-05T07:08:56+00:00",
+  "summary": "Adventska atmosfera ove će subote dodatno oživjeti zadarski Forum, gdje će se slušateljima i posjetiteljima pridružiti i ekipa HRT – Radio Zadra. U središtu grada pripremaju poseban program uživo, uz dobru glazbu, druženje i blagdanski ugođaj.",
+  "image": "https://api.hrt.hr/media/c1/4b/web-20261205070804.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/c1/4b/web-20261205070804.webp"
+ },
+ {
+  "title": "Sunčano u Zadru i okolici, ali bura neće popuštati! Mjestimice mogući i olujni udari",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/suncano-u-zadru-i-okolici-ali-bura-nece-popustati-mjestimice-moguci-i-olujni-udari/",
+  "date": "2026-12-05T07:05:09+00:00",
+  "summary": "Na Jadranu će danas prevladavati pretežno sunčano vrijeme, a takve će prilike biti i u Zadru te većem dijelu Zadarske županije. Ipak, ugodne sunčane sate pratit će umjerena i jaka bura, koja će mjestimice imati i olujne udare.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/7934143.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/7934143.jpg"
+ },
+ {
+  "title": "Zadar se dugo mučio s Alkarom, na kraju su nijanse presudile",
+  "link": "https://ezadar.net.hr/sport/3593482/zadar-se-dugo-mucio-s-alkarom-na-kraju-su-nijanse-presudile/",
+  "date": "2026-12-05T07:03:13+00:00",
+  "summary": "U 10. kolu SuperSport Premijer lige košarkaši Zadra su, teže od očekivanja, pobijedili Alkar rezultatom 85:79 (23:31, 19:16, 21:13, 22:19). Sve do posljednjih sekundi vodila se neizvjesna borba, u kojoj",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/zadar_alkar_041226-13-mirceta-1536x1051-73b378d0311ec7e4ea0ca805-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   8.0,
+   29.2,
+   35.0,
+   73.0
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/zadar_alkar_041226-13-mirceta-1536x1051-73b378d0311ec7e4ea0ca805-1052x696.jpg"
+ },
+ {
   "title": "Vikend u Zadru i okolici u znaku koncerata, Adventa i blagdana sv. Nikole – donosimo mali vodič",
   "link": "https://ezadar.net.hr/zabava/3593442/vikend-u-zadru-i-okolici-u-znaku-koncerata-adventa-i-blagdana-sv-nikole-donosimo-mali-vodic/",
   "date": "2026-12-05T06:45:00+00:00",
@@ -182,7 +231,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-prezivio-sinjski-juris-i-ostao-neporazen-u-domacem-prvenstvu-15771792",
   "date": "2026-12-04T20:04:55+00:00",
   "summary": "ZADAR – ALKAR 85:79 (23:31, 19:16, 21:13, 22:19) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 800. Suci: Roglić, Bajramović, Copić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796453940",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796454541",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -196,7 +245,7 @@
    28.3,
    87.2
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796453940"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796454541"
  },
  {
   "title": "Zadrani na teškoj muci protiv Sinjana, Ogden i Mihailović u samoj završnici slomili nadanja gostiju",
@@ -4909,61 +4958,6 @@
    86.2
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-61.jpg"
- },
- {
-  "title": "Juniori Zadra bolji od Diadore, u prvoj četvrtini ubacili 45 poena",
-  "link": "https://kkzadar.hr/juniori-zadra-bolji-od-diadore-u-prvoj-cetvrtini-ubacili-45-poena/",
-  "date": "2026-12-02T20:24:54+00:00",
-  "summary": "U još jednom gradskom derbiju juniori Zadra u U-18 ligi Dalmacije pobijedili su Diadoru rezultatom 115:74 (45:14, 17:18, 31:25, 22:17). Mladi igrači Zadra utakmicu su odlučili već u prvoj četvrtini, kada su ubacili 45 poena i napravili više od 30 poena prednosti.",
-  "image": "https://kkzadar.hr/wp-content/uploads/2026/11/juniori-11-2026-18-bajkovic.jpg",
-  "source": "KK Zadar",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://kkzadar.hr/novosti/",
-  "face": [
-   19.0,
-   36.7,
-   34.3,
-   80.9
-  ],
-  "face_img": "https://kkzadar.hr/wp-content/uploads/2026/11/juniori-11-2026-18-bajkovic.jpg"
- },
- {
-  "title": "Policija potvrdila što je prevozio 25-godišnjak upucan tijekom postupanja kod Zadra",
-  "link": "https://www.dalmacijanews.hr/clanak/policija-potvrdila-sto-je-prevozio-25-godisnjak-upucan-tijekom-postupanja-kod-zadra/",
-  "date": "2026-12-02T20:10:02+00:00",
-  "summary": "Zadarska policija objavila je nove informacije o dramatičnom događaju koji se danas odvio na Jadranskoj magistrali kod Poličnika, gdje je tijekom policijskog postupanja došlo do pucnjave, a 25-godišnji vozač završio je s prostrijelnom ozljedom glave. – Policijski službenici u suradnji sa Županijskim državnim…",
-  "image": "https://www.dalmacijanews.hr/wp-content/uploads/2026/06/ChatGPT-Image-1.-lip-2026.-11_34_45-1024x683.png",
-  "source": "Dalmacija News",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.dalmacijanews.hr/",
-  "face": null,
-  "face_img": "https://www.dalmacijanews.hr/wp-content/uploads/2026/06/ChatGPT-Image-1.-lip-2026.-11_34_45-1024x683.png"
- },
- {
-  "title": "Jedan od vodećih psihijatara: ‘Svjedočio sam brojnim sputavanjima. Nekad ni pet ljudi nije dovoljno da svlada agresivnog pacijenta’",
-  "link": "https://www.telegram.hr/velike-price/jedan-od-vodecih-psihijatara-svjedocio-sam-brojnim-sputavanjima-nekad-ni-pet-ljudi-nije-dovoljno-da-svlada-agresivnog-pacijenta/",
-  "date": "2026-12-02T20:07:50+00:00",
-  "summary": "Goran Arbanas, pročelnik Zavoda za forenzičku psihijatriju u Vrapču, dugo je razgovarao s Telegramovim reporterom",
-  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/tg-naslovna-2026-12-02-1-2-150x150.jpg",
-  "source": "Telegram",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.telegram.hr/",
-  "face": [
-   25.6,
-   44.5,
-   72.7,
-   83.9
-  ],
-  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/tg-naslovna-2026-12-02-1-2-150x150.jpg"
  },
  {
   "title": "Drama kod Zadra: Policijski metak mladiću završio u glavi. Navodno bacao drogu i pokušao pregaziti policajca…",
