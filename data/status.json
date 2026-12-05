@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:45:52.392160+00:00",
+ "updated": "2026-12-05T08:01:15.430463+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Znet",
-   "count": 4,
+   "count": 3,
    "ok": true,
    "feed": null,
    "errors": []
