@@ -1,12 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Linije u prekidu, 05.12.2026",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-05122026",
-   "date": "2026-12-05T05:33:00+00:00",
-   "summary": "Red plovidbe u subotu , 05.12."
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
@@ -75,6 +68,10 @@
  "power": [],
  "water": [
   {
+   "day": "2026-12-05",
+   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Golemi, opskrba vodom je privremeno obustavljena u zapadnom dijelu mjesta Privlaka. Radovi na sanaciji oštećenja su u toku i normalizacija vodoopskrbe očekuje se do 14 sati."
+  },
+  {
    "day": "2026-12-03",
    "text": "Građevinski radovi tvrtke TIM d.o.o. Nadin planirani za petak 04.12.2026. odgađaju se za ponedjeljak 07.12.2026. U vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
   },
@@ -93,10 +90,6 @@
   {
    "day": "2026-11-30",
    "text": "Zbog radova na vodoopskrbnom sustavu, u srijedu 02.12.2026., u vremenu od 08:00 do 13:00 sati, opskrba vodom će biti privremeno obustavljena u gradu Zadru, u sljedećim ulicama:  • Josipa Jurja Strossmayera - od kućnog broja 12 pa do kraja ulice  • Brodarska ulica  • Prilaz Stara Voštarnica  • Ivana Brkanovića  • Rikarda Katalinića Jeretova - kućni brojevi 7 i 9"
-  },
-  {
-   "day": "2026-11-26",
-   "text": "Zbog hitne intervencije zbog puknuća cijevi, opskrba vodom trenutno je obustavljena u gradu Zadru, na Poluotoku, u predjelu Kampo Kaštelo.  Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom ranih poslijepodnevnih sati."
   }
  ],
  "reddit": null,
