@@ -384,8 +384,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-05T10:02:33.651737+00:00",
+  "fetched": "2026-12-05T11:02:33.863791+00:00",
   "items": [
+   {
+    "id": "eUod5JLnqvc",
+    "title": "Neustrašivi i u trećoj dobi",
+    "channel": "Hrvatska radiotelevizija",
+    "date": "2026-12-04T21:00:10+00:00",
+    "link": "https://www.youtube.com/watch?v=eUod5JLnqvc",
+    "image": "https://i.ytimg.com/vi/eUod5JLnqvc/mqdefault.jpg"
+   },
    {
     "id": "sOSatGLHcZQ",
     "title": "Zadarska županija traži studiju utjecaja na okoliš",
@@ -497,14 +505,6 @@
     "date": "2026-11-25T09:19:13+00:00",
     "link": "https://www.youtube.com/watch?v=MvRVvOA_Nk8",
     "image": "https://i.ytimg.com/vi/MvRVvOA_Nk8/mqdefault.jpg"
-   },
-   {
-    "id": "EgiNrElGgH0",
-    "title": "🎡 Adventni kolo u Zadru ✨️ Panoramski kotač Zadar 🎡 #zadar #adventnikolo #panoramskikotač #advent",
-    "channel": "Dalmacija, klapa & more",
-    "date": "2026-11-24T18:19:54+00:00",
-    "link": "https://www.youtube.com/watch?v=EgiNrElGgH0",
-    "image": "https://i.ytimg.com/vi/EgiNrElGgH0/mqdefault.jpg"
    }
   ]
  }
