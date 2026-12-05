@@ -1,12 +1,6 @@
 {
  "Jadrolinija": [
   {
-   "title": "Linije u prekidu, 05.12.2026",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-05122026",
-   "date": "2026-12-05T05:33:00+00:00",
-   "summary": "Red plovidbe u subotu , 05.12."
-  },
-  {
    "title": "Linije u prekidu, 06.12.2026",
    "link": "https://www.jadrolinija.hr/news-single/u-prekidu-06122026",
    "date": "2026-12-05T19:10:49+00:00",
@@ -76,9 +70,70 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-07T06:30:00",
+   "est": "2026-12-07T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-07T15:10:00",
+   "est": "2026-12-07T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-07T15:40:00",
+   "est": "2026-12-07T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "07.12.2026",
+   "place": "Biljanje Donje",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "09:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "07.12.2026",
+   "place": "Donji Zemunik",
+   "street": "predio Marušići",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "07.12.2026",
+   "place": "Privlaka",
+   "street": "Alojzija Stepinca kod kućnog br. 120",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-05",
@@ -390,7 +445,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-05T22:03:23.026316+00:00",
+  "fetched": "2026-12-05T23:03:27.810204+00:00",
   "items": [
    {
     "id": "eUod5JLnqvc",
