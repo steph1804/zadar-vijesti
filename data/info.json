@@ -1,6 +1,12 @@
 {
  "Jadrolinija": [
   {
+   "title": "Linije u prekidu, 06.12.2026",
+   "link": "https://www.jadrolinija.hr/news-single/u-prekidu-06122026",
+   "date": "2026-12-05T19:10:49+00:00",
+   "summary": "Red plovidbe za nedjelju, 06.12."
+  },
+  {
    "title": "Linije u prekidu, 05.12.2026",
    "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-05122026",
    "date": "2026-12-05T05:33:00+00:00",
@@ -73,32 +79,7 @@
   }
  ],
  "power": [],
- "water": [
-  {
-   "day": "2026-12-05",
-   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Golemi, opskrba vodom je privremeno obustavljena u zapadnom dijelu mjesta Privlaka. Radovi na sanaciji oštećenja su u toku i normalizacija vodoopskrbe očekuje se do 14 sati."
-  },
-  {
-   "day": "2026-12-03",
-   "text": "Građevinski radovi tvrtke TIM d.o.o. Nadin planirani za petak 04.12.2026. odgađaju se za ponedjeljak 07.12.2026. U vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
-  },
-  {
-   "day": "2026-12-03",
-   "text": "Zbog izvođenja građevinskih radova tvrtke TIM d.o.o. Nadin, u petak 04. 12. 2026., u vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
-  },
-  {
-   "day": "2026-12-01",
-   "text": "Obavještavaju se potrošači da je analizom uzoraka vode od strane Vodovoda d.o.o. Zadar   utvrđeno  da je voda u potpunosti zdravstveno ispravna ,  te   nema više znakova      zamućenosti,    stoga obavijest od 13. studenog 2026. godine prestaje važiti."
-  },
-  {
-   "day": "2026-11-30",
-   "text": "Zbog hitne intervencije zbog puknuća cijevi, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:  - Braće Miroslava i Janka Perice, između Puta Kotlara i kućnog broja 10 (trafika)  - Vlatka Mačeka, između Šestanskog Prolaza i Puta Kotlara  - Tita Strozzija  - Vanje Radauša  - Nikole Jerolimova  - Galovačka  Poteškoće u vodoopskrbi moguće su i u okolnim ulicama  Ekipe Vodovoda nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo do 15:00 sati."
-  },
-  {
-   "day": "2026-11-30",
-   "text": "Zbog radova na vodoopskrbnom sustavu, u srijedu 02.12.2026., u vremenu od 08:00 do 13:00 sati, opskrba vodom će biti privremeno obustavljena u gradu Zadru, u sljedećim ulicama:  • Josipa Jurja Strossmayera - od kućnog broja 12 pa do kraja ulice  • Brodarska ulica  • Prilaz Stara Voštarnica  • Ivana Brkanovića  • Rikarda Katalinića Jeretova - kućni brojevi 7 i 9"
-  }
- ],
+ "water": null,
  "reddit": null,
  "retro": [
   {

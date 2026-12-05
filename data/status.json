@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:01:14.060097+00:00",
+ "updated": "2026-12-05T18:15:45.640296+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -117,12 +117,10 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 4,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.bolnica-zadar.hr/feed/: unclosed CDATA section: line 103, column 0"
-   ]
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
@@ -147,7 +145,7 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
