@@ -1,13 +1,39 @@
 {
  "Jadrolinija": [
   {
-   "title": "Linije u prekidu,04.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu04122026",
-   "date": "2026-12-03T19:40:00+00:00",
-   "summary": "Red plovidbe za Petak 04.12.2026"
+   "title": "Linije u prekidu, 05.12.2026",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-05122026",
+   "date": "2026-12-05T05:33:00+00:00",
+   "summary": "Red plovidbe u subotu , 05.12."
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
+   "date": "2026-12-04T08:29:43+00:00"
+  },
+  {
+   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
+   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
+   "date": "2026-11-27T09:32:49+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
+   "date": "2026-11-27T09:00:38+00:00"
+  },
+  {
+   "title": "Obavijest za autobusnu liniju Kolodvor – Crvene kuće – Supernova",
+   "link": "https://liburnija-zadar.hr/obavijest-za-autobusnu-liniju-kolodvor-crvene-kuce-supernova/",
+   "date": "2026-11-26T11:39:39+00:00"
+  },
+  {
+   "title": "Obavijest za liniju Dračevac",
+   "link": "https://liburnija-zadar.hr/obavijest-za-liniju-dracevac-2/",
+   "date": "2026-11-23T09:39:31+00:00"
+  }
+ ],
  "flights": [
   {
    "dir": "dolazak",

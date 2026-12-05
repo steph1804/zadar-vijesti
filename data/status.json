@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:30:57.574571+00:00",
+ "updated": "2026-12-05T04:45:42.834184+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -126,12 +126,10 @@
   },
   {
    "name": "Liburnija Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://liburnija-zadar.hr/category/novosti/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Policija Zadar",
