@@ -1,5 +1,25 @@
 [
  {
+  "title": "Smije li policija pucati? Cvrtila: Zakonski okvir nejasan i policajcima",
+  "link": "https://vijesti.hrt.hr/hrvatska/smije-li-policija-pucati-cvrtila-zakonski-okvir-nejasan-i-policajcima-13044977",
+  "date": "2026-12-05T10:04:59+00:00",
+  "summary": "Nakon nedavnog slučaja kod Poličnika nedaleko od Zadra, kada je policajka pucala prema bjeguncu u automobilu koji je prethodno pokušao pregaziti policajca na dužnosti, u javnosti se ponovno otvorilo pitanje policijskih ovlasti i opravdanosti uporabe vatrenog oružja.",
+  "image": "https://api.hrt.hr/media/6d/d5/740x438-studio-4-frame-201969-20261205093414.jpg",
+  "source": "HRT",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://vijesti.hrt.hr/",
+  "face": [
+   26.9,
+   41.5,
+   12.5,
+   84.7
+  ],
+  "face_img": "https://api.hrt.hr/media/6d/d5/740x438-studio-4-frame-201969-20261205093414.jpg"
+ },
+ {
   "title": "U Jadranu se događa nešto zabrinjavajuće, ribari upozoravaju na posljedice koje bi mogle biti katastrofalne",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/u-jadranu-se-dogada-nesto-zabrinjavajuce-ribari-upozoravaju-na-posljedice-koje-bi-mogle-biti-katastrofalne/",
   "date": "2026-12-05T10:00:22+00:00",
@@ -948,7 +968,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-prezivio-sinjski-juris-i-ostao-neporazen-u-domacem-prvenstvu-15771792",
   "date": "2026-12-04T20:04:55+00:00",
   "summary": "ZADAR – ALKAR 85:79 (23:31, 19:16, 21:13, 22:19) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 800. Suci: Roglić, Bajramović, Copić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796464680",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796465732",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -962,7 +982,7 @@
    28.3,
    87.2
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796464680"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/04/f_40076480_1280.jpg?1796465732"
  },
  {
   "title": "Zadrani na teškoj muci protiv Sinjana, Ogden i Mihailović u samoj završnici slomili nadanja gostiju",
@@ -4935,20 +4955,6 @@
    56.8
   ],
   "face_img": "https://api.hrt.hr/media/d8/a6/pxl-300424-113847841-20240504133058.webp"
- },
- {
-  "title": "Nasadi objavili popis zahtjeva za grobna mjesta na novom groblju u Crnom",
-  "link": "https://radio.hrt.hr/radio-zadar/vijesti/nasadi-objavili-popis-zahtjeva-za-grobna-mjesta-na-novom-groblju-u-crnom-13041474",
-  "date": "2026-12-03T08:53:21+00:00",
-  "summary": "Na popisu su 1.853 zahtjeva, a Nasadi će ga ažurirati jednom mjesečno.",
-  "image": "https://api.hrt.hr/media/08/4f/siz-705611-20261203085313.webp",
-  "source": "HRT Radio Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://radio.hrt.hr/radio-zadar",
-  "face": null,
-  "face_img": "https://api.hrt.hr/media/08/4f/siz-705611-20261203085313.webp"
  },
  {
   "title": "VIKEND NA VIŠNJIKU –  Košarka, odbojka, vaterpolo…",
