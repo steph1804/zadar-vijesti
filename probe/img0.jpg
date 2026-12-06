@@ -1,100 +1,105 @@
-<!doctype html>
-<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vijesti iz Zadra po danima – idassa.click</title><meta name="description" content="Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije."><link rel="canonical" href="https://idassa.click/dan/"><link rel="icon" href="../favicon.png"><meta property="og:type" content="website"><meta property="og:title" content="Vijesti iz Zadra po danima – idassa.click"><meta property="og:description" content="Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije."><meta property="og:url" content="https://idassa.click/dan/"><meta property="og:image" content="https://idassa.click/share.png"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vijesti iz Zadra po danima", "url": "https://idassa.click/dan/"}</script><style>
-:root{--bg:#f4f6f9;--card:#fff;--ink:#17202a;--muted:#5e6c78;--blue:#3466ad;--dot:#ee6636;--line:#e3e8ee}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1620;--card:#17212d;--ink:#e8edf2;--muted:#9aa8b5;--blue:#7aa7e6;--line:#26323f}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-header{background:color-mix(in srgb,var(--card) 88%,transparent);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.bar{max-width:760px;margin:0 auto;padding:0 16px;height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{line-height:0;text-decoration:none;font-weight:800;font-size:22px;color:var(--blue)}.logo span{color:var(--muted)}
-.wordmark{height:28px;width:auto;display:block}.wordmark .w{fill:#1968b3}.wordmark .dot{fill:#ff5a1f}.wordmark .c{fill:var(--muted)}
-@media (prefers-color-scheme:dark){.wordmark .w{fill:#63bdf0}.wordmark .dot{fill:#ff8a65}}
-.back{color:var(--blue);text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);padding:7px 14px;border-radius:999px;background:var(--card)}
-.prog{height:3px;background:transparent}.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff5a1f,#f5b301)}
-main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
-article{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;overflow:hidden}
-.promo{background:#f5b301;color:#1d1d1d;padding:2px 8px;border-radius:999px;margin-right:6px}
-.promo-note{margin:0 0 8px;font-size:13px;color:var(--muted)}
-.kick{font-size:13px;font-weight:700;color:var(--dot);text-transform:uppercase;letter-spacing:.06em}
-h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:6px 0 8px;letter-spacing:-.01em}
-.meta{color:var(--muted);font-size:14px;margin:12px 0 18px;display:flex;align-items:center;gap:10px}
-.meta b{display:block;color:var(--ink);font-size:15px}
-.av{flex:none;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#1968b3,#63bdf0);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}
-.lead{font-size:19px;font-weight:500}
-.cover{margin:0 -20px 18px;width:calc(100% + 40px);max-width:none;display:block;max-height:520px;object-fit:cover;border-radius:0}
-article h2{font-size:23px;line-height:1.3;margin:34px 0 10px;padding-left:14px;border-left:4px solid var(--dot)}
-article ul{list-style:none;padding:0;margin:14px 0}
-article ul li{position:relative;padding:10px 12px 10px 42px;margin:8px 0;background:var(--bg);border-radius:12px}
-article ul li::before{content:"";position:absolute;left:12px;top:14px;width:20px;height:20px;border-radius:50%;background:#1968b3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 12 4 4 8-8'/%3E%3C/svg%3E") center/12px no-repeat}
-blockquote{font-size:19px}
-article img{max-width:100%;height:auto;border-radius:10px}
-figure{margin:18px 0}figcaption{color:var(--muted);font-size:14px;margin-top:4px}
-blockquote{margin:16px 0;padding:4px 0 4px 16px;border-left:4px solid var(--dot);color:var(--muted)}
-a{color:var(--blue)}
-.gal{margin:30px -20px 0;background:#0e1726;color:#fff;padding:18px 0 14px;border-radius:0}
-.gal-head{display:flex;align-items:baseline;justify-content:space-between;padding:0 20px 12px}
-.gal-head b{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#f5b301}
-.gal-head span{font-size:14px;color:#aab4c3;font-variant-numeric:tabular-nums}
-.stage{position:relative}
-.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;scroll-behavior:smooth}
-.track::-webkit-scrollbar{display:none}
-.slide{flex:0 0 100%;scroll-snap-align:center;height:min(62vh,540px);display:flex;align-items:center;justify-content:center;padding:0 12px;cursor:zoom-in}
-.slide img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.45)}
-.nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0e1726;font-size:22px;line-height:44px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:opacity .2s}
-.nav.prev{left:10px}.nav.next{right:10px}.nav[disabled]{opacity:0;pointer-events:none}
-.thumbs{display:flex;gap:8px;overflow-x:auto;padding:14px 20px 4px;scrollbar-width:none}
-.thumbs::-webkit-scrollbar{display:none}
-.thumbs button{flex:0 0 76px;height:56px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;background:#1d2a3d;cursor:pointer;opacity:.55;transition:opacity .2s,border-color .2s}
-.thumbs button.on{opacity:1;border-color:#f5b301}
-.thumbs img{width:100%;height:100%;object-fit:cover;border-radius:0;display:block}
-@media(min-width:760px){.gal{margin:30px 0 0;border-radius:14px}}
-.cta{margin:30px 0 4px;padding:22px;border-radius:16px;background:linear-gradient(135deg,#1968b3,#0e4a86);color:#fff;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.cta b{display:block;font-size:20px;margin-bottom:2px}.cta span{opacity:.88;font-size:15px}
-.cta a{background:#f5b301;color:#1d1d1d;font-weight:800;text-decoration:none;padding:12px 20px;border-radius:999px;white-space:nowrap}
-.share{margin-top:26px;padding-top:18px;border-top:1px solid var(--line);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.share>span{width:100%;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.share a,.share button{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:15px;font-weight:600;border:0;background:var(--bg);color:var(--ink);padding:9px 16px;border-radius:999px;text-decoration:none;cursor:pointer}
-.share svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.share .fb{background:#1877f2;color:#fff}.share .wa{background:#25d366;color:#fff}
-.more{max-width:760px;margin:0 auto;padding:0 16px 40px}
-.more h2{display:flex;align-items:center;gap:10px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 14px}
-.more h2 span{width:9px;height:9px;border-radius:50%;background:#ff5a1f}
-.ng{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
-.nc{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--ink);transition:transform .15s}
-.nc:hover{transform:translateY(-2px)}
-.nc img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--line)}
-@media(max-width:600px){.ng{grid-template-columns:1fr;gap:10px}.nc{flex-direction:row}.nc img{width:110px;aspect-ratio:1;flex:none}.nc span{font-size:14px;padding:10px 12px}}
-.nc span{padding:10px 12px 14px;font-weight:700;font-size:15px;line-height:1.35}
-.nc small{display:block;color:var(--dot);font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.05em;margin-bottom:3px}
-.all{display:inline-block;margin-top:16px;font-weight:700;text-decoration:none}
-footer{background:#0b1622;color:#aab4c3;font-size:14px;padding:34px 16px 40px}
-.fin{max-width:760px;margin:0 auto}
-.flogo{display:inline-block;line-height:0}footer .wordmark{height:30px}footer .wordmark .w{fill:#fff}footer .wordmark .c{fill:#63bdf0}
-footer p{max-width:46ch;margin:12px 0 16px;color:#d6dde6}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 16px;margin-bottom:16px}footer nav a{color:#fff;text-decoration:none;font-weight:600}
-#lb{position:fixed;inset:0;background:#060a12;display:none;z-index:9}
-#lb.on{display:block}
-#lb .track{height:100%}
-#lb .slide{height:100%;padding:56px 8px;cursor:default}
-#lb .slide img{border-radius:4px;box-shadow:none}
-#lb .x{position:absolute;top:8px;right:12px;font-size:36px;background:none;border:0;color:#fff;cursor:pointer;z-index:2}
-#lb .cnt{position:absolute;top:18px;left:18px;color:#cfd6e0;font-size:15px;font-variant-numeric:tabular-nums}
-#lb .nav{z-index:2}
-@media(max-width:600px){.nav{width:38px;height:38px;line-height:38px;font-size:19px}}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<link rel="icon" type="image/png" sizes="32x32" href="//static.zgo.at/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="//static.zgo.at/favicon/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="//static.zgo.at/favicon/apple-touch-icon.png">
+<link rel="mask-icon" href="//static.zgo.at/favicon/safari-pinned-tab.svg" color="#9a15a4">
+<meta name="msapplication-TileColor" content="#9f00a7">
+<meta name="theme-color" content="#ffffff">
 
-.day{max-width:760px;margin:0 auto;padding:26px 16px 40px}
-.day h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:6px 0 12px;letter-spacing:-.02em}
-.day .kick{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--dot)}
-.day .intro{color:var(--muted);margin:0 0 22px}
-.day h2{display:flex;align-items:center;gap:10px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:30px 0 12px}
-.day h2 span{width:4px;height:16px;border-radius:2px;background:var(--dot)}
-.it{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}
-.it a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;line-height:1.35}
-.it a:hover{color:var(--blue)}
-.it small{display:block;color:var(--muted);font-size:13px;margin:4px 0 0}
-.it p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
-.dnav{display:flex;justify-content:space-between;gap:10px;margin:30px 0 0;flex-wrap:wrap}
-.dnav a{color:var(--blue);text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;background:var(--card)}
-.arch{list-style:none;padding:0;margin:0}.arch li{border-bottom:1px solid var(--line)}
-.arch a{display:flex;justify-content:space-between;gap:10px;padding:12px 2px;color:var(--ink);text-decoration:none}
-.arch a span{color:var(--muted);font-size:14px}
-</style></head><body><header><div class="bar"><a class="logo" href="../" aria-label="idassa.click – naslovnica"><svg viewBox="0 -2 229 56" class="wordmark" role="img" aria-label="idassa.click"><g class="w"><path transform="translate(0.0 52) scale(0.0244140625 -0.0244140625)" d="M96 0H440V1056H96Z"/><path transform="translate(13.1 52) scale(0.0244140625 -0.0244140625)" d="M509 -23C648 -23 758 40 813 163H814V0H1155V1490H810V914H809C742 1026 643 1079 506 1079C238 1079 52 853 52 530C52 196 232 -23 509 -23ZM605 252C479 252 401 356 401 530C401 702 479 805 605 805C735 805 824 697 824 530C824 361 735 252 605 252Z"/><path transform="translate(43.6 52) scale(0.0244140625 -0.0244140625)" d="M419 -18C568 -18 663 34 726 148H730V0H1066V711C1066 944 897 1079 590 1079C284 1079 111 943 96 714H416C423 786 482 832 578 832C669 832 725 789 725 726V721C725 658 656 643 467 627C242 609 57 532 57 295C57 85 208 -18 419 -18ZM524 207C440 207 383 246 383 311C383 380 449 418 541 432C626 446 691 459 728 476V380C728 276 639 207 524 207Z"/><path transform="translate(72.0 52) scale(0.0244140625 -0.0244140625)" d="M562 -26C858 -26 1058 120 1058 337C1058 494 956 585 739 625L527 664C454 678 413 707 413 751C413 803 465 842 555 842C646 842 712 787 714 713H1031C1025 938 838 1078 543 1078C249 1078 70 944 70 735C70 568 181 461 389 424L580 390C664 375 708 347 708 301C708 248 652 211 557 211C456 211 395 260 385 338H46C65 113 270 -26 562 -26Z"/><path transform="translate(98.9 52) scale(0.0244140625 -0.0244140625)" d="M562 -26C858 -26 1058 120 1058 337C1058 494 956 585 739 625L527 664C454 678 413 707 413 751C413 803 465 842 555 842C646 842 712 787 714 713H1031C1025 938 838 1078 543 1078C249 1078 70 944 70 735C70 568 181 461 389 424L580 390C664 375 708 347 708 301C708 248 652 211 557 211C456 211 395 260 385 338H46C65 113 270 -26 562 -26Z"/><path transform="translate(125.9 52) scale(0.0244140625 -0.0244140625)" d="M419 -18C568 -18 663 34 726 148H730V0H1066V711C1066 944 897 1079 590 1079C284 1079 111 943 96 714H416C423 786 482 832 578 832C669 832 725 789 725 726V721C725 658 656 643 467 627C242 609 57 532 57 295C57 85 208 -18 419 -18ZM524 207C440 207 383 246 383 311C383 380 449 418 541 432C626 446 691 459 728 476V380C728 276 639 207 524 207Z"/></g><circle class="dot" cx="6.5" cy="16.8" r="6.2"/><g class="c"><path transform="translate(155.7 52) scale(0.0146484375 -0.0146484375)" d="M250 -18C345 -18 420 57 420 152C420 246 345 322 250 322C156 322 81 246 81 152C81 57 156 -18 250 -18Z"/><path transform="translate(163.1 52) scale(0.0146484375 -0.0146484375)" d="M588 -24C869 -24 1071 153 1084 397H797C778 286 711 214 592 214C444 214 355 335 355 527C355 720 443 842 592 842C710 842 784 769 799 661H1084C1065 907 866 1080 588 1080C271 1080 58 854 58 527C58 200 270 -24 588 -24Z"/><path transform="translate(179.7 52) scale(0.0146484375 -0.0146484375)" d="M399 1490H104V0H399Z"/><path transform="translate(187.1 52) scale(0.0146484375 -0.0146484375)" d="M104 0H399V1056H104ZM251 1189C348 1189 419 1256 419 1346C419 1436 348 1503 251 1503C154 1503 83 1436 83 1346C83 1256 154 1189 251 1189Z"/><path transform="translate(194.5 52) scale(0.0146484375 -0.0146484375)" d="M588 -24C869 -24 1071 153 1084 397H797C778 286 711 214 592 214C444 214 355 335 355 527C355 720 443 842 592 842C710 842 784 769 799 661H1084C1065 907 866 1080 588 1080C271 1080 58 854 58 527C58 200 270 -24 588 -24Z"/><path transform="translate(211.1 52) scale(0.0146484375 -0.0146484375)" d="M104 0H399V335L484 429L795 0H1140L705 598L1118 1056H772L402 652H399V1490H104Z"/></g></svg></a><a class="back" href="../">← Sve vijesti</a></div></header><main class="day"><div class="kick">Arhiva</div><h1>Vijesti iz Zadra po danima</h1><p class="intro">Dnevni pregledi svih vijesti iz Zadra i Zadarske županije s lokalnih i nacionalnih portala.</p><ul class="arch"><li><a href="2026-12-06/"><b>nedjelja, 6. prosinca 2026.</b><span>9 vijesti</span></a></li><li><a href="2026-12-05/"><b>subota, 5. prosinca 2026.</b><span>81 vijesti</span></a></li><li><a href="2026-12-04/"><b>petak, 4. prosinca 2026.</b><span>92 vijesti</span></a></li></ul></main><footer><div class="fin"><a href="../" class="flogo" aria-label="idassa.click"><svg viewBox="0 -2 229 56" class="wordmark" role="img" aria-label="idassa.click"><g class="w"><path transform="translate(0.0 52) scale(0.0244140625 -0.0244140625)" d="M96 0H440V1056H96Z"/><path transform="translate(13.1 52) scale(0.0244140625 -0.0244140625)" d="M509 -23C648 -23 758 40 813 163H814V0H1155V1490H810V914H809C742 1026 643 1079 506 1079C238 1079 52 853 52 530C52 196 232 -23 509 -23ZM605 252C479 252 401 356 401 530C401 702 479 805 605 805C735 805 824 697 824 530C824 361 735 252 605 252Z"/><path transform="translate(43.6 52) scale(0.0244140625 -0.0244140625)" d="M419 -18C568 -18 663 34 726 148H730V0H1066V711C1066 944 897 1079 590 1079C284 1079 111 943 96 714H416C423 786 482 832 578 832C669 832 725 789 725 726V721C725 658 656 643 467 627C242 609 57 532 57 295C57 85 208 -18 419 -18ZM524 207C440 207 383 246 383 311C383 380 449 418 541 432C626 446 691 459 728 476V380C728 276 639 207 524 207Z"/><path transform="translate(72.0 52) scale(0.0244140625 -0.0244140625)" d="M562 -26C858 -26 1058 120 1058 337C1058 494 956 585 739 625L527 664C454 678 413 707 413 751C413 803 465 842 555 842C646 842 712 787 714 713H1031C1025 938 838 1078 543 1078C249 1078 70 944 70 735C70 568 181 461 389 424L580 390C664 375 708 347 708 301C708 248 652 211 557 211C456 211 395 260 385 338H46C65 113 270 -26 562 -26Z"/><path transform="translate(98.9 52) scale(0.0244140625 -0.0244140625)" d="M562 -26C858 -26 1058 120 1058 337C1058 494 956 585 739 625L527 664C454 678 413 707 413 751C413 803 465 842 555 842C646 842 712 787 714 713H1031C1025 938 838 1078 543 1078C249 1078 70 944 70 735C70 568 181 461 389 424L580 390C664 375 708 347 708 301C708 248 652 211 557 211C456 211 395 260 385 338H46C65 113 270 -26 562 -26Z"/><path transform="translate(125.9 52) scale(0.0244140625 -0.0244140625)" d="M419 -18C568 -18 663 34 726 148H730V0H1066V711C1066 944 897 1079 590 1079C284 1079 111 943 96 714H416C423 786 482 832 578 832C669 832 725 789 725 726V721C725 658 656 643 467 627C242 609 57 532 57 295C57 85 208 -18 419 -18ZM524 207C440 207 383 246 383 311C383 380 449 418 541 432C626 446 691 459 728 476V380C728 276 639 207 524 207Z"/></g><circle class="dot" cx="6.5" cy="16.8" r="6.2"/><g class="c"><path transform="translate(155.7 52) scale(0.0146484375 -0.0146484375)" d="M250 -18C345 -18 420 57 420 152C420 246 345 322 250 322C156 322 81 246 81 152C81 57 156 -18 250 -18Z"/><path transform="translate(163.1 52) scale(0.0146484375 -0.0146484375)" d="M588 -24C869 -24 1071 153 1084 397H797C778 286 711 214 592 214C444 214 355 335 355 527C355 720 443 842 592 842C710 842 784 769 799 661H1084C1065 907 866 1080 588 1080C271 1080 58 854 58 527C58 200 270 -24 588 -24Z"/><path transform="translate(179.7 52) scale(0.0146484375 -0.0146484375)" d="M399 1490H104V0H399Z"/><path transform="translate(187.1 52) scale(0.0146484375 -0.0146484375)" d="M104 0H399V1056H104ZM251 1189C348 1189 419 1256 419 1346C419 1436 348 1503 251 1503C154 1503 83 1436 83 1346C83 1256 154 1189 251 1189Z"/><path transform="translate(194.5 52) scale(0.0146484375 -0.0146484375)" d="M588 -24C869 -24 1071 153 1084 397H797C778 286 711 214 592 214C444 214 355 335 355 527C355 720 443 842 592 842C710 842 784 769 799 661H1084C1065 907 866 1080 588 1080C271 1080 58 854 58 527C58 200 270 -24 588 -24Z"/><path transform="translate(211.1 52) scale(0.0146484375 -0.0146484375)" d="M104 0H399V335L484 429L795 0H1140L705 598L1118 1056H772L402 652H399V1490H104Z"/></g></svg></a><p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p><nav><a href="../">Naslovnica</a><a href="../zadar/">Zadar</a><a href="../zupanija/">Županija</a><a href="../otoci/">Otoci</a><a href="../sport/">Sport</a><a href="../dan/">Vijesti po danima</a><a href="mailto:hello@idassa.click">Kontakt</a></nav><small>© 2026 idassa.click</small></div></footer><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "79a0c00648ae4f328af3ef589b0d24fd"}'></script></body></html>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>idassa – GoatCounter</title>
+	
+		<link rel="stylesheet" href="//static.zgo.at/vars.css?v=2c9b43be">
+		<link rel="stylesheet" href="//static.zgo.at/dark.css?v=2c9b43be" media="(prefers-color-scheme: dark)">
+	
+	<style>
+		@font-face {
+			font-family: 'Lato'; font-style: normal; font-weight: 400; font-display: fallback;
+			src: local('Lato'), local('Lato Regular'),
+				url('//static.zgo.at/fonts/latolatin.woff2') format('woff2');
+		}
+		@font-face {
+			font-family: 'Lato'; font-style: normal; font-weight: 700; font-display: fallback;
+			src: local('Lato Bold'), local('Lato Bold'),
+				url('//static.zgo.at/fonts/latolatin-bold.woff2') format('woff2');
+		}
+		@font-face {
+			font-family: 'Lato'; font-style: italic; font-weight: 400; font-display: fallback;
+			src: local('Lato Italic'), local('Lato Italic'),
+				url('//static.zgo.at/fonts/latolatin-italic.woff2') format('woff2');
+		}
+	</style>
+	<link rel="stylesheet" href="//static.zgo.at/shared.css?v=2c9b43be">
+	<link rel="stylesheet" href="//static.zgo.at/pikaday.css?v=2c9b43be">
+	<link rel="stylesheet" href="//static.zgo.at/backend.css?v=2c9b43be">
+	<style>.logged-in { display: none !important; }</style>
+</head>
+
+<body id="page-user-new">
+	<noscript>
+		<p>GoatCounter requires JavaScript enabled to function well; please allow JavaScript to run from static.zgo.at.</p>
+		
+	</noscript>
+
+	<nav class="center"></nav>
+
+	<div class="page">
+
+
+<h1>Sign in at idassa.goatcounter.com</h1>
+<form method="post" action="/user/requestlogin" class="vertical">
+	<label for="email">Email address</label>
+	<input type="email" name="email" id="email" value="" autofocus required><br>
+
+	<label for="password">Password</label>
+	<input type="password" name="password" id="password" required autocomplete="current-password"><br>
+	<button>Sign in</button>
+</form>
+
+<p><a href="/user/forgot">Forgot password?</a></p>
+
+
+	</div>
+
+	
+		<footer class="center cbox">
+	<div>
+		<a target="_blank" rel="noopener" href="https://www.goatcounter.com">Home</a><span> |</span>
+		<a href="/contact"   >Contact</a><span> |</span>
+		<a href="/help"      >Documentation</a><span> |</span>
+		<a href="/contribute">Contribute</a>
+	</div>
+	<div>
+		<a href="https://github.com/arp242/goatcounter"                target="_blank" rel="noopener">Source code</a><span> |</span>
+		<a href="https://nlnet.nl/project/GoatCounter/"                target="_blank" rel="noopener">NLnet NGI0</a><span> |</span>
+		<a href="https://github.com/sponsors/arp242"                   target="_blank" rel="noopener">GitHub sponsors</a><span> |</span>
+		<a href="https://www.producthunt.com/posts/goatcounter"        target="_blank" rel="noopener">Product Hunt</a><span> |</span>
+		<a href="https://alternativeto.net/software/goatcounter/about" target="_blank" rel="noopener">AlternativeTo</a>
+	</div>
+</footer>
+
+	
+
+	<span id="js-settings"
+		data-offset="60"
+		data-first-hit-at="1796587249"
+		data-websocket="true"
+		data-goatcounter-com="true"
+		data-dev="false"
+		
+		
+	>{&#34;twenty_four_hours&#34;:true,&#34;sunday_starts_week&#34;:false,&#34;language&#34;:&#34;en-GB&#34;,&#34;date_format&#34;:&#34;2 Jan ’06&#34;,&#34;number_format&#34;:8239,&#34;timezone&#34;:&#34;HR.Europe/Belgrade&#34;,&#34;widgets&#34;:[{&#34;n&#34;:&#34;pages&#34;,&#34;s&#34;:{&#34;limit_pages&#34;:10,&#34;limit_refs&#34;:10,&#34;style&#34;:&#34;line&#34;}},{&#34;n&#34;:&#34;totalpages&#34;,&#34;s&#34;:{&#34;align&#34;:false,&#34;no-events&#34;:false,&#34;style&#34;:&#34;line&#34;}},{&#34;n&#34;:&#34;toprefs&#34;,&#34;s&#34;:{&#34;key&#34;:null,&#34;limit&#34;:6}},{&#34;n&#34;:&#34;campaigns&#34;,&#34;s&#34;:{&#34;key&#34;:null,&#34;limit&#34;:6}},{&#34;n&#34;:&#34;browsers&#34;,&#34;s&#34;:{&#34;key&#34;:null,&#34;limit&#34;:6}},{&#34;n&#34;:&#34;systems&#34;,&#34;s&#34;:{&#34;key&#34;:null,&#34;limit&#34;:6}},{&#34;n&#34;:&#34;locations&#34;,&#34;s&#34;:{&#34;key&#34;:&#34;&#34;,&#34;limit&#34;:6}},{&#34;n&#34;:&#34;languages&#34;,&#34;s&#34;:{&#34;limit&#34;:6}},{&#34;n&#34;:&#34;sizes&#34;,&#34;s&#34;:{&#34;key&#34;:null,&#34;sort-count&#34;:false}}],&#34;views&#34;:[{&#34;name&#34;:&#34;default&#34;,&#34;filter&#34;:&#34;&#34;,&#34;group&#34;:0,&#34;period&#34;:&#34;week&#34;}],&#34;email_reports&#34;:0,&#34;fewer_numbers&#34;:false,&#34;fewer_numbers_lock_until&#34;:&#34;0001-01-01T00:00:00Z&#34;,&#34;theme&#34;:&#34;&#34;,&#34;datepicker&#34;:true}</span>
+	<span id="js-i18n">{&#34;dashboard/tooltip-event&#34;:&#34;%(unique) clicks; %(clicks) total clicks&#34;,&#34;dashboard/totals/num-visits&#34;:&#34;%(num-visits) visits&#34;,&#34;datepicker/keyboard&#34;:&#34;Use the arrow keys to pick a date&#34;,&#34;datepicker/month-next&#34;:&#34;Next month&#34;,&#34;datepicker/month-prev&#34;:&#34;Previous month&#34;,&#34;error/date-future&#34;:&#34;That would be in the future&#34;,&#34;error/date-mismatch&#34;:&#34;end date is before start date&#34;,&#34;error/date-past&#34;:&#34;That would be before the site’s creation&#34;,&#34;error/load-url&#34;:&#34;Could not load %(url): %(error)&#34;,&#34;nav-dash/filter-more-help&#34;:&#34;More help&#34;,&#34;nav-fash/filter-less-help&#34;:&#34;Less help&#34;,&#34;notify/saved&#34;:&#34;Saved!&#34;}</span>
+
+	<script crossorigin="anonymous" src="//static.zgo.at/jquery.js?v=2c9b43be"></script>
+	<script crossorigin="anonymous" src="//static.zgo.at/pikaday.js?v=2c9b43be"></script>
+	<script crossorigin="anonymous" src="//static.zgo.at/charty.js?v=2c9b43be"></script>
+	<script crossorigin="anonymous" src="//static.zgo.at/helper.js?v=2c9b43be"></script>
+	<script crossorigin="anonymous" src="//static.zgo.at/dashboard.js?v=2c9b43be"></script>
+	<script crossorigin="anonymous" src="//static.zgo.at/backend.js?v=2c9b43be"></script>
+</body>
+</html>
+
