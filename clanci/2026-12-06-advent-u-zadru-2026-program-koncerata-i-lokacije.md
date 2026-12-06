@@ -1,13 +1,13 @@
 ---
 title: "Advent u Zadru 2026: program koncerata do 2. siječnja i gdje je što"
-date: 2026-12-06T12:00
+date: 2026-12-06T08:05
 summary: >-
   Advent u Zadru traje do 2. siječnja 2027., a ove godine program je na tri
   lokacije: Trgu Petra Zoranića, Gradskoj tržnici i, prvi put, na Forumu.
   Donosimo sve koncerte do kraja Adventa, plan za doček Nove godine i
   savjete za obilazak.
 author: idassa.click
-draft: true
+draft: false
 ---
 Advent u Zadru počeo je 24. studenoga i traje do **2. siječnja 2027.** Organizira ga Turistička zajednica grada Zadra, a ovogodišnje izdanje najavljeno je kao najveće dosad: program je raspoređen na tri glavne lokacije na Poluotoku, uz uređeni atrij palače Cedulin.
 
@@ -15,7 +15,7 @@ Advent u Zadru počeo je 24. studenoga i traje do **2. siječnja 2027.** Organiz
 
 - **Trg Petra Zoranića:** glavna pozornica i najveći koncerti, uglavnom petkom i subotom navečer.
 - **Gradska tržnica:** "Božićni gramofon", večeri rocka, alternative i DJ programa za one koji traže nešto drugačije od zabavne glazbe.
-- **Forum:** novost ove godine. Obiteljska zona s dječjim sadržajima i koncertima, a uz Forum je najavljeno i klizalište.
+- **Forum:** novost ove godine. Obiteljska zona s dječjim sadržajima i koncertima. Klizališta ove godine nema, iako je bilo najavljeno.
 - **Atrij palače Cedulin:** mirniji kutak s jaslicama u prirodnoj veličini, dobar za šetnju s djecom.
 
 ## Koncerti do kraja Adventa
@@ -70,6 +70,6 @@ Advent je otvorio Mladen Grdović, a do danas su nastupili Leteći odred, Cambi,
 
 ## Korisno prije polaska
 
-- Satnice koncerata, radno vrijeme kućica i informacije o klizalištu objavljuje Turistička zajednica grada Zadra na [zadar.travel](https://zadar.travel). Program se zna promijeniti, pa ga provjerite na dan dolaska.
+- Satnice koncerata, i radno vrijeme kućica objavljuje Turistička zajednica grada Zadra na [zadar.travel](https://zadar.travel). Program se zna promijeniti, pa ga provjerite na dan dolaska.
 - Koncerti su na otvorenom. Ako puše jaka bura ili pada kiša, pratite obavijesti o mogućoj odgodi.
 - Sve vijesti o Adventu, prometu i vremenu skupljamo na [idassa.click](https://idassa.click).
