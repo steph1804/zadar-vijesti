@@ -1,5 +1,52 @@
 [
  {
+  "title": "Najava snimanja javnog okupljanja - 7. prosinca",
+  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-7-prosinca/18945",
+  "date": "2026-12-06T08:45:42.950273+00:00",
+  "summary": "Košarkaška utakmica \"AdmiralBet ABA\" lige",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/visnjik10.jpg"
+ },
+ {
+  "title": "Odlična predstava vaterpolista Zadra i uvjerljivo slavlje protiv KPK!",
+  "link": "https://radio.hrt.hr/radio-zadar/sport/odlicna-predstava-vaterpolista-zdara-i-uvjerljivo-slavlje-protiv-kpk--13046325",
+  "date": "2026-12-06T08:38:07+00:00",
+  "summary": "Vaterpolisti Zadra 1952 upisali su vrijednu pobjedu u 9. kolu Prvenstva Hrvatske. Na bazenu Višnjik svladali su korčulanski KPK rezultatom 15:10, u utakmici u kojoj su od početka nametnuli svoj ritam i kontrolirali rezultat.",
+  "image": "https://api.hrt.hr/media/61/43/vaterpolo-top-20261206083800.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/61/43/vaterpolo-top-20261206083800.webp"
+ },
+ {
+  "title": "Triple-double razigravača Jazina za četvrtu uzastopnu pobjedu zadarskog kluba",
+  "link": "https://ezadar.net.hr/sport/3593686/triple-double-razigravaca-jazina-za-cetvrtu-uzastopnu-pobjedu-zadarskog-kluba/",
+  "date": "2026-12-06T08:33:31+00:00",
+  "summary": "Jazine Arbanasi, razvojna momčad KK Zadar, ostvarile su novu pobjedu u 9. kolu Prve muške lige. Na parketu Višnjika bile su bolje od zagrebačke Hermes Analitice, koju su svladale rezultatom 100:85.",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/vito-76202fd0c91afdca365f5707-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   32.6,
+   48.2,
+   51.1,
+   57.3
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/vito-76202fd0c91afdca365f5707-1052x696.jpg"
+ },
+ {
   "title": "Zbog vožnje pod utjecajem alkohola dvoje vozača kažnjeno s 660 eura",
   "link": "https://zadarska-policija.gov.hr/vijesti/zbog-voznje-pod-utjecajem-alkohola-dvoje-vozaca-kaznjeno-s-660-eura-18954/18954",
   "date": "2026-12-06T08:31:02.649011+00:00",
@@ -245,7 +292,7 @@
   "face_img": "https://api.hrt.hr/media/60/32/jasenka-20261206070947.webp"
  },
  {
-  "title": "Sunčana nedjelja na Jadranu, u unutrašnjosti hladno i oblačno. Na snazi je i upozorenje zbog jake bure.",
+  "title": "Sunčana nedjelja na Jadranu, u unutrašnjosti hladno i oblačno. Na snazi je i upozorenje zbog jake bure",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/suncana-nedjelja-na-jadranu-u-unutrasnjosti-hladno-i-oblacno-na-snazi-je-i-upozorenje-zbog-jake-bure/",
   "date": "2026-12-06T07:09:09+00:00",
   "summary": "Na Jadranu te u unutrašnjosti Istre i Dalmacije danas će prevladavati pretežno sunčano vrijeme. U ostatku zemlje bit će oblačnije, lokalno uz slab snijeg, a u prvom dijelu dana ponegdje i uz rosulju koja se smrzava na hladnoj podlozi. Sunčanih razdoblja bit će u Lici, a poslijepodne su moguća i u središnjoj Hrvatskoj.",
@@ -475,6 +522,22 @@
    65.9
   ],
   "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/turizam.webp"
+ },
+ {
+  "title": "Zadrani potopili KPK i upisali četvrtu prvenstvenu pobjedu!",
+  "link": "https://sport023.hr/2026/12/05/zadrani-potopili-kpk-i-upisali-cetvrtu-prvenstvenu-pobjedu/",
+  "date": "2026-12-05T22:32:25+00:00",
+  "summary": "Vaterpolisti Zadra 1952 upisali su vrijednu pobjedu u 9. kolu Prvenstva Hrvatske. Na bazenu Višnjik svladali su korčulanski KPK rezultatom... Objava Zadrani potopili KPK i upisali četvrtu prvenstvenu pobjedu! pojavila se prvi puta na Sport023.",
+  "image": "https://sport023.hr/wp-content/uploads/2026/12/ova-vk-zadar-e1796545868126.jpg",
+  "source": "Sport023",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sport023.hr/",
+  "face": null,
+  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/ova-vk-zadar-e1796545868126.jpg"
  },
  {
   "title": "PRVA MUŠKA LIGA Novom uvjerljivom pobjedom Jazine se zagrijale za osminu finala Kupa Krešimir Ćosić",
@@ -4913,67 +4976,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2025/04/20250401135422_428587.webp"
- },
- {
-  "title": "“Oživjeti djeda” i drugi radovi Sandre Sterle na filmskoj večeri u Zadru",
-  "link": "https://zadarskilist.novilist.hr/ostalo/kultura/ozivjeti-djeda-i-drugi-radovi-sandre-sterle-na-filmskoj-veceri-u-zadru/",
-  "date": "2026-12-04T04:00:01+00:00",
-  "summary": "Galerija umjetnina Narodnog muzeja Zadar poziva na filmsku večer i razgovor s multimedijalnom umjetnicom Sandrom Sterle, koji će se održati u ponedjeljak, 7. prosinca 2026. godine, s početkom u 19 sati, u Polivalentnoj dvorani Providurove palače.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/06/8151114.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/06/8151114.jpg"
- },
- {
-  "title": "Dalmatinski grad izgradio 12 posebnih bazena za zaštitu od poplava, sada oko njih sadi još 120 stabala: Može li ovo biti primjer i Splitu?",
-  "link": "https://www.dalmacijadanas.hr/dalmatinski-grad-izgradio-12-posebnih-bazena-za-zastitu-od-poplava-sada-oko-njih-sadi-jos-120-stabala-moze-li-ovo-biti-primjer-i-splitu/",
-  "date": "2026-12-03T22:05:42+00:00",
-  "summary": "[ZAŠTITA OD BUJIČNIH POPLAVA] Zadar na području Bokanjca povezuje sustav zadržavanja oborinskih voda s ozelenjavanjem prostora. U prvoj fazi posađeno je 95 stabala, a nova faza donosi dodatnih 120",
-  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2019/12/omis_poplave_9.webp",
-  "source": "Dalmacija Danas",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.dalmacijadanas.hr/",
-  "face": null,
-  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2019/12/omis_poplave_9.webp"
- },
- {
-  "title": "Generacije Dalmatinaca ovdje su gledale filmove, a sada mu se sprema drugačija budućnost: Više od 500 ljudi potpisalo peticiju za spas kultnog kina",
-  "link": "https://www.dalmacijadanas.hr/generacije-dalmatinaca-ovdje-su-gledale-filmove-a-sada-mu-se-sprema-drugacija-buducnost-vise-od-500-ljudi-potpisalo-peticiju-za-spas-kultnog-kina/",
-  "date": "2026-12-03T21:56:06+00:00",
-  "summary": "[BORBA ZA KULTURNU BAŠTINU] Građani Zadra pokrenuli su inicijativu za očuvanje nekadašnjeg kina Pobjeda, kojem se najavljuje prenamjena. Traže konzervatorsko vrednovanje objekta, zaštitu njegovih obilježja i povratak filmskih projekcija",
-  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/kinno-pobjeda.webp",
-  "source": "Dalmacija Danas",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.dalmacijadanas.hr/",
-  "face": [
-   70.3,
-   76.8,
-   39.2,
-   41.2
-  ],
-  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/kinno-pobjeda.webp"
- },
- {
-  "title": "Velika preobrazba dalmatinske obale vrijedna 20 milijuna eura: Planiraju 672 veza za brodice, lukobran dug 300 metara i novu šetnicu uz more",
-  "link": "https://www.dalmacijadanas.hr/velika-preobrazba-dalmatinske-obale-vrijedna-20-milijuna-eura-planiraju-672-veza-za-brodice-lukobran-dug-300-metara-i-novu-setnicu-uz-more/",
-  "date": "2026-12-03T21:41:47+00:00",
-  "summary": "[VELIKI INFRASTRUKTURNI PROJEKT] Zadar je ugovorio izradu prostorno-planske dokumentacije za uređenje Dražanice i Maestrala. Zahvat uključuje rekonstrukciju dviju lučica, nove lukobrane, biciklističku stazu, zelenilo i uređenje dijela Trpimirove obale",
-  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/plaza-drazanica-zadar-1.webp",
-  "source": "Dalmacija Danas",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.dalmacijadanas.hr/",
-  "face": null,
-  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/plaza-drazanica-zadar-1.webp"
  },
  {
   "title": "Od 4. do 31. prosinca izmjena plovidbenog reda za trajektnu liniju Gaženica – Preko",
