@@ -445,8 +445,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-06T10:03:25.105247+00:00",
+  "fetched": "2026-12-06T11:03:26.644723+00:00",
   "items": [
+   {
+    "id": "ip_lu0tZiB0",
+    "title": "ZADAR Riva Stroll",
+    "channel": "Bob Zhong",
+    "date": "2026-12-05T08:54:11+00:00",
+    "link": "https://www.youtube.com/watch?v=ip_lu0tZiB0",
+    "image": "https://i.ytimg.com/vi/ip_lu0tZiB0/mqdefault.jpg"
+   },
    {
     "id": "eUod5JLnqvc",
     "title": "Neustrašivi i u trećoj dobi",
@@ -558,14 +566,6 @@
     "date": "2026-11-26T09:10:57+00:00",
     "link": "https://www.youtube.com/watch?v=hMOM2Eu2Rj0",
     "image": "https://i.ytimg.com/vi/hMOM2Eu2Rj0/mqdefault.jpg"
-   },
-   {
-    "id": "280M-00Z0i0",
-    "title": "Filmske lokacije Zadarske županije | Filmski ured Zadar",
-    "channel": "Kalelarga info Zadar",
-    "date": "2026-11-26T08:46:53+00:00",
-    "link": "https://www.youtube.com/watch?v=280M-00Z0i0",
-    "image": "https://i.ytimg.com/vi/280M-00Z0i0/mqdefault.jpg"
    }
   ]
  }
