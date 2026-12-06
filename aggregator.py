@@ -1024,11 +1024,11 @@ def group_duplicates(articles):
 # Naslovnica i po jedna stranica za svaku rubriku (vlastiti link za Google i dijeljenje).
 PAGE_SLUGS = {"Zadar": "zadar", "Županija": "zupanija", "Otoci": "otoci", "Sport": "sport"}
 PAGE_DESC = {
-    None: "Najnovije vijesti iz Zadra i Zadarske županije s lokalnih portala na jednom mjestu.",
-    "Zadar": "Najnovije vijesti iz grada Zadra s lokalnih portala na jednom mjestu.",
-    "Županija": "Vijesti iz gradova i općina Zadarske županije na jednom mjestu.",
-    "Otoci": "Vijesti sa zadarskih otoka: Ugljan, Pašman, Dugi otok, Pag, Silba, Olib, Iž i ostali.",
-    "Sport": "Zadarski sport na jednom mjestu: KK Zadar, NK Zadar i ostali klubovi iz Zadra i županije.",
+    None: "Sve vijesti iz Zadra i Zadarske županije na jednom mjestu, osvježene svakih 15 minuta: lokalni portali, promet, trajekti, bura, struja, voda i događanja.",
+    "Zadar": "Najnovije vijesti iz grada Zadra s lokalnih portala na jednom mjestu: gradska politika, promet, kultura, crna kronika i događanja, osvježeno svakih 15 minuta.",
+    "Županija": "Vijesti iz gradova i općina Zadarske županije: Biograd na Moru, Benkovac, Nin, Obrovac, Pag, Posedarje, Sukošan i ostala mjesta, sve na jednom mjestu.",
+    "Otoci": "Vijesti sa zadarskih otoka: Ugljan, Pašman, Dugi otok, Pag, Silba, Olib, Iž, Molat i ostali. Trajekti, promet i događanja s otoka na jednom mjestu.",
+    "Sport": "Zadarski sport na jednom mjestu: KK Zadar, NK Zadar i ostali klubovi iz Zadra i županije. Rezultati, najave utakmica i vijesti, osvježeno svakih 15 minuta.",
 }
 
 
@@ -1792,7 +1792,7 @@ def write_days(site_url, settings, wordmark=""):
     os.makedirs(os.path.join(OUT_DIR, "dan"), exist_ok=True)
     with open(os.path.join(OUT_DIR, "dan", "index.html"), "w", encoding="utf-8") as f:
         f.write(page("Vijesti iz Zadra po danima – idassa.click",
-                     "Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije.", site_url + "dan/", "../", body, ld))
+                     "Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije: za svaki dan sve objavljene vijesti s lokalnih i nacionalnih portala, složene po rubrikama.", site_url + "dan/", "../", body, ld))
 
 
 def write_llms(site_url, posts):
