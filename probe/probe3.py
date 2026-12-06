@@ -1,6 +1,6 @@
 import json, re, urllib.request
 UA = "Mozilla/5.0 (compatible; LokalniAgregator/1.0; +https://idassa.click)"
-urls = ['https://idassa.goatcounter.com/counter/%2F.json', 'https://idassa.goatcounter.com/']
+urls = ['https://idassa.goatcounter.com/', 'https://qzxv-nema-ovog-12345.goatcounter.com/']
 out = {}
 for u in urls:
     try:
@@ -13,7 +13,7 @@ for u in urls:
         open("probe/page%d.html" % urls.index(u), "w").write(b)
         if "robots" in u: out[u]["body"] = b[:3000]
     except Exception as e:
-        out[u] = {"err": repr(e)[:150], "hdr": dict(getattr(e, "headers", {}) or {}), "body": (e.read()[:400].decode("utf-8","replace") if hasattr(e, "read") else "")}
+        out[u] = {"err": repr(e)[:150], "hdr": dict(getattr(e, "headers", {}) or {}), "body": (e.read()[-2500:].decode("utf-8","replace") if hasattr(e, "read") else "")}
 json.dump(out, open("probe/result3.json", "w"), ensure_ascii=False, indent=1)
 # Tue Nov  3 08:24:04 UTC 2026
 # 1 1793871161
