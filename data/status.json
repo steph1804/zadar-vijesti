@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:15:45.089132+00:00",
+ "updated": "2026-12-06T09:30:58.427122+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -59,7 +59,7 @@
   },
   {
    "name": "KK Zadar",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -96,7 +96,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 14,
+   "count": 13,
    "ok": true,
    "feed": null,
    "errors": []
