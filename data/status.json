@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:45:42.663788+00:00",
+ "updated": "2026-12-06T10:01:13.378654+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -224,8 +224,8 @@
   },
   {
    "name": "Morski.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
