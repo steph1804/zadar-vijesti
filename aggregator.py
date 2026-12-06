@@ -1529,6 +1529,9 @@ def render(articles, sources, status, now, info=None):
     write_posts(posts, site_url, settings, [a for a in grouped if not a.get("own") and a.get("image")][:6], m.group(0) if m else "")
     write_whatsapp(grouped, site_url)
     write_instagram(grouped)
+    if not settings.get("private"):
+        update_days(grouped)
+        write_days(site_url, settings, m.group(0) if m else "")
     if settings.get("private"):
         # Zatvorena stranica (pod lozinkom): bez RSS-a i sitemapa, tražilicama zabranjeno.
         with open(os.path.join(OUT_DIR, "robots.txt"), "w", encoding="utf-8") as f:
@@ -1619,11 +1622,177 @@ def write_instagram(grouped):
         f.write(page)
 
 
+DAYS_DIR = os.path.join(ROOT, "data", "days")
+HR_MONTHS = ["siječnja", "veljače", "ožujka", "travnja", "svibnja", "lipnja", "srpnja",
+             "kolovoza", "rujna", "listopada", "studenoga", "prosinca"]
+DAY_CSS = """
+.day{max-width:760px;margin:0 auto;padding:26px 16px 40px}
+.day h1{font-size:clamp(26px,5vw,36px);line-height:1.2;margin:6px 0 12px;letter-spacing:-.02em}
+.day .kick{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--dot)}
+.day .intro{color:var(--muted);margin:0 0 22px}
+.day h2{display:flex;align-items:center;gap:10px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:30px 0 12px}
+.day h2 span{width:4px;height:16px;border-radius:2px;background:var(--dot)}
+.it{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin:0 0 10px}
+.it a{color:var(--ink);text-decoration:none;font-weight:700;font-size:18px;line-height:1.35}
+.it a:hover{color:var(--blue)}
+.it small{display:block;color:var(--muted);font-size:13px;margin:4px 0 0}
+.it p{margin:6px 0 0;font-size:15px;line-height:1.55;color:var(--muted)}
+.dnav{display:flex;justify-content:space-between;gap:10px;margin:30px 0 0;flex-wrap:wrap}
+.dnav a{color:var(--blue);text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);padding:8px 14px;border-radius:999px;background:var(--card)}
+.arch{list-style:none;padding:0;margin:0}.arch li{border-bottom:1px solid var(--line)}
+.arch a{display:flex;justify-content:space-between;gap:10px;padding:12px 2px;color:var(--ink);text-decoration:none}
+.arch a span{color:var(--muted);font-size:14px}
+"""
+
+
+def day_label(day, weekday=True):
+    d = datetime.strptime(day, "%Y-%m-%d")
+    w = WA_DAYS[d.weekday()] + ", " if weekday else ""
+    return f"{w}{d.day}. {HR_MONTHS[d.month - 1]} {d.year}."
+
+
+def update_days(grouped, keep_days=3):
+    """Sprema vijesti svakog dana u data/days/DATUM.json (trajna arhiva za stranice /dan/DATUM/).
+    Osvježava samo zadnjih nekoliko dana; starije datoteke ostaju kakve jesu."""
+    os.makedirs(DAYS_DIR, exist_ok=True)
+    today = datetime.now(ZAGREB).date()
+    by_day = {}
+    for a in grouped:
+        if a.get("own"):
+            continue
+        d = datetime.fromisoformat(a["date"]).astimezone(ZAGREB).date()
+        if (today - d).days >= keep_days or d > today:
+            continue
+        summ = re.sub(r"\s+", " ", a.get("summary") or "").strip()
+        if len(summ) > 220:
+            summ = summ[:220].rsplit(" ", 1)[0] + "…"
+        by_day.setdefault(d.isoformat(), []).append({
+            "title": a["title"], "link": a["link"], "source": a["source"], "date": a["date"],
+            "summary": summ, "topics": a.get("topics") or [],
+            "also": [x.get("source") for x in (a.get("also") or []) if isinstance(x, dict)]})
+    for day, items in by_day.items():
+        path = os.path.join(DAYS_DIR, day + ".json")
+        old = []
+        if os.path.isfile(path):
+            with open(path, encoding="utf-8") as f:
+                old = json.load(f)
+        links = {x["link"] for x in items}
+        titles = {x["title"].lower() for x in items}
+        merged = items + [x for x in old if x["link"] not in links and x["title"].lower() not in titles]
+        merged.sort(key=lambda x: x["date"], reverse=True)
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(merged, f, ensure_ascii=False, indent=0)
+
+
+def all_days():
+    if not os.path.isdir(DAYS_DIR):
+        return []
+    return sorted((n[:-5] for n in os.listdir(DAYS_DIR) if re.match(r"\d{4}-\d\d-\d\d\.json$", n)), reverse=True)
+
+
+def write_days(site_url, settings, wordmark=""):
+    """Stranica s pregledom vijesti za svaki dan (site/dan/DATUM/) i arhiva (site/dan/)."""
+    esc = html.escape
+    days = all_days()
+    if not days:
+        return
+    ga_foot = (f'<footer><div class="fin"><a href="{{B}}" class="flogo" aria-label="idassa.click">{wordmark or "idassa.click"}</a>'
+               '<p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p>'
+               '<nav><a href="{B}">Naslovnica</a><a href="{B}zadar/">Zadar</a><a href="{B}zupanija/">Županija</a><a href="{B}otoci/">Otoci</a>'
+               '<a href="{B}sport/">Sport</a><a href="{B}dan/">Vijesti po danima</a>'
+               + (f'<a href="mailto:{esc(settings["email"])}">Kontakt</a>' if settings.get("email") else "")
+               + f'</nav><small>© {datetime.now(ZAGREB).year} idassa.click</small></div></footer>')
+
+    def page(title, desc, url, base, body, ld):
+        head_bar = (f'<header><div class="bar"><a class="logo" href="{base}" aria-label="idassa.click – naslovnica">'
+                    f'{wordmark or "idassa<span>.click</span>"}</a><a class="back" href="{base}">← Sve vijesti</a></div></header>')
+        ldj = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
+        return (f'<!doctype html>\n<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
+                f'<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">'
+                f'<link rel="canonical" href="{esc(url)}"><link rel="icon" href="{base}favicon.png">'
+                f'<meta property="og:type" content="website"><meta property="og:title" content="{esc(title)}">'
+                f'<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(url)}">'
+                f'<meta property="og:image" content="{site_url}share.png"><meta name="twitter:card" content="summary_large_image">'
+                f'<script type="application/ld+json">{ldj}</script>'
+                f'<style>{POST_CSS}{DAY_CSS}</style></head><body>{head_bar}<main class="day">{body}</main>'
+                + ga_foot.replace("{B}", base).replace("{{B}}", base) + cf_beacon(settings) + '</body></html>\n')
+
+    counts = {}
+    for i, day in enumerate(days):
+        with open(os.path.join(DAYS_DIR, day + ".json"), encoding="utf-8") as f:
+            items = json.load(f)
+        counts[day] = len(items)
+        if not items:
+            continue
+        sources = sorted({x["source"] for x in items})
+        top = sorted(items, key=lambda x: (len(x.get("also") or []), x["date"]), reverse=True)[:3]
+        label = day_label(day)
+        sections = []
+        used = set()
+        for topic in ["Sport", "Otoci", "Županija", "Zadar"]:
+            sel = [x for x in items if topic in x.get("topics", []) and x["link"] not in used]
+            used.update(x["link"] for x in sel)
+            sections.append((topic, sel))
+        rest = [x for x in items if x["link"] not in used]
+        order = {"Zadar": 0, "Županija": 1, "Otoci": 2, "Sport": 3}
+        sections = sorted(sections, key=lambda t: order[t[0]]) + [("Ostalo", rest)]
+        names = {"Zadar": "Grad Zadar", "Županija": "Zadarska županija", "Otoci": "Otoci", "Sport": "Sport", "Ostalo": "Ostalo"}
+
+        def row(x):
+            t = datetime.fromisoformat(x["date"]).astimezone(ZAGREB)
+            also = f' · piše i: {esc(", ".join(x["also"]))}' if x.get("also") else ""
+            return (f'<div class="it"><a href="{esc(x["link"])}" target="_blank" rel="noopener">{esc(x["title"])}</a>'
+                    f'<small>{esc(x["source"])} · {t:%H:%M}{also}</small>'
+                    + (f'<p>{esc(x["summary"])}</p>' if x.get("summary") else "") + '</div>')
+        html_sections = "".join(f'<h2><span></span>{names[t]} ({len(sel)})</h2>' + "".join(row(x) for x in sel)
+                                for t, sel in sections if sel)
+        intro = (f'Pregled {len(items)} vijesti iz Zadra i Zadarske županije objavljenih {day_label(day, False)} '
+                 f'na {len(sources)} portala i stranica. Najviše se pisalo o temi: „{top[0]["title"]}“.'
+                 if top else "")
+        nav = '<div class="dnav">'
+        if i + 1 < len(days):
+            nav += f'<a href="../{days[i + 1]}/">← {day_label(days[i + 1], False)}</a>'
+        nav += '<a href="../">Svi dani</a>'
+        if i > 0:
+            nav += f'<a href="../{days[i - 1]}/">{day_label(days[i - 1], False)} →</a>'
+        nav += '</div>'
+        url = f"{site_url}dan/{day}/"
+        title = f"Vijesti iz Zadra – {label} | idassa.click"
+        desc = intro[:155] if intro else f"Vijesti iz Zadra i Zadarske županije, {label}"
+        ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": f"Vijesti iz Zadra – {label}",
+              "url": url, "datePublished": day, "inLanguage": "hr",
+              "isPartOf": {"@type": "WebSite", "name": "idassa.click", "url": site_url},
+              "mainEntity": {"@type": "ItemList", "numberOfItems": len(items),
+                             "itemListElement": [{"@type": "ListItem", "position": k + 1, "url": x["link"], "name": x["title"]}
+                                                 for k, x in enumerate(items[:50])]}}
+        body = (f'<div class="kick">Vijesti dana</div><h1>Vijesti iz Zadra – {esc(label)}</h1>'
+                f'<p class="intro">{esc(intro)}</p>{html_sections}{nav}')
+        out = os.path.join(OUT_DIR, "dan", day)
+        os.makedirs(out, exist_ok=True)
+        with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
+            f.write(page(title, desc, url, "../../", body, ld))
+    lis = "".join(f'<li><a href="{d}/"><b>{day_label(d)}</b><span>{counts[d]} vijesti</span></a></li>' for d in days if counts.get(d))
+    body = ('<div class="kick">Arhiva</div><h1>Vijesti iz Zadra po danima</h1>'
+            '<p class="intro">Dnevni pregledi svih vijesti iz Zadra i Zadarske županije s lokalnih i nacionalnih portala.</p>'
+            f'<ul class="arch">{lis}</ul>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Vijesti iz Zadra po danima", "url": site_url + "dan/"}
+    os.makedirs(os.path.join(OUT_DIR, "dan"), exist_ok=True)
+    with open(os.path.join(OUT_DIR, "dan", "index.html"), "w", encoding="utf-8") as f:
+        f.write(page("Vijesti iz Zadra po danima – idassa.click",
+                     "Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije.", site_url + "dan/", "../", body, ld))
+
+
 def write_sitemap(site_url, now):
     """sitemap.xml i robots.txt za tražilice (naslovnica i stranice rubrika)."""
     urls = [site_url] + [site_url + slug + "/" for slug in PAGE_SLUGS.values()]
     body = "".join(f"<url><loc>{u}</loc><lastmod>{now[:10]}</lastmod><changefreq>hourly</changefreq>"
                    f"<priority>{'1.0' if u == site_url else '0.8'}</priority></url>" for u in urls)
+    days = all_days()
+    if days:
+        body += f"<url><loc>{site_url}dan/</loc><lastmod>{now[:10]}</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>"
+        body += "".join(f"<url><loc>{site_url}dan/{d}/</loc><lastmod>{d}</lastmod>"
+                        f"<changefreq>{'hourly' if k == 0 else 'monthly'}</changefreq><priority>0.5</priority></url>"
+                        for k, d in enumerate(days))
     with open(os.path.join(OUT_DIR, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
                 f'<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>\n')
