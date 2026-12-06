@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu, 06.12.2026",
+   "link": "https://www.jadrolinija.hr/news-single/u-prekidu-06122026",
+   "date": "2026-12-05T19:10:00+00:00",
+   "summary": "Red plovidbe za nedjelju, 06.12."
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
