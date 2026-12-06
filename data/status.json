@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:45:46.363456+00:00",
+ "updated": "2026-12-06T23:01:16.068487+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -145,14 +145,14 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
   },
   {
    "name": "Index.hr",
-   "count": 4,
+   "count": 5,
    "ok": true,
    "feed": null,
    "errors": []
