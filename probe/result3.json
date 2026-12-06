@@ -1,34 +1,28 @@
 {
- "https://idassa.click/dan/?cb=1": {
-  "status": 200,
-  "final": "https://idassa.click/dan/?cb=1",
-  "len": 18931,
-  "ctype": "text/html; charset=utf-8",
-  "alt": [],
-  "links": [
-   "https://idassa.click/share.png"
-  ],
-  "api": [],
-  "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Vijesti iz Zadra po danima – idassa.click</title><meta name=\"description\" content=\"Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije.\"><link rel=\"canonical",
-  "items": 0,
-  "chan": "",
-  "title": "Vijesti iz Zadra po danima – idassa.click",
-  "osm": []
+ "https://idassa.goatcounter.com/counter/%2F.json": {
+  "err": "<HTTPError 400: 'Bad Request'>",
+  "hdr": {
+   "Date": "Sun, 06 Dec 2026 19:58:37 GMT",
+   "Content-Type": "text/html; charset=utf-8",
+   "X-Vinyl": "37378720358",
+   "Age": "0",
+   "Via": "1.1 www (Vinyl-Cache/9.1)",
+   "Connection": "close",
+   "Transfer-Encoding": "chunked"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>GoatCounter – Error!</title>\n\t<link rel=\"icon\" type=\"image/png\" href=\"data:base64,\">\n\t<style>\nhtml {\n  font: 16px/150% sans-serif;\n          text-size-adjust: none;\n  -webkit-text-size-adjust: none;\n}\n@media (ma"
  },
- "https://idassa.click/sitemap.xml?cb=1": {
-  "status": 200,
-  "final": "https://idassa.click/sitemap.xml?cb=1",
-  "len": 1329,
-  "ctype": "application/xml",
-  "alt": [],
-  "links": [],
-  "api": [],
-  "next": false,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://idassa.click/</loc><lastmod>2026-12-06</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url><url><loc>https://idassa.click/zadar/</loc><lastmod>2026-12-06</lastmod><c",
-  "items": 0,
-  "chan": "",
-  "title": "",
-  "osm": []
+ "https://idassa.goatcounter.com/": {
+  "err": "<HTTPError 400: 'Bad Request'>",
+  "hdr": {
+   "Date": "Sun, 06 Dec 2026 19:58:37 GMT",
+   "Content-Type": "text/html; charset=utf-8",
+   "X-Vinyl": "37228810026",
+   "Age": "0",
+   "Via": "1.1 www (Vinyl-Cache/9.1)",
+   "Connection": "close",
+   "Transfer-Encoding": "chunked"
+  },
+  "body": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<title>GoatCounter – Error!</title>\n\t<link rel=\"icon\" type=\"image/png\" href=\"data:base64,\">\n\t<style>\nhtml {\n  font: 16px/150% sans-serif;\n          text-size-adjust: none;\n  -webkit-text-size-adjust: none;\n}\n@media (ma"
  }
 }
