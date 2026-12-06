@@ -1028,10 +1028,15 @@ PAGE_DESC = {
     "Zadar": "Najnovije vijesti iz grada Zadra s lokalnih portala na jednom mjestu.",
     "Županija": "Vijesti iz gradova i općina Zadarske županije na jednom mjestu.",
     "Otoci": "Vijesti sa zadarskih otoka: Ugljan, Pašman, Dugi otok, Pag, Silba, Olib, Iž i ostali.",
-    "Sport": "Zadarski sport na jednom mjestu: KK Zadar, HNK Zadar i ostali klubovi.",
+    "Sport": "Zadarski sport na jednom mjestu: KK Zadar, NK Zadar i ostali klubovi iz Zadra i županije.",
 }
 
 
+PAGE_TITLE = {None: "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
+              "Zadar": "Zadar vijesti danas: sve vijesti iz grada Zadra – idassa.click",
+              "Županija": "Vijesti iz Zadarske županije: Biograd, Benkovac, Nin, Obrovac – idassa.click",
+              "Otoci": "Vijesti sa zadarskih otoka: Ugljan, Pašman, Pag, Dugi otok – idassa.click",
+              "Sport": "Zadar sport vijesti: KK Zadar, NK Zadar i ostali – idassa.click"}
 PAGE_H1 = {None: "Vijesti iz Zadra i županije", "Zadar": "Vijesti iz Zadra", "Županija": "Vijesti iz županije",
            "Otoci": "Vijesti sa zadarskih otoka", "Sport": "Zadarski sport"}
 
@@ -1387,10 +1392,16 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
                        f'<button type="button" class="nav prev" aria-label="Prethodna">‹</button>'
                        f'<button type="button" class="nav next" aria-label="Sljedeća">›</button></div>'
                        f'<div class="thumbs">{thumbs}</div></section>')
+        desc = re.sub(r"\s+", " ", re.sub(r"[\U0001F300-\U0001FAFF\u2600-\u27BF]", "", p["summary"])).strip()
+        if len(desc) > 158:
+            desc = desc[:155].rsplit(" ", 1)[0] + "…"
         ld = json.dumps({"@context": "https://schema.org", "@type": "NewsArticle", "headline": p["title"],
-                         "datePublished": p["date"], "image": [cover_url], "url": url,
-                         "author": {"@type": "Person", "name": p["author"]} if p["author"] else {"@type": "Organization", "name": "idassa.click"},
-                         "publisher": {"@type": "Organization", "name": "idassa.click", "url": site_url}},
+                         "datePublished": p["date"], "dateModified": p.get("modified") or p["date"], "image": [cover_url], "url": url,
+                         "mainEntityOfPage": url, "inLanguage": "hr", "description": desc,
+                         "author": ({"@type": "Person", "name": p["author"]} if p["author"] and p["author"] != "idassa.click"
+                                    else {"@type": "Organization", "name": "idassa.click", "url": site_url}),
+                         "publisher": {"@type": "Organization", "name": "idassa.click", "url": site_url,
+                                       "logo": {"@type": "ImageObject", "url": site_url + "icon-512.png"}}},
                         ensure_ascii=False).replace("</", "<\\/")
         words = len(re.findall(r"\w+", p["body"] + " " + p["summary"]))
         mins = max(1, round(words / 200))
@@ -1415,10 +1426,10 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
         page = f"""<!doctype html>
 <html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{esc(p['title'])} – idassa.click</title>
-<meta name="description" content="{esc(re.sub(r'\s+', ' ', p['summary']))}">
+<meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{esc(url)}"><link rel="icon" href="../../favicon.png">
 <meta property="og:type" content="article"><meta property="og:title" content="{esc(p['title'])}">
-<meta property="og:description" content="{esc(re.sub(r'\s+', ' ', p['summary']))}"><meta property="og:url" content="{esc(url)}">
+<meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{esc(url)}">
 <meta property="og:image" content="{esc(cover_url)}"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
 <style>{POST_CSS}</style></head><body>
@@ -1498,6 +1509,7 @@ def render(articles, sources, status, now, info=None):
     articles = sorted(own + [a for a in articles if a.get("source") != POST_SOURCE], key=lambda a: a["date"], reverse=True)
     grouped = group_duplicates(articles)
     payload = json.dumps({"articles": grouped, "topics": TOPICS,
+                          "titles": {("Sve" if k is None else k): v for k, v in PAGE_TITLE.items()},
                           "pages": PAGE_SLUGS,
                           "sources": ([POST_SOURCE] if own else []) + [s["name"] for s in sources if s.get("kind") != "info"],
                           "sites": dict({s["name"]: s.get("site", "") for s in sources if s.get("kind") != "info"},
@@ -1513,7 +1525,7 @@ def render(articles, sources, status, now, info=None):
         page = (tpl.replace("/*DATA*/null", payload)
                 .replace("/*PAGE*/null", json.dumps(topic, ensure_ascii=False))
                 .replace("{{BASE}}", "../" if slug else "./")
-                .replace("{{TITLE}}", f"{topic} – idassa.click" if topic else "idassa.click – vijesti iz Zadra")
+                .replace("{{TITLE}}", PAGE_TITLE[topic])
                 .replace("{{DESC}}", PAGE_DESC[topic])
                 .replace("{{URL}}", site_url + (slug + "/" if slug else ""))
                 .replace("{{H1}}", PAGE_H1[topic])
@@ -1538,7 +1550,8 @@ def render(articles, sources, status, now, info=None):
             f.write("User-agent: *\nDisallow: /\n")
     else:
         write_feed(grouped, site_url, now)
-        write_sitemap(site_url, now)
+        write_sitemap(site_url, now, posts)
+        write_llms(site_url, posts)
     print(f"Spremljeno {len(articles)} članaka u site/", file=sys.stderr)
 
 
@@ -1782,7 +1795,30 @@ def write_days(site_url, settings, wordmark=""):
                      "Arhiva dnevnih pregleda vijesti iz Zadra i Zadarske županije.", site_url + "dan/", "../", body, ld))
 
 
-def write_sitemap(site_url, now):
+def write_llms(site_url, posts):
+    """llms.txt: kratak opis stranice za AI tražilice i asistente (GEO)."""
+    lines = ["# idassa.click – vijesti iz Zadra i Zadarske županije", "",
+             "> Agregator vijesti za Zadar i Zadarsku županiju. Svakih 15 minuta skuplja naslove i kratke uvode "
+             "s lokalnih i nacionalnih portala (Antena Zadar, Zadarski list, Slobodna Dalmacija, Znet, eZadar, 023, "
+             "HRT Radio Zadar i drugi) te gradskih i javnih ustanova. Svaka vijest vodi na izvorni članak.", "",
+             "Uz vijesti stranica prikazuje vremensku prognozu i upozorenja na buru, prekide trajektnih linija, "
+             "isključenja struje i vode, autobusne obavijesti, letove Zračne luke Zadar i događanja.", "",
+             "## Rubrike",
+             f"- [Sve vijesti]({site_url}): najnovije vijesti iz Zadra i županije",
+             *[f"- [{t}]({site_url}{PAGE_SLUGS[t]}/): {PAGE_DESC[t]}" for t in TOPICS],
+             f"- [Vijesti po danima]({site_url}dan/): dnevni pregled svih vijesti s linkovima na izvore",
+             f"- [RSS]({site_url}feed.xml)", ""]
+    pub = [p for p in posts if not p.get("promo")]
+    if pub:
+        lines += ["## Vlastiti članci i vodiči"]
+        lines += [f"- [{p['title']}]({site_url}clanak/{p['slug']}/): {re.sub(chr(10) + '+', ' ', p['summary'])[:200].strip()}" for p in pub]
+        lines.append("")
+    lines += ["## Kontakt", "- hello@idassa.click", ""]
+    with open(os.path.join(OUT_DIR, "llms.txt"), "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
+def write_sitemap(site_url, now, posts=()):
     """sitemap.xml i robots.txt za tražilice (naslovnica i stranice rubrika)."""
     urls = [site_url] + [site_url + slug + "/" for slug in PAGE_SLUGS.values()]
     body = "".join(f"<url><loc>{u}</loc><lastmod>{now[:10]}</lastmod><changefreq>hourly</changefreq>"
@@ -1790,6 +1826,10 @@ def write_sitemap(site_url, now):
     days = all_days()
     if days:
         body += f"<url><loc>{site_url}dan/</loc><lastmod>{now[:10]}</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>"
+        pass
+    body += "".join(f"<url><loc>{site_url}clanak/{p['slug']}/</loc><lastmod>{(p.get('modified') or p['date'])[:10]}</lastmod>"
+                    f"<changefreq>weekly</changefreq><priority>0.7</priority></url>" for p in posts)
+    if days:
         body += "".join(f"<url><loc>{site_url}dan/{d}/</loc><lastmod>{d}</lastmod>"
                         f"<changefreq>{'hourly' if k == 0 else 'monthly'}</changefreq><priority>0.5</priority></url>"
                         for k, d in enumerate(days))

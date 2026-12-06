@@ -515,7 +515,7 @@ const HEADINGS = { Sve: "Vijesti iz Zadra i županije", Zadar: "Vijesti iz Zadra
 function setTopic(t, push) {
   state.topic = t; state.shown = STEP;
   if (push) history.pushState({ topic: t }, "", new URL(pageUrl(t), location.href).pathname);
-  document.title = t === "Sve" ? "idassa.click – vijesti iz Zadra" : `${t} – idassa.click`;
+  document.title = (DATA.titles && DATA.titles[t]) || (t === "Sve" ? "idassa.click – vijesti iz Zadra" : `${t} – idassa.click`);
   setH1(HEADINGS[t] || t);
   render();
   window.scrollTo({ top: 0 });
