@@ -1331,6 +1331,19 @@ def cf_beacon(settings):
             f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script>")
 
 
+def view_counter(settings, minimum=10):
+    """GoatCounter (bez kolačića): broji posjet članku i prikazuje broj čitanja kad ih je barem `minimum`."""
+    code = re.sub(r"[^a-z0-9-]", "", (settings.get("goatcounter") or "").lower())
+    if not code:
+        return ""
+    return (f'<script async src="https://gc.zgo.at/count.js" data-goatcounter="https://{code}.goatcounter.com/count"></script>'
+            '<script>(function(){var p=location.pathname,v=document.getElementById("vc");'
+            f'fetch("https://{code}.goatcounter.com/counter/"+encodeURIComponent(p)+".json")'
+            '.then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;'
+            'var n=parseInt(String(d.count).replace(/\D/g,""),10)+1;'
+            f'if(n>={minimum}){{v.querySelector("b").textContent=n.toLocaleString("hr-HR");v.hidden=false}}}}).catch(function(){{}})}})()</script>')
+
+
 def write_posts(posts, site_url, settings, news=(), wordmark=""):
     """Stranica za svaki vlastiti članak (site/clanak/<slug>/) i smanjene fotografije (site/clanak/slike/)."""
     if not posts:
@@ -1438,7 +1451,7 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
 <div class="kick">{'<span class="promo">Promo</span> ' if p.get('promo') else ''}idassa.click</div>
 {'<p class="promo-note">Promotivni sadržaj</p>' if p.get('promo') else ''}
 <h1>{esc(p['title'])}</h1>
-<div class="meta">{f'<span class="av">{esc(initials)}</span>' if p['author'] else ''}<div>{f'<b>{esc(p["author"])}</b>' if p['author'] else ''}<span><time datetime="{esc(p['date'])}">{when.day}. {when.month}. {when.year}. u {when:%H:%M}</time> · {mins} min čitanja</span></div></div>
+<div class="meta">{f'<span class="av">{esc(initials)}</span>' if p['author'] else ''}<div>{f'<b>{esc(p["author"])}</b>' if p['author'] else ''}<span><time datetime="{esc(p['date'])}">{when.day}. {when.month}. {when.year}. u {when:%H:%M}</time> · {mins} min čitanja<span id="vc" hidden> · <b></b> čitanja</span></span></div></div>
 {f'<img class="cover" src="../slike/{urllib.parse.quote(p["cover"])}" alt="">' if p['cover'] else ''}
 {"".join(f'<p class="lead">{esc(x)}</p>' for x in p["summary"].split("\n\n") if x.strip()) if p['summary'] and not p['body'].strip().startswith(p['summary'][:40]) else ''}
 {body}
@@ -1474,7 +1487,7 @@ document.getElementById("sh").addEventListener("click",()=>{{const d={{title:doc
 </script>
 </body></html>
 """
-        page = page.replace("</body></html>", cf_beacon(settings) + "</body></html>", 1)
+        page = page.replace("</body></html>", cf_beacon(settings) + view_counter(settings) + "</body></html>", 1)
         out = os.path.join(OUT_DIR, "clanak", p["slug"])
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
