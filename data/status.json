@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:15:45.726972+00:00",
+ "updated": "2026-12-06T22:30:59.633939+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -189,8 +189,8 @@
   },
   {
    "name": "Net.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
