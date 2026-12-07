@@ -457,8 +457,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-07T08:03:30.726929+00:00",
+  "fetched": "2026-12-07T09:03:05.778803+00:00",
   "items": [
+   {
+    "id": "AR8sCtlr3AE",
+    "title": "Promenada sv. Nikole | Zadar 2026",
+    "channel": "Zadar City Tourist Board",
+    "date": "2026-12-06T13:47:46+00:00",
+    "link": "https://www.youtube.com/watch?v=AR8sCtlr3AE",
+    "image": "https://i.ytimg.com/vi/AR8sCtlr3AE/mqdefault.jpg"
+   },
    {
     "id": "ip_lu0tZiB0",
     "title": "ZADAR Riva Stroll",
@@ -490,6 +498,14 @@
     "date": "2026-12-04T18:53:27+00:00",
     "link": "https://www.youtube.com/watch?v=JWNyFEVewV0",
     "image": "https://i.ytimg.com/vi/JWNyFEVewV0/mqdefault.jpg"
+   },
+   {
+    "id": "1GKAhq0DuTY",
+    "title": "Koji je najljepši adventski izlog u Zadru? Prijavite svoj i osvojite 500 €!",
+    "channel": "Portal 023 - Zadar",
+    "date": "2026-12-04T09:26:25+00:00",
+    "link": "https://www.youtube.com/watch?v=1GKAhq0DuTY",
+    "image": "https://i.ytimg.com/vi/1GKAhq0DuTY/mqdefault.jpg"
    },
    {
     "id": "sOSatGLHcZQ",
@@ -562,22 +578,6 @@
     "date": "2026-11-26T13:55:27+00:00",
     "link": "https://www.youtube.com/watch?v=yx7nwVJKzlo",
     "image": "https://i.ytimg.com/vi/yx7nwVJKzlo/mqdefault.jpg"
-   },
-   {
-    "id": "I_OQyCfzvjs",
-    "title": "Filmski ured Zadar nastavlja jačati prepoznatljivost Zadarske županije kao filmske destinacije",
-    "channel": "INOVAcija",
-    "date": "2026-11-26T13:42:53+00:00",
-    "link": "https://www.youtube.com/watch?v=I_OQyCfzvjs",
-    "image": "https://i.ytimg.com/vi/I_OQyCfzvjs/mqdefault.jpg"
-   },
-   {
-    "id": "QAy5uR3f1dc",
-    "title": "Zadarska županija kroz filmski objektiv",
-    "channel": "057 info",
-    "date": "2026-11-26T09:14:16+00:00",
-    "link": "https://www.youtube.com/watch?v=QAy5uR3f1dc",
-    "image": "https://i.ytimg.com/vi/QAy5uR3f1dc/mqdefault.jpg"
    }
   ]
  }
