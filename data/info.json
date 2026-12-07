@@ -7,33 +7,7 @@
    "summary": "Red plovidbe 07.12.2026"
   }
  ],
- "buses": [
-  {
-   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
-   "date": "2026-12-04T08:29:43+00:00"
-  },
-  {
-   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
-   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
-   "date": "2026-11-27T09:32:49+00:00"
-  },
-  {
-   "title": "Obavijest za gradske autobusne linije",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
-   "date": "2026-11-27T09:00:38+00:00"
-  },
-  {
-   "title": "Obavijest za autobusnu liniju Kolodvor – Crvene kuće – Supernova",
-   "link": "https://liburnija-zadar.hr/obavijest-za-autobusnu-liniju-kolodvor-crvene-kuce-supernova/",
-   "date": "2026-11-26T11:39:39+00:00"
-  },
-  {
-   "title": "Obavijest za liniju Dračevac",
-   "link": "https://liburnija-zadar.hr/obavijest-za-liniju-dracevac-2/",
-   "date": "2026-11-23T09:39:31+00:00"
-  }
- ],
+ "buses": null,
  "flights": [
   {
    "dir": "odlazak",
@@ -131,10 +105,26 @@
   },
   {
    "day": "08.12.2026",
+   "place": "Sabunike",
+   "street": "potrošači oko igrališta",
+   "note": "",
+   "time": "10:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "08.12.2026",
    "place": "Vir",
    "street": "Šavrova",
    "note": "Povremeni prekidi",
    "time": "11:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "08.12.2026",
+   "place": "Zadar",
+   "street": "Fra Đerđe Fishte , Jure Kaštelana",
+   "note": "",
+   "time": "08:30 - 13:00",
    "unplanned": false
   },
   {
@@ -147,10 +137,10 @@
   },
   {
    "day": "08.12.2026",
-   "place": "Zadar",
-   "street": "Fra Đerđe Fishte , Jure Kaštelana",
+   "place": "Zaton",
+   "street": "Punta 5 ulica",
    "note": "",
-   "time": "08:30 - 13:00",
+   "time": "12:00 - 15:00",
    "unplanned": false
   }
  ],
