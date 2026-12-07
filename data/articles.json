@@ -1140,20 +1140,6 @@
   "face_img": "https://api.hrt.hr/media/30/ee/77-015-radionica-forum-advent-u-zadru-29112026-foto-fabio-simicev-large-20261207135013.webp"
  },
  {
-  "title": "Nadzorom prometa za vikend policija utvrdila 325 prekršaja",
-  "link": "https://zadarska-policija.gov.hr/vijesti/nadzorom-prometa-za-vikend-policija-utvrdila-325-prekrsaja/18958",
-  "date": "2026-12-07T13:45:44.019769+00:00",
-  "summary": "Tijekom vikenda zadarska policija je na prometnicama kontrolirala ukupno 1.114 vozila i vozača",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg"
- },
- {
   "title": "Zadarski policajci s učenicima razgovarali o ovisnostima i nasilju na društvenim mrežama",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadarski-policajci-s-ucenicima-razgovarali-o-ovisnostima-i-nasilju-na-drustvenim-mrezama/",
   "date": "2026-12-07T13:30:32+00:00",
@@ -1433,20 +1419,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000323849-7f805bef2c1e25169e4c5abb-1052x696.jpg"
  },
  {
-  "title": "Preventivne aktivnosti u Srednjoškolskom đačkom domu Zadar, srednjim i osnovnim školama povodom Mjeseca borbe protiv ovisnosti",
-  "link": "https://zadarska-policija.gov.hr/vijesti/preventivne-aktivnosti-u-srednjoskolskom-djackom-domu-zadar-srednjim-i-osnovnim-skolama-povodom-mjeseca-borbe-protiv-ovisnosti/18957",
-  "date": "2026-12-07T12:01:17.052822+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/subotnja.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/subotnja.jpg"
- },
- {
   "title": "Jysk zatvara čak tri prodavaonice u Dalmaciji; ide totalna rasprodaja, popusti i do 80 posto",
   "link": "https://slobodnadalmacija.hr/split-i-zupanija/sd-takujin/jysk-zatvara-cak-tri-prodavaonice-u-dalmaciji-ide-totalna-rasprodaja-popusti-i-do-80-posto-1594418",
   "date": "2026-12-07T12:00:00+00:00",
@@ -1604,6 +1576,60 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/zemunik.jpeg"
+ },
+ {
+  "title": "Nadzorom prometa za vikend policija utvrdila 325 prekršaja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/nadzorom-prometa-za-vikend-policija-utvrdila-325-prekrsaja/18958",
+  "date": "2026-12-07T11:00:00+00:00",
+  "summary": "Tijekom vikenda zadarska policija je na prometnicama kontrolirala ukupno 1.114 vozila i vozača",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg"
+ },
+ {
+  "title": "Preventivne aktivnosti u Srednjoškolskom đačkom domu Zadar, srednjim i osnovnim školama povodom Mjeseca borbe protiv ovisnosti",
+  "link": "https://zadarska-policija.gov.hr/vijesti/preventivne-aktivnosti-u-srednjoskolskom-djackom-domu-zadar-srednjim-i-osnovnim-skolama-povodom-mjeseca-borbe-protiv-ovisnosti/18957",
+  "date": "2026-12-07T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/subotnja.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/subotnja.jpg"
+ },
+ {
+  "title": "Vozač prekoračio dopuštenu brzinu",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-prekoracio-dopustenu-brzinu/18956",
+  "date": "2026-12-07T11:00:00+00:00",
+  "summary": "Na mjestu na kojem je brzina ograničena na 80 km/h, vozač je upravljao brzinom od 209 km/h",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 7. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18955/18955",
+  "date": "2026-12-07T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
  },
  {
   "title": "Vijećnica Dunatov gradonačelniku predložila slogan “Zadar 200%”, Erlić joj poručio da grad gleda kroz crne naočale",
@@ -2439,32 +2465,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/936487810_1846066656995000_6602750956432077019_n.jpg"
- },
- {
-  "title": "Vozač prekoračio dopuštenu brzinu",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-prekoracio-dopustenu-brzinu/18956",
-  "date": "2026-12-07T08:15:47.199111+00:00",
-  "summary": "Na mjestu na kojem je brzina ograničena na 80 km/h, vozač je upravljao brzinom od 209 km/h",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 7. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18955/18955",
-  "date": "2026-12-07T08:15:47.199111+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
  },
  {
   "title": "U desakraliziranu crkvu stižu “Metamorfoze”",
