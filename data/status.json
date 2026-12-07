@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:01:21.404473+00:00",
+ "updated": "2026-12-07T10:15:54.081813+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -257,7 +257,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 7,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
