@@ -33,6 +33,21 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/barakovic.jpg"
  },
  {
+  "title": "Za budući dom za starije u Preku ishođena građevinska dozvola",
+  "link": "https://www.nasiskolji.hr/2026/12/07/za-dom-za-starije-u-preku-ishodena-gradevinska-dozvola/",
+  "date": "2026-12-07T17:50:24+00:00",
+  "summary": "Predstavljajući na današnjem Javnom kolegiju župana plan ulaganja i programa za 2027. godinu, resorni pročelnik Josip Vidov istaknuo je da će novi domovi za starije i nemoćne, uz smještaj, pružati i usluge poput dnevnog i poludnevnog boravka, dostave obroka i pomoći u kući.",
+  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/bratska-kuca-1.jpg",
+  "source": "Naši školji",
+  "source_topic": "Otoci",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://www.nasiskolji.hr/",
+  "face": null,
+  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/bratska-kuca-1.jpg"
+ },
+ {
   "title": "VOLONTERSKI CENTAR Povodom Međunarodnog dana volontera održana dodjela Priznanja „Volonterska ruka“",
   "link": "https://www.antenazadar.hr/clanak/2026/12/volonterski-centar-povodom-medunarodnog-dana-volontera-odrzana-dodjela-priznanja-volonterska-ruka/",
   "date": "2026-12-07T17:19:29+00:00",
@@ -52,8 +67,8 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/DSC_0028-scaled.jpg"
  },
  {
-  "title": "Zadar – Mega: Utakmica uskoro počinje, poznati rosteri",
-  "link": "https://ezadar.net.hr/sport/3593949/zadar-mega-utakmica-uskoro-pocinje-poznati-rosteri/",
+  "title": "Zadar – Mega: Počela utakmica",
+  "link": "https://ezadar.net.hr/sport/3593949/zadar-mega-pocela-utakmica/",
   "date": "2026-12-07T17:17:16+00:00",
   "summary": "Zadar na Višnjiku protiv Mege igra utakmicu 10. kola ABA lige",
   "image": "https://cdn-ezadar.net.hr/wp-content/uploads/dsc_2326-scaled-2f0daec4f24685d8b1c1ab59-1052x696.jpg",
@@ -2494,7 +2509,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/stari-dugovi-iz-beograda-jos-nisu-zaboravljeni-oni-su-ponekad-i-previse-hrabri-sigurno-se-nece-prestrasiti-15772342",
   "date": "2026-12-07T06:00:00+00:00",
   "summary": "U 10. kolu ABA lige košarkaši Zadra će u ponedjeljak od 19 sati ugostiti Megu. Momčad protiv koje žele naplatiti stare dugove iz početne faze sezone... Zadrani su na sjajan način prebrodili teški raspored studenog u kojem su iznenađujuće slavili protiv Partizana kod kuće te u gostima protiv rumunjsk...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796666330",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796667241",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -2508,7 +2523,7 @@
    2.4,
    65.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796666330"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796667241"
  },
  {
   "title": "Početak tjedna hladno, ali pretežno sunčano, uz umjerenu buru",
@@ -5213,25 +5228,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11771943.jpg"
  },
  {
-  "title": "Sunce, Advent i subotnja špica: Grad je danas imao poseban šarm",
-  "link": "https://ezadar.net.hr/galerije/3593616/sunce-advent-i-subotnja-spica-grad-je-danas-imao-poseban-sarm/",
-  "date": "2026-12-05T13:42:00+00:00",
-  "summary": "Prekrasna sunčana subota u Zadru izmamila je mnoge u đir po gradu. I mi smo prošetali zadarskim Plouotokom, od Narodnog trga preko Kalelarge sve do Pozdrava suncu gdje je smještena",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/bb1_1676-abc7ed77389a6f274e9d97b1-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   10.8,
-   26.9,
-   26.7,
-   62.8
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bb1_1676-abc7ed77389a6f274e9d97b1-1052x696.jpg"
- },
- {
   "title": "Odjel za koronarnu skrb privremeno na 3. katu klinike za internu medicinu",
   "link": "https://www.bolnica-zadar.hr/odjel-za-koronarnu-skrb-privremeno-na-3-katu-klinike-za-internu-medicinu/",
   "date": "2026-12-04T18:06:47+00:00",
@@ -5256,22 +5252,6 @@
   "source_url": "https://liburnija-zadar.hr/novosti/",
   "face": null,
   "face_img": "https://liburnija-zadar.hr/wp-content/uploads/2026/12/OBAVIJEST_IMESTROVICA_RADOVI-729x1030.jpg"
- },
- {
-  "title": "Od 4. do 31. prosinca izmjena plovidbenog reda za trajektnu liniju Gaženica – Preko",
-  "link": "https://www.nasiskolji.hr/2026/12/03/od-4-do-31-prosinca-izmjena-plovidbenog-reda-za-trajektnu-liniju-gazenica-preko/",
-  "date": "2026-12-03T15:45:46+00:00",
-  "summary": "Agencija za obalni linijski pomorski promet odobrila je izmjenu plovidbenog reda na državnoj trajektnoj liniji 431 Preko – Ošljak – Zadar/Gaženica i obratno.",
-  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/IMG_5200-1200x783-1.jpg",
-  "source": "Naši školji",
-  "source_topic": "Otoci",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://www.nasiskolji.hr/",
-  "face": null,
-  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/IMG_5200-1200x783-1.jpg"
  },
  {
   "title": "IPAK DROGA RAZLOG Vozač na kojeg je pucala policija prevozio je veću količinu opojnih sredstava! Vozač zadržan na liječenu!",
@@ -5321,36 +5301,6 @@
   "source_url": "https://www.nacional.hr/",
   "face": null,
   "face_img": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_011225_142753719.jpg"
- },
- {
-  "title": "Zahtjevi za božićnice za umirovljenike od 7. do 23. prosinca",
-  "link": "https://www.nasiskolji.hr/2026/12/01/zahtjevi-za-bozicnice-za-umirovljenike-od-7-do-23-prosinca/",
-  "date": "2026-12-01T12:42:49+00:00",
-  "summary": "Općina Preko poziva umirovljenike i korisnike zajamčene minimalne naknade s prebivalištem na području Općine Preko na dodjelu božićnica.",
-  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/g-leGZJdU9j90-unsplash-1600x1091-1.jpg",
-  "source": "Naši školji",
-  "source_topic": "Otoci",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://www.nasiskolji.hr/",
-  "face": null,
-  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/g-leGZJdU9j90-unsplash-1600x1091-1.jpg"
- },
- {
-  "title": "ADVENT 2026. Više od dvadeset raznovrsnih događanja",
-  "link": "https://www.nasiskolji.hr/2026/11/30/advent-2026-vise-od-dvadeset-raznovrsnih-dogadanja/",
-  "date": "2026-11-30T15:57:53+00:00",
-  "summary": "Turistička zajednica Općine Preko i Centar za Kulturu Općine Preko, u suradnji s udrugama i KUD-ovima, pripremili su bogat adventski program. -Predbožićno vrijeme, za mnoge najljepše doba u godini, kojemu se podjednako raduju i djeca i odrasli, bit će i ove godine obilježeno brojnim događanjima.",
-  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/11/advent-preko.jpg",
-  "source": "Naši školji",
-  "source_topic": "Otoci",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://www.nasiskolji.hr/",
-  "face": null,
-  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/11/advent-preko.jpg"
  },
  {
   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
