@@ -1,5 +1,38 @@
 [
  {
+  "title": "Nadzorom prometa za vikend policija utvrdila 325 prekršaja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/nadzorom-prometa-za-vikend-policija-utvrdila-325-prekrsaja/18958",
+  "date": "2026-12-07T13:45:44.019769+00:00",
+  "summary": "Tijekom vikenda zadarska policija je na prometnicama kontrolirala ukupno 1.114 vozila i vozača",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg"
+ },
+ {
+  "title": "Zadarski policajci s učenicima razgovarali o ovisnostima i nasilju na društvenim mrežama",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadarski-policajci-s-ucenicima-razgovarali-o-ovisnostima-i-nasilju-na-drustvenim-mrezama/",
+  "date": "2026-12-07T13:30:32+00:00",
+  "summary": "O posljedicama konzumacije alkohola i droga, zakonskim ograničenjima noćnih izlazaka maloljetnika te nasilju na društvenim mrežama zadarski policajci proteklog su tjedna razgovarali s korisnicima Srednjoškolskog đačkog doma u Zadru.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/dom2.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   44.2,
+   63.7,
+   40.5,
+   69.0
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/dom2.jpg"
+ },
+ {
   "title": "SNIMKA UDALJAVANJA IZ GRADSKE VIJEĆNICE U ZADRU: Gradonačelnik Erlić odbacio optužbe o prekomjernoj sili, Radeta tražio snimku sa zvukom",
   "link": "https://www.morski.hr/snimka-udaljavanja-iz-gradske-vijecnice-u-zadru-gradonacelnik-erlic-odbacio-optuzbe-o-prekomjernoj-sili-radeta-trazio-snimku-sa-zvukom/",
   "date": "2026-12-07T13:06:02+00:00",
@@ -452,10 +485,10 @@
   "face_img": "https://023.hr/wp-content/uploads/2024/06/20240626101624_652563-jpg.webp"
  },
  {
-  "title": "Vijećnica tvrdi da je vršiteljica dužnosti ravnateljice novog gradskog vrtića istodobno ravnateljica privatnog, Grad odgovara da je imenovanje privremeno",
+  "title": "Vijećnica tvrdi da je ravnateljica novog gradskog vrtića istodobno ravnateljica privatnog, Grad odgovara da je riječ o privremenoj ravnateljici do upisa u sudski registar",
   "link": "https://023.hr/2026/12/vijecnica-tvrdi-da-je-vrsiteljica-duznosti-ravnateljice-novog-gradskog-vrtica-istodobno-ravnateljica-privatnog-grad-odgovara-da-je-imenovanje-privremeno/",
   "date": "2026-12-07T10:56:39+00:00",
-  "summary": "Vijećnica Vukoša ustvrdila je da je imenovanjem čelne osobe vrtića Osmijeh prekršen zakon. Gradonačelnik i nadležna pročelnica tu tvrdnju odbacuju. Gradonačelnik Šime Erlić u listopadu je Sanju Barić imenovao vršiteljicom dužnosti ravnateljice novoosnovanog gradskog vrtića Osmijeh.",
+  "summary": "Vijećnica Vukoša na današnjem aktualnom satu iznijela je tvrdnju da je gradonačelnik Šime Erlić u listopadu Sanju Barić imenovao vršiteljicom dužnosti ravnateljice novoosnovanog gradskog vrtića Osmijeh. Pokazala je izvadak iz sudskog registra s datumom 2. prosinca.",
   "image": "https://023.hr/wp-content/uploads/2025/08/20250801122813_619663.webp",
   "source": "023 portal",
   "topics": [
@@ -1770,7 +1803,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/stari-dugovi-iz-beograda-jos-nisu-zaboravljeni-oni-su-ponekad-i-previse-hrabri-sigurno-se-nece-prestrasiti-15772342",
   "date": "2026-12-07T06:00:00+00:00",
   "summary": "U 10. kolu ABA lige košarkaši Zadra će u ponedjeljak od 19 sati ugostiti Megu. Momčad protiv koje žele naplatiti stare dugove iz početne faze sezone... Zadrani su na sjajan način prebrodili teški raspored studenog u kojem su iznenađujuće slavili protiv Partizana kod kuće te u gostima protiv rumunjsk...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796649944",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796650510",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1784,7 +1817,7 @@
    2.4,
    65.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796649944"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796650510"
  },
  {
   "title": "Početak tjedna hladno, ali pretežno sunčano, uz umjerenu buru",
@@ -5132,36 +5165,6 @@
    65.0
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12485342.jpg"
- },
- {
-  "title": "VODOVOD Privlaka bez vode",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/vodovod-privlaka-bez-vode/",
-  "date": "2026-12-05T09:59:28+00:00",
-  "summary": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Golemi, opskrba vodom je privremeno obustavljena u zapadnom dijelu mjesta Privlaka. Radovi na sanaciji oštećenja su u toku i normalizacija vodoopskrbe očekuje se do 14 sati.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2025/07/Spina-1.webp",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2025/07/Spina-1.webp"
- },
- {
-  "title": "VELIKA FOTOGALERIJA / Pola stoljeća Zlata i srebra Zadra: Neprocjenjiva baština hrvatskog kulturnog identiteta",
-  "link": "https://www.znet.hr/2026/12/05/velika-fotogalerija-pola-stoljeca-zlata-i-srebra-zadra-neprocjenjiva-bastina-hrvatskog-kulturnog-identiteta/",
-  "date": "2026-12-05T09:45:00+00:00",
-  "summary": "Znanstveno-stručnim skupom u Zadru obilježena je 50. obljetnica otvorenja Stalne izložbe crkvene umjetnosti (SICU), poznate kao Zlato i srebro Zadra.",
-  "image": "https://www.znet.hr/wp-content/uploads/2026/12/911d43c81faf70f5d193b0df7ffc5aa6_XL-1000x600.jpg",
-  "source": "Znet",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.znet.hr/",
-  "face": null,
-  "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/911d43c81faf70f5d193b0df7ffc5aa6_XL-1000x600.jpg"
  },
  {
   "title": "Odjel za koronarnu skrb privremeno na 3. katu klinike za internu medicinu",
