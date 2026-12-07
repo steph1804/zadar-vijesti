@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:45:47.729987+00:00",
+ "updated": "2026-12-07T19:01:18.769771+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -264,10 +266,12 @@
   },
   {
    "name": "Nacional",
-   "count": 30,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nacional.hr/?s=zadar&feed=rss2: HTTP Error 522: <none>"
+   ]
   },
   {
    "name": "Hrvatska danas",

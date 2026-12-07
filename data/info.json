@@ -481,8 +481,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-07T18:03:31.988796+00:00",
+  "fetched": "2026-12-07T19:03:35.332312+00:00",
   "items": [
+   {
+    "id": "zhIIqonhEgM",
+    "title": "🎅🏍️BOŽIĆNI ĐIR PO ZADRU-Dijeljenje Slatkiša 🎄❤️",
+    "channel": "SIKY TOURING",
+    "date": "2026-12-06T23:25:37+00:00",
+    "link": "https://www.youtube.com/watch?v=zhIIqonhEgM",
+    "image": "https://i.ytimg.com/vi/zhIIqonhEgM/mqdefault.jpg"
+   },
    {
     "id": "G-kkYGr8toM",
     "title": "KRONIKE ZADARSKE ŽUPANIJE 100 - 05.12.2026.",
@@ -594,14 +602,6 @@
     "date": "2026-11-27T06:00:06+00:00",
     "link": "https://www.youtube.com/watch?v=II9RtkDLXvk",
     "image": "https://i.ytimg.com/vi/II9RtkDLXvk/mqdefault.jpg"
-   },
-   {
-    "id": "bJzm0-gQD3c",
-    "title": "Blagdanski ugođaj u Zadru ✨🎄",
-    "channel": "garethtrooper",
-    "date": "2026-11-26T17:09:23+00:00",
-    "link": "https://www.youtube.com/watch?v=bJzm0-gQD3c",
-    "image": "https://i.ytimg.com/vi/bJzm0-gQD3c/mqdefault.jpg"
    }
   ]
  }
