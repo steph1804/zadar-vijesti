@@ -123,10 +123,10 @@
   },
   {
    "day": "08.12.2026",
-   "place": "Zadar",
-   "street": "Fra Đerđe Fishte , Jure Kaštelana",
+   "place": "Sabunike",
+   "street": "5 ulica",
    "note": "",
-   "time": "08:30 - 13:00",
+   "time": "08:00 - 10:00",
    "unplanned": false
   },
   {
@@ -143,6 +143,14 @@
    "street": "Lučica 35",
    "note": "Povremeni prekidi",
    "time": "08:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "08.12.2026",
+   "place": "Zadar",
+   "street": "Fra Đerđe Fishte , Jure Kaštelana",
+   "note": "",
+   "time": "08:30 - 13:00",
    "unplanned": false
   }
  ],
