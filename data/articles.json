@@ -1,5 +1,85 @@
 [
  {
+  "title": "Dr. Vinko Pešić dobitnik  je nagrade za životno djelo",
+  "link": "https://bnm-portal.com/dr-vinko-pesic-dobitnik-je-nagrade-za-zivotno-djelo/",
+  "date": "2026-12-07T09:29:27+00:00",
+  "summary": "Dr. Vinko Pešić, specijalist obiteljske medicine iz Pakoštana, dobitnik je nagrade za životno djelo Koordinacije hrvatske obiteljske medicine (KoHOM).",
+  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/928234300_1164975583168388_4587338489065159522_n.jpg",
+  "source": "BNM portal",
+  "topics": [
+   "Županija",
+   "Otoci"
+  ],
+  "source_url": "https://bnm-portal.com/",
+  "face": [
+   44.0,
+   50.5,
+   81.6,
+   88.7
+  ],
+  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/928234300_1164975583168388_4587338489065159522_n.jpg"
+ },
+ {
+  "title": "1. ŽNL Na kraju prvog dijela sezone Raštane i Abeceda potpuno izjednačeni na vrhu, prati ih Škabrnja",
+  "link": "https://sport023.hr/2026/12/07/1-znl-kraj-polusezone/",
+  "date": "2026-12-07T09:25:58+00:00",
+  "summary": "Ako je suditi po prvih 13 kola 1. ŽNL, drugi dio sezone mogao bi ponuditi pravi spektakl na županijskim nogometnim... Objava 1.",
+  "image": "https://sport023.hr/wp-content/uploads/2026/12/nsk-rastane-nk-abeceda-1-znl-12-26.jpg",
+  "source": "Sport023",
+  "source_topic": "Sport",
+  "topics": [
+   "Županija",
+   "Sport"
+  ],
+  "source_url": "https://sport023.hr/",
+  "face": [
+   36.6,
+   56.4,
+   44.6,
+   96.2
+  ],
+  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/nsk-rastane-nk-abeceda-1-znl-12-26.jpg"
+ },
+ {
+  "title": "BURNA SJEDNICA Erlić Radeti: Vi ste sramota za sebe, obitelj i ovaj grad!",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/burna-sjednica-erlic-radeti-vi-ste-sramota-za-sebe-obitelj-i-ovaj-grad/",
+  "date": "2026-12-07T09:25:39+00:00",
+  "summary": "Nakon što su gradski vijećnici pregledali snimku njegova izvođenja iz gradske uprave, nezavisni vijećnik Daniel Radeta opet je izašao za govornicu optužujući rukovodstvo Grada da namjerno nisu pustili i zvuk.",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/03/GV_27_03_2026-072-scaled.jpg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": [
+   19.4,
+   51.6,
+   38.2,
+   49.3
+  ],
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/03/GV_27_03_2026-072-scaled.jpg"
+ },
+ {
+  "title": "Centar za sigurniji internet Zadar pokazao koliko je važna podrška djeci u lokalnoj zajednici",
+  "link": "https://www.znet.hr/2026/12/07/centar-za-sigurniji-internet-zadar-pokazao-koliko-je-vazna-podrska-djeci-u-lokalnoj-zajednici/",
+  "date": "2026-12-07T09:25:00+00:00",
+  "summary": "Koliko je važno da stručna pomoć ne bude dostupna samo u velikim gradovima, nego i u manjim, ruralnim i otočnim sredinama, najbolje pokazuju rezultati zadarskog ureda Centra za sigurniji internet.",
+  "image": "https://www.znet.hr/wp-content/uploads/2026/12/Zadar1-1000x600.jpg",
+  "source": "Znet",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.znet.hr/",
+  "face": [
+   38.9,
+   83.9,
+   12.1,
+   95.7
+  ],
+  "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/Zadar1-1000x600.jpg"
+ },
+ {
   "title": "VIDEO Prikazana snimka Radetina udaljavanja iz Vijećnice, Erlić poručio: ‘Sad se sve vidjelo’",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/video-prikazana-snimka-radetina-udaljavanja-iz-vijecnice-erlic-porucio-sad-se-sve-vidjelo/",
   "date": "2026-12-07T08:59:07+00:00",
@@ -49,7 +129,7 @@
  },
  {
   "title": "NASTAVAK NIZA Odbojkašice Zadra preokretom u Kaštelima do pete uzastopne pobjede",
-  "link": "https://sport023.hr/2026/12/07/nastavak-niza-odbojkasice-zadra-preokretom-u-kastelima-do-pete-uzastopne-pobjede/",
+  "link": "https://sport023.hr/2026/12/07/ribola-kastela-ok-zadar-izvjestaj/",
   "date": "2026-12-07T08:51:48+00:00",
   "summary": "U 10. kolu skupine jug Prve B lige odbojkašice Zadra ostvarile su osmu prvenstvenu pobjedu, a petu uzastopnu. Igračice trenera... Objava NASTAVAK NIZA Odbojkašice Zadra preokretom u Kaštelima do pete uzastopne pobjede pojavila se prvi puta na Sport023.",
   "image": "https://sport023.hr/wp-content/uploads/2026/12/ok-zadar-zene-kastela-06-12-26.jpg",
@@ -60,7 +140,12 @@
    "Sport"
   ],
   "source_url": "https://sport023.hr/",
-  "face": null,
+  "face": [
+   7.7,
+   50.3,
+   37.1,
+   67.0
+  ],
   "face_img": "https://sport023.hr/wp-content/uploads/2026/12/ok-zadar-zene-kastela-06-12-26.jpg"
  },
  {
@@ -692,7 +777,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/stari-dugovi-iz-beograda-jos-nisu-zaboravljeni-oni-su-ponekad-i-previse-hrabri-sigurno-se-nece-prestrasiti-15772342",
   "date": "2026-12-07T06:00:00+00:00",
   "summary": "U 10. kolu ABA lige košarkaši Zadra će u ponedjeljak od 19 sati ugostiti Megu. Momčad protiv koje žele naplatiti stare dugove iz početne faze sezone... Zadrani su na sjajan način prebrodili teški raspored studenog u kojem su iznenađujuće slavili protiv Partizana kod kuće te u gostima protiv rumunjsk...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796634698",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796635854",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -706,7 +791,7 @@
    2.4,
    65.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796634698"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/06/f_39966441_1280.jpg?1796635854"
  },
  {
   "title": "Početak tjedna hladno, ali pretežno sunčano, uz umjerenu buru",
@@ -5057,48 +5142,6 @@
   "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/78fc8290-da7d-4e2a-989d-f8f0618d2cc6.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
  },
  {
-  "title": "Zadar će i tijekom 2027. pratiti koncentraciju peludi, građanima dostupni dnevni podaci",
-  "link": "https://ezadar.net.hr/info/3593441/zadar-ce-i-tijekom-2027-pratiti-koncentraciju-peludi-gradanima-dostupni-dnevni-podaci/",
-  "date": "2026-12-04T18:35:00+00:00",
-  "summary": "Koje su vrste peludi prisutne u zraku i kada je njihova koncentracija najviša? Zadrani će i tijekom 2027. godine moći svakodnevno pratiti ove podatke, zahvaljujući praćenju vrste i koncentracije peludi",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ab835711e569dbaf4e578bc28edf46d1-view_article_new.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ab835711e569dbaf4e578bc28edf46d1-view_article_new.jpg"
- },
- {
-  "title": "Bura prevrnula kamion kod Obrovca, visio je iznad provalije",
-  "link": "https://www.index.hr/vijesti/clanak/bura-prevrnula-kamion-kod-obrovca-visio-je-iznad-provalije/2864759.aspx",
-  "date": "2026-12-04T18:25:00+00:00",
-  "summary": "SNAŽNA bura prevrnula je kamion s prikolicom na cesti DC27 kod Obrovca, zbog čega je ta dionica zatvorena za sav promet. HAK upozorava i na druge zabrane zbog vjetra te na maglu i poledicu.",
-  "image": "https://ip.index.hr/remote/bucket.index.hr/b/index/c8960b45-f380-4b3e-8476-8c1cec8e51ad.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png",
-  "source": "Index.hr",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://www.index.hr/",
-  "face": null,
-  "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/c8960b45-f380-4b3e-8476-8c1cec8e51ad.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
- },
- {
-  "title": "Što se događa na zadarskim bedemima? Postavljena skela, slijedi važan zahvat na povijesnoj utvrdi",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/sto-se-dogada-na-zadarskim-bedemima-postavljena-skela-slijedi-vazan-zahvat-na-povijesnoj-utvrdi/",
-  "date": "2026-12-04T18:15:36+00:00",
-  "summary": "Na zadarskim bedemima, uz Obalu kralja Tomislava, postavljena je zaštitna skela koja će imati važnu ulogu u osiguravanju prostora, ali i pripremi budućih radova na utvrdi Forte. Riječ je o prvoj fazi aktivnosti usmjerenih na zaštitu i očuvanje vrijedne kulturno-povijesne baštine.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/SIZ_20212.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/SIZ_20212.jpg"
- },
- {
   "title": "Odjel za koronarnu skrb privremeno na 3. katu klinike za internu medicinu",
   "link": "https://www.bolnica-zadar.hr/odjel-za-koronarnu-skrb-privremeno-na-3-katu-klinike-za-internu-medicinu/",
   "date": "2026-12-04T18:06:47+00:00",
@@ -5307,6 +5350,32 @@
   "source_url": "https://liburnija-zadar.hr/novosti/",
   "face": null,
   "face_img": "https://liburnija-zadar.hr/wp-content/uploads/2026/11/OBAVIJEST_OBALA_KN_BRANIMIRA_RADOVI-729x1030.jpg"
+ },
+ {
+  "title": "Zavirite na naša gradilišta!",
+  "link": "https://www.bolnica-zadar.hr/zavirite-na-nasa-gradilista/",
+  "date": "2026-11-27T07:23:57+00:00",
+  "summary": "O radovima, preseljenjima odjela i privremenim promjenama u radu bolnice često vas obavještavamo, a ovoga puta donosimo i mali vizualni pregled onoga što se događa iza naših vrata.",
+  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/RAD-25-scaled.jpg",
+  "source": "Opća bolnica Zadar",
+  "topics": [],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
+  "face": null,
+  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/RAD-25-scaled.jpg"
+ },
+ {
+  "title": "Zabilježen jedan teži slučaj gripe, cijepljenje je najbolja zaštita",
+  "link": "https://www.bolnica-zadar.hr/zabiljezen-jedan-tezi-slucaj-gripe-cijepljenje-je-najbolja-zastita/",
+  "date": "2026-11-25T12:34:27+00:00",
+  "summary": "Počela je sezona gripe, a trenutačna epidemiološka situacija je povoljna. Na zadarskom su području zabilježeni sporadični slučajevi zaraze virusom gripe tipa A, no zabilježen je i jedan teži slučaj koji je zahtijevao hospitalizaciju i liječenje mehaničkom ventilacijom u jedinici intenzivnog liječenja.",
+  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/INFEKT3-scaled.jpg",
+  "source": "Opća bolnica Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
+  "face": null,
+  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/11/INFEKT3-scaled.jpg"
  },
  {
   "title": "Barbara Dabo, najbolja domaćica Hrvatske: Gost ne dolazi samo u kuću, nego postaje dio njezine priče",
