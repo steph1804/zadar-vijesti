@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:45:44.735766+00:00",
+ "updated": "2026-12-08T13:01:22.928461+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -31,7 +31,7 @@
   },
   {
    "name": "eZadar",
-   "count": 22,
+   "count": 21,
    "ok": true,
    "feed": null,
    "errors": []
@@ -182,7 +182,7 @@
   },
   {
    "name": "N1",
-   "count": 2,
+   "count": 3,
    "ok": true,
    "feed": null,
    "errors": []
