@@ -493,8 +493,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-07T23:01:40.975941+00:00",
+  "fetched": "2026-12-08T00:03:29.810955+00:00",
   "items": [
+   {
+    "id": "OgOOW3Z88Qg",
+    "title": "10. Javni kolegij župana Zadarske županije",
+    "channel": "ZADARSKA ZUPANIJA",
+    "date": "2026-12-07T23:36:55+00:00",
+    "link": "https://www.youtube.com/watch?v=OgOOW3Z88Qg",
+    "image": "https://i.ytimg.com/vi/OgOOW3Z88Qg/mqdefault.jpg"
+   },
    {
     "id": "9ggXGctfphs",
     "title": "Zadar je izašao na ulice: slučaj Daruvarac koji je razbjesnio Hrvatsku",
@@ -606,14 +614,6 @@
     "date": "2026-11-27T21:40:50+00:00",
     "link": "https://www.youtube.com/watch?v=uSqZWzjmwMk",
     "image": "https://i.ytimg.com/vi/uSqZWzjmwMk/mqdefault.jpg"
-   },
-   {
-    "id": "qCqxQMbrDlM",
-    "title": "USPOMENE STAROG ZADRA",
-    "channel": "Julije Jelaska",
-    "date": "2026-11-27T17:51:36+00:00",
-    "link": "https://www.youtube.com/watch?v=qCqxQMbrDlM",
-    "image": "https://i.ytimg.com/vi/qCqxQMbrDlM/mqdefault.jpg"
    }
   ]
  }
