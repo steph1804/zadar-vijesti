@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:01:22.320455+00:00",
+ "updated": "2026-12-08T06:15:43.660586+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -203,7 +203,7 @@
   },
   {
    "name": "Novi list",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
