@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:15:50.109894+00:00",
+ "updated": "2026-12-08T12:31:09.280781+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,7 +24,7 @@
   },
   {
    "name": "Znet",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -159,8 +161,8 @@
   },
   {
    "name": "Jutarnji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -222,7 +224,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 5,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
