@@ -88,25 +88,9 @@
   {
    "day": "08.12.2026",
    "place": "Sabunike",
-   "street": "5 ulica",
-   "note": "",
-   "time": "08:00 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Sabunike",
    "street": "potrošači oko igrališta",
    "note": "",
    "time": "10:00 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Vir",
-   "street": "Šavrova",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 14:00",
    "unplanned": false
   },
   {
@@ -119,10 +103,18 @@
   },
   {
    "day": "08.12.2026",
+   "place": "Sabunike",
+   "street": "5 ulica",
+   "note": "",
+   "time": "12:00 - 15:00",
+   "unplanned": false
+  },
+  {
+   "day": "08.12.2026",
    "place": "Vir",
-   "street": "Lučica 35",
+   "street": "Šavrova",
    "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
+   "time": "11:00 - 14:00",
    "unplanned": false
   },
   {
@@ -130,7 +122,15 @@
    "place": "Zaton",
    "street": "Punta 5 ulica",
    "note": "",
-   "time": "12:00 - 15:00",
+   "time": "08:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "08.12.2026",
+   "place": "Vir",
+   "street": "Lučica 35",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 11:00",
    "unplanned": false
   },
   {
