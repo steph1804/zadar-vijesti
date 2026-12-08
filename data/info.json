@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-08T14:55:00",
-   "est": "2026-12-08T14:58:00",
-   "act": "2026-12-08T14:54:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-08T15:20:00",
-   "est": "2026-12-08T15:20:00",
-   "act": "2026-12-08T15:16:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU675",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -82,57 +58,45 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-10T14:55:00",
+   "est": "2026-12-10T14:55:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-10T15:20:00",
+   "est": "2026-12-10T15:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-10T23:00:00",
+   "est": "2026-12-10T23:00:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "08.12.2026",
-   "place": "Sabunike",
-   "street": "potrošači oko igrališta",
-   "note": "",
-   "time": "10:00 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Zadar",
-   "street": "Fra Đerđe Fishte , Jure Kaštelana",
-   "note": "",
-   "time": "08:30 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Sabunike",
-   "street": "5 ulica",
-   "note": "",
-   "time": "12:00 - 15:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Vir",
-   "street": "Šavrova",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Zaton",
-   "street": "Punta 5 ulica",
-   "note": "",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "08.12.2026",
-   "place": "Vir",
-   "street": "Lučica 35",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
   {
    "day": "09.12.2026",
    "place": "Ljubački Stanovi",
@@ -171,6 +135,22 @@
    "street": "Čolaci",
    "note": "Povremeni prekidi",
    "time": "11:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "10.12.2026",
+   "place": "Debeljak",
+   "street": "jugozapadni dio predjela Podvršje",
+   "note": "",
+   "time": "08:30 - 11:30",
+   "unplanned": false
+  },
+  {
+   "day": "10.12.2026",
+   "place": "Zadar",
+   "street": "Ive Kerdića",
+   "note": "",
+   "time": "08:30 - 13:00",
    "unplanned": false
   }
  ],
@@ -485,7 +465,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-08T22:02:12.038979+00:00",
+  "fetched": "2026-12-08T23:03:38.191471+00:00",
   "items": [
    {
     "id": "LaTMzaNg-Qg",
