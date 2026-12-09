@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-09T15:50:00",
-   "est": "2026-12-09T15:44:00",
-   "act": "2026-12-09T15:43:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-09T16:20:00",
-   "est": "2026-12-09T16:20:00",
-   "act": "2026-12-09T16:08:53",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -94,65 +70,45 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-11T06:30:00",
+   "est": "2026-12-11T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-11T15:10:00",
+   "est": "2026-12-11T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-11T15:40:00",
+   "est": "2026-12-11T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "09.12.2026",
-   "place": "Jasenice",
-   "street": "",
-   "note": "centar mjesta - popravak kvara na zračnom kabelu",
-   "time": "17:45 - 18:45",
-   "unplanned": true
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Rtina Miočići",
-   "street": "Mirka Miočića",
-   "note": "Povremeni prekidi",
-   "time": "13:00 - 15:00",
-   "unplanned": false
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Galovac",
-   "street": "predio oko pruge i benzinske",
-   "note": "",
-   "time": "09:00 - 10:30",
-   "unplanned": false
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Donja Slivnica",
-   "street": "predjeli Podgalije, Veršići i Kneževići",
-   "note": "",
-   "time": "08:30 - 13:30",
-   "unplanned": false
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Debeljak i Sukošan",
-   "street": "cijelo mjesto Debeljak, a u Sukošanu predjeli Vrljica i Goleši",
-   "note": "",
-   "time": "09:00 - 10:30",
-   "unplanned": false
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Ljubački Stanovi",
-   "street": "ulica 2",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "09.12.2026",
-   "place": "Krneza",
-   "street": "Čolaci",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 13:00",
-   "unplanned": false
-  },
   {
    "day": "10.12.2026",
    "place": "Debeljak",
@@ -167,6 +123,38 @@
    "street": "Ive Kerdića",
    "note": "",
    "time": "08:30 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "11.12.2026",
+   "place": "Zadar",
+   "street": "Ive Kerdića",
+   "note": "Povremeni prekidi",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "11.12.2026",
+   "place": "Vir",
+   "street": "Put Brdonje",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "11.12.2026",
+   "place": "Vir",
+   "street": "Kozjak 5",
+   "note": "Povremeni prekidi",
+   "time": "11:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "11.12.2026",
+   "place": "Sukošan",
+   "street": "Sv.Martina, 7 Domobranske pukovnije HV, Kosmatac",
+   "note": "",
+   "time": "08:30 - 12:00",
    "unplanned": false
   }
  ],
@@ -481,7 +469,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-09T22:01:55.227241+00:00",
+  "fetched": "2026-12-09T23:03:38.190733+00:00",
   "items": [
    {
     "id": "LaTMzaNg-Qg",
