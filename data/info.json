@@ -156,6 +156,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-09",
+   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., opskrba vodom je privremeno obustavljena u gradu Zadru u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe očekuje se u ranim poslijepodnevnim satima."
+  },
+  {
    "day": "2026-12-07",
    "text": "Zbog radova na vodoopskrbnom sustavu, u utorak, 08.12.2026., u vremenu od 09:00 do 13:30 sati, opskrba vodom će biti privremeno obustavljena u gradu Zadru, u sljedećim ulicama:  • Studenac  • Vrtlići  • Put Vrela, od kućnog broja 18 do kućnog broja 28, samo parni"
   },
@@ -174,10 +178,6 @@
   {
    "day": "2026-12-03",
    "text": "Zbog izvođenja građevinskih radova tvrtke TIM d.o.o. Nadin, u petak 04. 12. 2026., u vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
-  },
-  {
-   "day": "2026-12-01",
-   "text": "Obavještavaju se potrošači da je analizom uzoraka vode od strane Vodovoda d.o.o. Zadar   utvrđeno  da je voda u potpunosti zdravstveno ispravna ,  te   nema više znakova      zamućenosti,    stoga obavijest od 13. studenog 2026. godine prestaje važiti."
   }
  ],
  "reddit": null,
