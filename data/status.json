@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:01:20.357757+00:00",
+ "updated": "2026-12-09T10:15:48.214223+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 7,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -119,10 +119,12 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 2,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.bolnica-zadar.hr/feed/: HTTP Error 503: Service Unavailable"
+   ]
   },
   {
    "name": "Liburnija Zadar",
@@ -189,8 +191,8 @@
   },
   {
    "name": "Net.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -224,7 +226,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 3,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
