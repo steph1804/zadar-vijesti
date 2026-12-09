@@ -1,92 +1,148 @@
 {
- "https://057info.hr/": {
-  "err": "<HTTPError 403: 'Forbidden'>",
-  "hdr": {
-   "Date": "Wed, 09 Dec 2026 13:57:39 GMT",
-   "Content-Type": "text/html; charset=UTF-8",
-   "Content-Length": "5191",
-   "Connection": "close",
-   "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cf-Mitigated": "challenge",
-   "Content-Security-Policy": "default-src 'none'; script-src 'nonce-nZHXvWK7HdzoV4limMEwhz' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
-   "Server": "cloudflare",
-   "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cross-Origin-Embedder-Policy": "require-corp",
-   "Cross-Origin-Opener-Policy": "same-origin",
-   "Cross-Origin-Resource-Policy": "same-origin",
-   "Origin-Agent-Cluster": "?1",
-   "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
-   "Referrer-Policy": "same-origin",
-   "Server-Timing": "chlray;desc=\"a674852b39f67b78\"",
-   "X-Content-Type-Options": "nosniff",
-   "X-Frame-Options": "SAMEORIGIN",
-   "Speculation-Rules": "\"/cdn-cgi/speculation\"",
-   "Vary": "accept-encoding",
-   "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kRrJED1azF5cCnJ%2BnBJHS%2BsiEXjfMTu4iKM7PPwrkfDs%2BlDWGVl0Q4qluJxoYH5iJoHQmFBXJBRUmpJewgw8Y%2Fc7WYcjP7541iswztp3dCnC7Exr1PZNO%2Bkozdw%3D\"}]}",
-   "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-   "CF-RAY": "a674852b39f67b78-PDX",
-   "alt-svc": "h3=\":443\"; ma=86400"
-  },
-  "body": "?__cf_chl_tk=Cla0xoD65B1wvrCXc_H-SW9ckoGt9AXIAR_803IgrCnbJ4vcHFVcje7Cyuk5oHgFDjfqA-PQz0iwCfuCL-_tXMl4rqBkFTFtHeTugiy3XuLpK0EoDuztIP12BWgyuM8Pnzwe7a1j1UxpW92x-CG6sPEMlCGmTZJgqgUffWSnQk5MCyGlCGaqrbn9\",cvId: '3',cZone: '057info.hr',fa:\"/?__cf_chl_f_tk=Cla0xoD65B1wvrCXc_H-SW9ckoGt9AXIAR_803IgrCnbJ4vcHFVcje7Cyuk5oHgFDjfqA-PQz0iwCfuCL-_tXMl4rqBkFTFtHeTugiy3XuLpK0EoDuztIP12BWgyuM8Pnzwe7a1j1UxpW92x-CG6sPEMlCGmTZJgqgUffWSnQk5MCyGlCGaqrbn9\",md: 'ChTNTeeZE--UDJ0deYKrjH03KNumMc0qFMlaTmmEzWowfUL9bWj7rY3GpLey8Q-ibIWHCElMrIdsXYQpnFg2cpkfDd5Fut3NcAjzgGbYYqM-r8HtAgcogDDT146IhcF4K-GCzuVZnqCpyGGpzpOTGIojpiXcpliZtxXsLx_6Hsrfp8ybkIMtXFml3LYuQVVBeClREoMYgL1kokH7-HCi0VCM77oV_9uLkKOCh1rXtkwaZm2wKfdUar-MrRDKODrQYd_Egt3_nGMWEA6dL4Z40l6KduKkfqpiaW6KeBhjxCYIWkjPnU0-Q9NikWyOhWoPzJQ7-9lI-DlIuoyjc6kQpz9S5Dx4Kb7VlRoEtVfbDiVW7xMOkY_u8JqT3NnRVffOL4UxpswEs_e1RAsltIbhFrAvE9V49VZ03fQXfJ1mw284K3qOHYb5gZl25p72FjkfG3EEqXTM-wq5FGgq7XXeoyvGFe9H9Rc8SE0HuSGJWOzhRI8H7Zw7-bFv6iaWHgIvIJfw2JVzpsxjWjUDuTutglO66qkEw92UcciTR6FpDuYYr7ZLHVGA8OVOF4l7BwDbZInf1loZXAMtqTqA3zj5-6sH8XsPSOOlrs_wJEgK43BVgWA6NGKBwvc9sZFhncUIlbzgN4yIyIyTWZNb37dNKwE0jqg',mdrd: 'CmKH528XQ3jumhTNZIMMfLLk8KwhnoMhiuyfkj_k2_Y8s2BQyOdlt6Ae_2WGxqRZnpZyXX-J86Gg5nsQLH0gWOEWJeWoIx-N4lOubLWxKo72HgHlhMbDbBviH2dzANxTe8I0ZoSrdDOjkt-cHFZDCApjMONz1Bdim-BVFnyducBF_-7b_8DGnIUq5u4U_8BGbGaQgaox6Z6S1Se75y1cewK0DJtIYBn1-ZRmhN_Sv8UGuYkxiQYbODV2n8IaXt_fZ-4sPGI1IFQ0DZ_r8ofdJP9njtvGtRITjX-256-BsOK-GjIrWsPYjWU07x_tN6yQGGOPY2WlnL36wRhuOAmplWUPoaOKXNl-NvHh24rbS7TH_bKkEg',};var a = document.createElement('script');a.nonce = 'nZHXvWK7HdzoV4limMEwhz';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a674852b39f67b78';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/?__cf_chl_rt_tk=Cla0xoD65B1wvrCXc_H-SW9ckoGt9AXIAR_803IgrCnbJ4vcHFVcje7Cyuk5oHgFDjfqA-PQz0iwCfuCL-_tXMl4rqBkFTFtHeTugiy3XuLpK0EoDuztIP12BWgyuM8Pnzwe7a1j1UxpW92x-CG6sPEMlCGmTZJgqgUffWSnQk5MCyGlCGaqrbn9\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+ "https://idassa.click/?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/?cb=9",
+  "len": 392428,
+  "ctype": "text/html; charset=utf-8",
+  "alt": [
+   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
+  ],
+  "links": [
+   "https://idassa.click/share.png"
+  ],
+  "api": [],
+  "next": false,
+  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
+  "items": 0,
+  "chan": "",
+  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
+  "osm": []
  },
- "https://057info.hr/feed/": {
-  "err": "<HTTPError 403: 'Forbidden'>",
-  "hdr": {
-   "Date": "Wed, 09 Dec 2026 13:57:39 GMT",
-   "Content-Type": "text/html; charset=UTF-8",
-   "Content-Length": "5207",
-   "Connection": "close",
-   "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cf-Mitigated": "challenge",
-   "Content-Security-Policy": "default-src 'none'; script-src 'nonce-r8ook4hPAKxhcvoAfLpmuG' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
-   "Server": "cloudflare",
-   "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cross-Origin-Embedder-Policy": "require-corp",
-   "Cross-Origin-Opener-Policy": "same-origin",
-   "Cross-Origin-Resource-Policy": "same-origin",
-   "Origin-Agent-Cluster": "?1",
-   "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
-   "Referrer-Policy": "same-origin",
-   "Server-Timing": "chlray;desc=\"a674852b7814feff\"",
-   "X-Content-Type-Options": "nosniff",
-   "X-Frame-Options": "SAMEORIGIN",
-   "Speculation-Rules": "\"/cdn-cgi/speculation\"",
-   "Vary": "accept-encoding",
-   "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yx%2BiP%2BIZ8THCBBsPXURvC6Y32hPKf7BTiurPqVSv8rqXJiLTd5zJI6%2FpslSJ9VenHM6XEmoi5yNnn7o63RAr24hDS5ripOkqVCmQcApjqtaSorIBrefPK%2FQcyOE%3D\"}]}",
-   "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-   "CF-RAY": "a674852b7814feff-PDX",
-   "alt-svc": "h3=\":443\"; ma=86400"
-  },
-  "body": "k=CsX35EQKjYFOV5uiFaNFIeCdDdFHHYLgCU_3DvWpHn9uX8MPDvam7rguXKV7G8uk9_wVGGitKVYlVMPedHZ2rWOFaOHKM8riQ4_GMpPMqzZYxaXQF8FRyDVjRfCU4tC1lq-SO9WjqClZPSlsik8xTypjeTQ1jMHf3MyIyQeBu6pgThpMgLXOO1A2\",cvId: '3',cZone: '057info.hr',fa:\"/feed/?__cf_chl_f_tk=CsX35EQKjYFOV5uiFaNFIeCdDdFHHYLgCU_3DvWpHn9uX8MPDvam7rguXKV7G8uk9_wVGGitKVYlVMPedHZ2rWOFaOHKM8riQ4_GMpPMqzZYxaXQF8FRyDVjRfCU4tC1lq-SO9WjqClZPSlsik8xTypjeTQ1jMHf3MyIyQeBu6pgThpMgLXOO1A2\",md: 'Cl8ixahghUGYsf4RDETQJ2rI0nK5NMwKgOU0l7565wzmir7uMoeK3dD1Ok5t-o-cy-GsWTviHQCBAnyqu9c3bClbbFAndNh-if6AHp8x9rzBHTIePkR3XAPTjtOV2wj--HyUe8-eVoqzK-gQaNMPV8N0CWTU2z34Op9dZ4iarlSIcuLMDHUtY28N7YQ9MaM5CzhOoZWvvmkgx9xGE1p19f0N2xyQDirf-qTPNHkDVcalWYZf8U0GD3mXTYQf9hkR6JWw6VdE_8s9kfLuXJh3ieLRoSJr3cVNIUM3N2zGElEq5QTYJKaSFJkSfEW3qp8JLeyAi8qLLShO7NqNe6n7wKiqcpbh_ASSzyKLlBqQfLm_PXlJ0Fn0QdDLbjlKGtaxUbYoWHtIT0Vf-tWU0lohiYOZ6QH48Ovs8VsYrLuhFTjpuS9B4VDDZblO2zEzeaYBUWnWfGRnJ4BY7Td4z_lz4D3ia0RSWre535GiehIgMKB_ViRK8Fjvr9dyWCBiGlh0Q35bm9dZk_x8Msm2ccvOb-UYB282gLnN2OBTbNikUkV26Yp934s1FZCaSdTGc96heLbKxedBQRZK9aAVW9yWDr-te08-mCr526vmLA3W3WhtrV7xeOTB8ci64szQB8vv_xL8XIWx9G-r-ljVqmOUsuI-peVf',mdrd: 'CsccHJpNTdlDoSM3EAjLTArye_5HzCIpuPqgHicql6t_usnAH8LQMo7n3U7KUehHWppRUINrCRch3U8sdf1NLO_rHkvWGu6YmscS_v6p7iOZ_VIbBMwM-6ibDoKohMrKPKgF8phfBcjN-xGZ18KHLi4RvpndnE1rOrLhM1qKEODQUM0R9CtdBMiaVhmi18-5WUZeHYVuKGWZEJr00MfqUBRoIgWQQCTYYO9j3fy5VJXEvJvYyNB-IffH5-bNvbPw0POQJj1JW2dXEY0qJg32D2yEfFz6VA0JK_IQcm8H0xNKjkqt8hxzw9FBLgyWM0752kGqRDqjydLoHvKMjQSNNBT4_0h5_wRr9eO4_iqvhnum-BNg9A',};var a = document.createElement('script');a.nonce = 'r8ook4hPAKxhcvoAfLpmuG';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a674852b7814feff';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/feed/?__cf_chl_rt_tk=CsX35EQKjYFOV5uiFaNFIeCdDdFHHYLgCU_3DvWpHn9uX8MPDvam7rguXKV7G8uk9_wVGGitKVYlVMPedHZ2rWOFaOHKM8riQ4_GMpPMqzZYxaXQF8FRyDVjRfCU4tC1lq-SO9WjqClZPSlsik8xTypjeTQ1jMHf3MyIyQeBu6pgThpMgLXOO1A2\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+ "https://idassa.click/sitemap.xml?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/sitemap.xml?cb=9",
+  "len": 2128,
+  "ctype": "application/xml",
+  "alt": [],
+  "links": [],
+  "api": [],
+  "next": false,
+  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://idassa.click/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url><url><loc>https://idassa.click/zadar/</loc><lastmod>2026-12-09</lastmod><c",
+  "items": 0,
+  "chan": "",
+  "title": "",
+  "osm": []
  },
- "https://057info.hr/robots.txt": {
-  "err": "<HTTPError 403: 'Forbidden'>",
-  "hdr": {
-   "Date": "Wed, 09 Dec 2026 13:57:39 GMT",
-   "Content-Type": "text/html; charset=UTF-8",
-   "Content-Length": "5226",
-   "Connection": "close",
-   "Accept-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cf-Mitigated": "challenge",
-   "Content-Security-Policy": "default-src 'none'; script-src 'nonce-u6ilT7EoAE9zWi0XAM7po2' 'unsafe-eval' https://challenges.cloudflare.com; script-src-attr 'none'; style-src 'unsafe-inline'; img-src 'self' https://challenges.cloudflare.com; connect-src 'self' https://challenges.cloudflare.com; frame-src 'self' https://challenges.cloudflare.com blob:; child-src 'self' https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri 'self'",
-   "Server": "cloudflare",
-   "Critical-Ch": "Sec-CH-UA-Bitness, Sec-CH-UA-Arch, Sec-CH-UA-Full-Version, Sec-CH-UA-Mobile, Sec-CH-UA-Model, Sec-CH-UA-Platform-Version, Sec-CH-UA-Full-Version-List, Sec-CH-UA-Platform, Sec-CH-UA, UA-Bitness, UA-Arch, UA-Full-Version, UA-Mobile, UA-Model, UA-Platform-Version, UA-Platform, UA",
-   "Cross-Origin-Embedder-Policy": "require-corp",
-   "Cross-Origin-Opener-Policy": "same-origin",
-   "Cross-Origin-Resource-Policy": "same-origin",
-   "Origin-Agent-Cluster": "?1",
-   "Permissions-Policy": "accelerometer=(),camera=(),clipboard-read=(),clipboard-write=(),geolocation=(),gyroscope=(),hid=(),magnetometer=(),microphone=(),payment=(),publickey-credentials-get=(),screen-wake-lock=(),serial=(),sync-xhr=(),usb=(),xr-spatial-tracking=*",
-   "Referrer-Policy": "same-origin",
-   "Server-Timing": "chlray;desc=\"a674852bbd4bef98\"",
-   "X-Content-Type-Options": "nosniff",
-   "X-Frame-Options": "SAMEORIGIN",
-   "Speculation-Rules": "\"/cdn-cgi/speculation\"",
-   "Vary": "accept-encoding",
-   "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=7i6v3CxDqbLTdBRvZxt0e8JcD5K64fn5oXzgZ7S%2F%2BpVsKCKDewsKuj24zZQUXgTbi3GQRQNkNXsh0D4TU6m0sddq9S9319NkI6kmJOI%2BC%2B%2BQfYxyi7ynN7p%2BZMw%3D\"}]}",
-   "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
-   "CF-RAY": "a674852bbd4bef98-PDX",
-   "alt-svc": "h3=\":443\"; ma=86400"
-  },
-  "body": "bXeno67cwuCouCfCgAL2rqlcOopcsLJrFdeaTnsG0_grX1VuWIXHvJlM6hVyyZn3dVhDJpqISVA094wXzzqQANCA1Z_ZWAmnhGQ7tp9kz36nrcpsGpqLpEF9__0u6fJFbUvpQ93tdm-U8k6eamoxA-PdvYzydj1u_lmRafQAYm0y\",cvId: '3',cZone: '057info.hr',fa:\"/robots.txt?__cf_chl_f_tk=Cjh5hEyWaC4nbXeno67cwuCouCfCgAL2rqlcOopcsLJrFdeaTnsG0_grX1VuWIXHvJlM6hVyyZn3dVhDJpqISVA094wXzzqQANCA1Z_ZWAmnhGQ7tp9kz36nrcpsGpqLpEF9__0u6fJFbUvpQ93tdm-U8k6eamoxA-PdvYzydj1u_lmRafQAYm0y\",md: 'CvRpIeKKRjtPeLpnvMSip8YoTSPWcOAuU7W_2NpkTQ5UhTDGa81RNHXFU5XAEplfy0OjXRQoXdqSBRcvNHSj64Jh5f740bbHwmByAfVTRd8iSNjMBDDNof0a3n_HKXvvGHc-Z1cNuwBNXJWBEVMfZ-xAOXA5zxi4rfBUAV4MVLFjQ-MFCy1O063f90Z5YfoEn3ZpbGt_wBg-agRR8HuHoXVJnrrHItBIHfgITwikYN4ijCGyVZBkWF9sdatLR0zWsbHCs3bnkqdNfmTrd17Cif-CdQlEWNb8Ia_XrkiXRRpDe9T30WJWxwvxv_dOvUmPSlnirhLl6EzZUTNnZYvjAMeG0-VbBWTg1v5tGoVG07iSSpzy0dqsTc2gV_M296z5L-H8tJ_cvHQSDvH8Tdiq1JWA_6DPLI_P3LUMJb5aVgIZgmfshNXTyZgvgpBZJdOxLzFXhdXSov20xOFdKrheZSuJwptLrbCf2HAiLpAkSez8K6BwPF8JzXEgeSXs1-0dBKImrcTS1Njeo3dyi9MX7_8gMoY9rCwAhhHLN9xp-2hIcImFqSV6cQ0rz4fbhqioMSqYQvWkrETzyovh9pMr_xt1g11trhnww5p-2cScF2HNYFW1rk1s5UD7BKyiJO2qLcQs-oWAsOfWd_2JGEwICOn6_mNjvv09',mdrd: 'ChorKAFFTqB1suLIKfQftelc_WpAsF4-FFzY7cQsK-_bKgJOZ6dh7oEibOOHbCemiqpmphjEhh-tYmSCO5C6_QNDI4KSKV-MhmuFJv3ZeBqW6_8QlyaV5TGntCPZCnEXA3YvZYrXdqckYT9FPrc_VPkgj7CD7yRLFkLZZJBtULY0W8E6J8uYcoYQpGzeIsmK-XcDMvZFOaYLI_Hq73sSw19jMNu7qlEMgR5eejEeQToy--tnTgHCgpIYRfrO5jIEGi4EPMFooKxZebRt84kfDG-bLwyD0rtoGqBT93XkgQoukZvnTlyPzueixFi03Kb0zDJvm1-2jkW753hAEZNCbwKdaOEKhMN2-cnKKy-z34ykBj2PFw',};var a = document.createElement('script');a.nonce = 'u6ilT7EoAE9zWi0XAM7po2';a.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/chl_page/v1?ray=a674852bbd4bef98';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/robots.txt?__cf_chl_rt_tk=Cjh5hEyWaC4nbXeno67cwuCouCfCgAL2rqlcOopcsLJrFdeaTnsG0_grX1VuWIXHvJlM6hVyyZn3dVhDJpqISVA094wXzzqQANCA1Z_ZWAmnhGQ7tp9kz36nrcpsGpqLpEF9__0u6fJFbUvpQ93tdm-U8k6eamoxA-PdvYzydj1u_lmRafQAYm0y\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>"
+ "https://idassa.click/llms.txt?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/llms.txt?cb=9",
+  "len": 1957,
+  "ctype": "text/plain; charset=utf-8",
+  "alt": [],
+  "links": [],
+  "api": [],
+  "next": false,
+  "head": "# idassa.click – vijesti iz Zadra i Zadarske županije\n\n> Agregator vijesti za Zadar i Zadarsku županiju. Svakih 15 minuta skuplja naslove i kratke uvode s lokalnih i nacionalnih portala (Antena Zadar, Zadarski list, Slobodna Dalmacija, Znet, eZadar, 023, HRT Radio Zadar i drugi) te gradskih i javnih",
+  "items": 0,
+  "chan": "",
+  "title": "",
+  "osm": []
+ },
+ "https://idassa.click/robots.txt?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/robots.txt?cb=9",
+  "len": 66,
+  "ctype": "text/plain; charset=utf-8",
+  "alt": [],
+  "links": [],
+  "api": [],
+  "next": false,
+  "head": "User-agent: *\nAllow: /\n\nSitemap: https://idassa.click/sitemap.xml\n",
+  "items": 0,
+  "chan": "",
+  "title": "",
+  "osm": [],
+  "body": "User-agent: *\nAllow: /\n\nSitemap: https://idassa.click/sitemap.xml\n"
+ },
+ "https://idassa.click/clanak/advent-u-zadru-2026-program-koncerata-i-lokacije/?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/clanak/advent-u-zadru-2026-program-koncerata-i-lokacije/?cb=9",
+  "len": 29490,
+  "ctype": "text/html; charset=utf-8",
+  "alt": [],
+  "links": [
+   "../slike/advent-zadar-2026-kotac.jpg",
+   "https://idassa.click/clanak/slike/advent-zadar-2026-kotac.jpg",
+   "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796823802",
+   "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796823802",
+   "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32887293.jpg",
+   "https://visnjik.hr/wp-content/uploads/2026/05/dron-21-05-2026-dvorana-rolaliste.jpg",
+   "https://www.antenazadar.hr/wp-content/uploads/2026/12/DSC_6083.jpg",
+   "https://zadarskilist.novilist.hr/wp-content/uploads/2025/12/11548883.jpg"
+  ],
+  "api": [],
+  "next": false,
+  "head": "<!doctype html>\n<html lang=\"hr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Advent u Zadru 2026: program koncerata do 2. siječnja i gdje je što – idassa.click</title>\n<meta name=\"description\" content=\"Advent u Zadru traje do 2. siječnja 2027",
+  "items": 0,
+  "chan": "",
+  "title": "Advent u Zadru 2026: program koncerata do 2. siječnja i gdje je što – idassa.cli",
+  "osm": []
+ },
+ "https://idassa.click/dan/2026-12-08/?cb=9": {
+  "status": 200,
+  "final": "https://idassa.click/dan/2026-12-08/?cb=9",
+  "len": 135887,
+  "ctype": "text/html; charset=utf-8",
+  "alt": [],
+  "links": [
+   "https://idassa.click/share.png"
+  ],
+  "api": [],
+  "next": false,
+  "head": "<!doctype html>\n<html lang=\"hr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Vijesti iz Zadra – utorak, 8. prosinca 2026. | idassa.click</title><meta name=\"description\" content=\"Pregled 186 vijesti iz Zadra i Zadarske županije objavljenih 8. p",
+  "items": 0,
+  "chan": "",
+  "title": "Vijesti iz Zadra – utorak, 8. prosinca 2026. | idassa.click",
+  "osm": [
+   "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/donosimo-raspored-danasnjih-sprovoda-u-zadru-i-zupaniji-77/"
+  ]
+ },
+ "https://www.idassa.click/": {
+  "status": 200,
+  "final": "https://idassa.click/",
+  "len": 392428,
+  "ctype": "text/html; charset=utf-8",
+  "alt": [
+   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
+  ],
+  "links": [
+   "https://idassa.click/share.png"
+  ],
+  "api": [],
+  "next": false,
+  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
+  "items": 0,
+  "chan": "",
+  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
+  "osm": []
+ },
+ "http://idassa.click/": {
+  "status": 200,
+  "final": "https://idassa.click/",
+  "len": 392428,
+  "ctype": "text/html; charset=utf-8",
+  "alt": [
+   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
+  ],
+  "links": [
+   "https://idassa.click/share.png"
+  ],
+  "api": [],
+  "next": false,
+  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
+  "items": 0,
+  "chan": "",
+  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
+  "osm": []
  }
 }
