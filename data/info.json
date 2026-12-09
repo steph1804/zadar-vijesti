@@ -9,6 +9,11 @@
  ],
  "buses": [
   {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  },
+  {
    "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
    "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
    "date": "2026-12-08T07:30:10+00:00"
@@ -27,11 +32,6 @@
    "title": "Obavijest za gradske autobusne linije",
    "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
    "date": "2026-11-27T09:00:38+00:00"
-  },
-  {
-   "title": "Obavijest za autobusnu liniju Kolodvor – Crvene kuće – Supernova",
-   "link": "https://liburnija-zadar.hr/obavijest-za-autobusnu-liniju-kolodvor-crvene-kuce-supernova/",
-   "date": "2026-11-26T11:39:39+00:00"
   }
  ],
  "flights": [
