@@ -99,11 +99,11 @@
  "power": [
   {
    "day": "09.12.2026",
-   "place": "Ljubački Stanovi",
-   "street": "ulica 2",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
+   "place": "Jasenice",
+   "street": "",
+   "note": "centar mjesta - popravak kvara na zračnom kabelu",
+   "time": "17:45 - 18:45",
+   "unplanned": true
   },
   {
    "day": "09.12.2026",
@@ -135,6 +135,14 @@
    "street": "cijelo mjesto Debeljak, a u Sukošanu predjeli Vrljica i Goleši",
    "note": "",
    "time": "09:00 - 10:30",
+   "unplanned": false
+  },
+  {
+   "day": "09.12.2026",
+   "place": "Ljubački Stanovi",
+   "street": "ulica 2",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 11:00",
    "unplanned": false
   },
   {
@@ -473,7 +481,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-09T16:03:26.944681+00:00",
+  "fetched": "2026-12-09T17:03:34.278907+00:00",
   "items": [
    {
     "id": "LaTMzaNg-Qg",
