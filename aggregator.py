@@ -1460,7 +1460,7 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
 <div class="share"><span>Podijeli članak</span><button type="button" id="sh"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>Podijeli</button><a class="fb" href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a><a class="wa" href="https://wa.me/?text={urllib.parse.quote(p['title'] + ' ' + url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>WhatsApp</a></div>
 </article></main>
 {more}
-<footer><div class="fin"><a href="../../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p><nav><a href="../../">Naslovnica</a><a href="../../zadar/">Zadar</a><a href="../../zupanija/">Županija</a><a href="../../otoci/">Otoci</a><a href="../../sport/">Sport</a>{f'<a href="mailto:{esc(settings["email"])}">Kontakt</a>' if settings.get("email") else ''}</nav><small>© {when.year} idassa.click</small></div></footer>
+<footer><div class="fin"><a href="../../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p><nav><a href="../../">Naslovnica</a><a href="../../zadar/">Zadar</a><a href="../../zupanija/">Županija</a><a href="../../otoci/">Otoci</a><a href="../../sport/">Sport</a><a href="../../dan/">Vijesti po danima</a>{f'<a href="mailto:{esc(settings["email"])}">Kontakt</a>' if settings.get("email") else ''}</nav><small>© {when.year} idassa.click</small></div></footer>
 <div id="lb" role="dialog" aria-label="Fotografije"><span class="cnt"></span><button type="button" class="x" aria-label="Zatvori">×</button><div class="track"></div><button type="button" class="nav prev" aria-label="Prethodna">‹</button><button type="button" class="nav next" aria-label="Sljedeća">›</button></div>
 <script>
 function slider(root,onMove){{const t=root.querySelector(".track"),n=t.children.length,pv=root.querySelector(".prev"),nx=root.querySelector(".next");let i=0;
@@ -1521,7 +1521,8 @@ def render(articles, sources, status, now, info=None):
     own = post_articles(posts, site_url)
     articles = sorted(own + [a for a in articles if a.get("source") != POST_SOURCE], key=lambda a: a["date"], reverse=True)
     grouped = group_duplicates(articles)
-    payload = json.dumps({"articles": grouped, "topics": TOPICS,
+    slim = [{k: v for k, v in x.items() if k not in ("face_img", "source_url", "source_topic")} for x in grouped]
+    payload = json.dumps({"articles": slim, "topics": TOPICS,
                           "titles": {("Sve" if k is None else k): v for k, v in PAGE_TITLE.items()},
                           "pages": PAGE_SLUGS,
                           "sources": ([POST_SOURCE] if own else []) + [s["name"] for s in sources if s.get("kind") != "info"],
