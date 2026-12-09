@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:15:48.645309+00:00",
+ "updated": "2026-12-09T09:31:04.365600+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -278,8 +278,8 @@
   },
   {
    "name": "HRTurizam",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
