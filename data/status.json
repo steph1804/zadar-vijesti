@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:01:23.149554+00:00",
+ "updated": "2026-12-09T11:15:47.932543+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -31,14 +31,14 @@
   },
   {
    "name": "eZadar",
-   "count": 22,
+   "count": 21,
    "ok": true,
    "feed": null,
    "errors": []
   },
   {
    "name": "BNM portal",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -257,7 +257,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 8,
+   "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
