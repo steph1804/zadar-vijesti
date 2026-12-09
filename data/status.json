@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:15:51.392961+00:00",
+ "updated": "2026-12-09T12:31:04.065848+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 8,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
