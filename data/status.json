@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09T07:45:44.228087+00:00",
+ "updated": "2026-12-09T08:01:16.176988+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
-   "count": 9,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
   },
   {
    "name": "Zadarski list",
-   "count": 6,
+   "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
@@ -177,8 +177,8 @@
   },
   {
    "name": "tportal",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
