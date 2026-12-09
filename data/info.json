@@ -115,8 +115,8 @@
   },
   {
    "day": "09.12.2026",
-   "place": "Debeljak i Sukošan",
-   "street": "cijelo mjesto Debeljak, a u Sukošanu predjeli Vrljica i Goleši",
+   "place": "Galovac",
+   "street": "predio oko pruge i benzinske",
    "note": "",
    "time": "09:00 - 10:30",
    "unplanned": false
@@ -127,6 +127,14 @@
    "street": "predjeli Podgalije, Veršići i Kneževići",
    "note": "",
    "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "09.12.2026",
+   "place": "Debeljak i Sukošan",
+   "street": "cijelo mjesto Debeljak, a u Sukošanu predjeli Vrljica i Goleši",
+   "note": "",
+   "time": "09:00 - 10:30",
    "unplanned": false
   },
   {
