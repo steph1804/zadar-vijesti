@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:30:59.274208+00:00",
+ "updated": "2026-12-09T08:45:46.940554+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -38,7 +38,7 @@
   },
   {
    "name": "BNM portal",
-   "count": 6,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -168,8 +168,8 @@
   },
   {
    "name": "Večernji list",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
