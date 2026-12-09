@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:45:48.040734+00:00",
+ "updated": "2026-12-09T19:01:11.446796+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -119,12 +119,10 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 4,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.bolnica-zadar.hr/feed/: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
@@ -170,8 +168,8 @@
   },
   {
    "name": "Večernji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -212,8 +210,8 @@
   },
   {
    "name": "HRT",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
