@@ -473,7 +473,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-09T08:03:44.263162+00:00",
+  "fetched": "2026-12-09T09:03:33.454009+00:00",
   "items": [
    {
     "id": "LaTMzaNg-Qg",
@@ -484,6 +484,14 @@
     "image": "https://i.ytimg.com/vi/LaTMzaNg-Qg/mqdefault.jpg"
    },
    {
+    "id": "sOkJG0DDhlU",
+    "title": "KRONIKE ZADARSKE ŽUPANIJE 101 - 12.12.2026.",
+    "channel": "Diadora TV",
+    "date": "2026-12-08T11:31:11+00:00",
+    "link": "https://www.youtube.com/watch?v=sOkJG0DDhlU",
+    "image": "https://i.ytimg.com/vi/sOkJG0DDhlU/mqdefault.jpg"
+   },
+   {
     "id": "HwJvGMySoXE",
     "title": "Čišćenje apartmana i vila Zadar | CAPE Luxury Cleaning #Shorts",
     "channel": "CAPE Luxury Cleaning & Property Management",
@@ -492,20 +500,20 @@
     "image": "https://i.ytimg.com/vi/HwJvGMySoXE/mqdefault.jpg"
    },
    {
+    "id": "i-lVvDPhIzg",
+    "title": "plaza kolovare Zadar",
+    "channel": "Zimbave  vi ",
+    "date": "2026-12-07T23:51:00+00:00",
+    "link": "https://www.youtube.com/watch?v=i-lVvDPhIzg",
+    "image": "https://i.ytimg.com/vi/i-lVvDPhIzg/mqdefault.jpg"
+   },
+   {
     "id": "OgOOW3Z88Qg",
     "title": "10. Javni kolegij župana Zadarske županije",
     "channel": "ZADARSKA ZUPANIJA",
     "date": "2026-12-07T23:36:55+00:00",
     "link": "https://www.youtube.com/watch?v=OgOOW3Z88Qg",
     "image": "https://i.ytimg.com/vi/OgOOW3Z88Qg/mqdefault.jpg"
-   },
-   {
-    "id": "XdxPBCsRPEk",
-    "title": "16. sjednica Gradskog vijeća Grada Zadra - 07. prosinca 2026.",
-    "channel": "GRADZADAR LIVE",
-    "date": "2026-12-07T20:15:26+00:00",
-    "link": "https://www.youtube.com/watch?v=XdxPBCsRPEk",
-    "image": "https://i.ytimg.com/vi/XdxPBCsRPEk/mqdefault.jpg"
    },
    {
     "id": "9ggXGctfphs",
@@ -586,14 +594,6 @@
     "date": "2026-12-04T09:26:25+00:00",
     "link": "https://www.youtube.com/watch?v=1GKAhq0DuTY",
     "image": "https://i.ytimg.com/vi/1GKAhq0DuTY/mqdefault.jpg"
-   },
-   {
-    "id": "sOSatGLHcZQ",
-    "title": "Zadarska županija traži studiju utjecaja na okoliš",
-    "channel": "HRT vijesti",
-    "date": "2026-12-02T16:07:49+00:00",
-    "link": "https://www.youtube.com/watch?v=sOSatGLHcZQ",
-    "image": "https://i.ytimg.com/vi/sOSatGLHcZQ/mqdefault.jpg"
    }
   ]
  }
