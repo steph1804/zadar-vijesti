@@ -1,5 +1,39 @@
 [
  {
+  "title": "Plivački klub Jadera pohvalio se novim uspjesima",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/plivacki-klub-jadera-pohvalio-se-novim-uspjesima-13051984",
+  "date": "2026-12-09T15:29:43+00:00",
+  "summary": "05/06.12.2026. na 25m bazenu u Splitu održano je Regionalno prvenstvo Hrvatske (Regija 1) za dobne skupine i seniore, pod vodstvom trenera Marijana Čuline, prof., boje Jadere branilo je osam natjecatelja: Dora Babić, Gabriel Bušić, Pavle Čulina, Antonio Dobrić, Noa Miočić, Adrian Pavić, Marcel Prenđa i Marin Šimičević.",
+  "image": "https://api.hrt.hr/media/94/98/marcel-noa-adrian-pavle-20261209152819.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   11.4,
+   40.7,
+   18.4,
+   96.2
+  ],
+  "face_img": "https://api.hrt.hr/media/94/98/marcel-noa-adrian-pavle-20261209152819.webp"
+ },
+ {
+  "title": "Evo kad kreće isplata božićnica u Zadru",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/evo-kad-krece-isplata-bozicnica-u-zadru-13051974",
+  "date": "2026-12-09T15:22:23+00:00",
+  "summary": "Grad Zadar od 14. ovog mjeseca počinje isplatu božićnica i mjesečnih naknada umirovljenicima i korisnicima nacionalne naknade za starije osobe.&nbsp;",
+  "image": "https://api.hrt.hr/media/f9/cb/pxl-171223-107590354-20261209152031.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/f9/cb/pxl-171223-107590354-20261209152031.webp"
+ },
+ {
   "title": "Potvrđena zdravstvena ispravnost vode za piće na području Ličko-senjske županije te otoka Paga i Raba",
   "link": "https://www.novilist.hr/rijeka-regija/lika-senj/potvrdena-zdravstvena-ispravnost-vode-za-pice-na-podrucju-licko-senjske-zupanije-te-otoka-paga-i-raba/",
   "date": "2026-12-09T15:08:36+00:00",
@@ -227,7 +261,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadrov-trener-otkrio-mihailovic-je-dobio-preporuku-da-ne-igra-jos-dvojica-su-ozlijedena-neki-bolesni-15773168",
   "date": "2026-12-09T13:34:33+00:00",
   "summary": "Uoči puta u Zagreb, ispred novinara u Zadru pojavili su se trener Stipe Modrić i kapetan Marko Ramljak. Stipe Modrić je prvo govorio o Ciboni. – Cibona je složila respektabilnu momčad, puno je tu dobrih igrača, individualaca, imaju velik proračun. Nisu krenuli prema svojim očekivanjima, pa je, narav...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796829326",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796829844",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -241,7 +275,7 @@
    35.9,
    92.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796829326"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796829844"
  },
  {
   "title": "Nakon Biloglava oglasio se i Lukić: Traži ukidanje financiranja antifašista i oduzimanje prostora na Kalelargi",
@@ -298,7 +332,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/steta-sto-igramo-u-isto-vrijeme-kad-i-dinamo-nekako-nas-sve-drzi-val-od-reprezentacije-15773159",
   "date": "2026-12-09T13:09:23+00:00",
   "summary": "Pod Tornjem se sprema derbi sezone, a Ivan Tomas uoči posljednjeg treninga nije znao na koga će sve moći računati na meč protiv Zadra (četvrtak, 19 sati). - Čeka nas zahtjevna utakmica. Zadar je u vrhunskoj formi, jako dobro igra, a to se pokazuje i na rezultatu. Riječ je o vrlo neugodnoj momčadi, i...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796829326",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796829844",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -312,7 +346,7 @@
    0.0,
    48.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796829326"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796829844"
  },
  {
   "title": "Jeste li znali da je zadarski Arsenal trebao postati košarkaška dvorana? Bili su izrađeni čak i nacrti",
@@ -566,14 +600,14 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/kangal-bivseg-donacelnika-gracaca-brutalno-izgrizao-djecaka-on-se-pokusao-izvuci-ali-susjedi-su-ga-pokopali-15773112",
   "date": "2026-12-09T11:42:00+00:00",
   "summary": "Veljko Đ., bivši zamjenik načelnika Općine Gračac te nekadašnji općinski vijećnik, mora četverogodišnjaku kojeg je napao i izgrizao njegov pas pasmine kangal isplatiti 4.000 eura odštete te podmiriti 2.166 eura troškova sudskog postupka, nepravomoćno je presudio Općinski sud u Gospiću. Napad se dogo...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_40100811_1280.jpg?1796828760",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_40100811_1280.jpg?1796830223",
   "source": "Jutarnji list",
   "topics": [
    "Županija"
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_40100811_1280.jpg?1796828760"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_40100811_1280.jpg?1796830223"
  },
  {
   "title": "Zadarski plesni ansambl oživio prostor nekadašnje crkve sv. Nikole",
@@ -5153,38 +5187,6 @@
    45.1
   ],
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/04/zracna-luka-zadar-krug.jpg"
- },
- {
-  "title": "Prvi korisnici doma u Svetom Filipu i Jakovu dolaze početkom 2027., a potpora za privatne domove pada na 80 eura",
-  "link": "https://023.hr/2026/12/prvi-korisnici-doma-u-svetom-filipu-i-jakovu-dolaze-pocetkom-2027-a-potpora-za-privatne-domove-pada-na-80-eura/",
-  "date": "2026-12-08T05:23:17+00:00",
-  "summary": "Zadarska županija iduće godine dovršava dva nova doma za starije, a za još tri ima građevinske dozvole. Dio novca kojim je dosad pomagala korisnicima privatnih domova preusmjerava u javne kapacitete. Centar “Zvizda mora” u Svetom Filipu i Jakovu trebao bi prve korisnike primiti u prvom tromjesečju 2027. godine.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261208062008_853710.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261208062008_853710.avif"
- },
- {
-  "title": "Dio Zadra i dvije ulice na Viru danas su bez struje, a navečer Seven & Counting sviraju na Trgu Petra Zoranića",
-  "link": "https://023.hr/2026/12/dio-zadra-i-dvije-ulice-na-viru-danas-su-bez-struje-a-navecer-seven-counting-sviraju-na-trgu-petra-zoranica/",
-  "date": "2026-12-08T04:58:08+00:00",
-  "summary": "Dio Zadra oko ulica Fra Đerđe Fishte i Jure Kaštelana do 13 sati je bez struje, a na Viru se struja isključuje dvaput. Brodska ljekarna danas plovi do Božave, Ista i Molata. Struja i voda U Zadru struje nema od 8.30 do 13 sati u ulicama Fra Đerđe Fishte i Jure Kaštelana.",
-  "image": "https://023.hr/wp-content/uploads/2026/01/20260123102903_787314.webp",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/01/20260123102903_787314.webp"
  },
  {
   "title": "JYSK zatvara svoje trgovine u Kaštelima, Sinju i Zadru!",
