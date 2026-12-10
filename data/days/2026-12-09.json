@@ -195,7 +195,6 @@
 "Sport"
 ],
 "also": [
-"Index.hr",
 "023 portal"
 ]
 },
@@ -1392,7 +1391,9 @@
 "Zadar",
 "Sport"
 ],
-"also": []
+"also": [
+"Sport023"
+]
 },
 {
 "title": "Zadranin usred bijela dana pretukao konobara na Relji, pa ga i nogom udario u glavu. Na sudu otkrio što ga je razbjesnilo",

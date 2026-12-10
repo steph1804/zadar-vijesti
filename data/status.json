@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:01:18.295293+00:00",
+ "updated": "2026-12-10T08:15:50.957490+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -89,10 +89,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: The read operation timed out"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -161,7 +163,7 @@
   },
   {
    "name": "Jutarnji list",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
@@ -287,7 +289,7 @@
   },
   {
    "name": "Sportske novosti",
-   "count": 3,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
