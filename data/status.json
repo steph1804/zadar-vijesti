@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:45:53.472495+00:00",
+ "updated": "2026-12-10T12:01:44.444755+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -119,7 +119,7 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 4,
+   "count": 5,
    "ok": true,
    "feed": null,
    "errors": []
@@ -224,7 +224,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
