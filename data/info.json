@@ -469,8 +469,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-10T06:02:36.855008+00:00",
+  "fetched": "2026-12-10T07:04:10.095961+00:00",
   "items": [
+   {
+    "id": "F-g3CetdwFQ",
+    "title": "El mar en Zadar sigue cantando",
+    "channel": "World Adventurer",
+    "date": "2026-12-09T07:39:52+00:00",
+    "link": "https://www.youtube.com/watch?v=F-g3CetdwFQ",
+    "image": "https://i.ytimg.com/vi/F-g3CetdwFQ/mqdefault.jpg"
+   },
    {
     "id": "LaTMzaNg-Qg",
     "title": "10. sjednica Županijske skupštine Zadarske županije",
@@ -582,14 +590,6 @@
     "date": "2026-12-04T18:53:27+00:00",
     "link": "https://www.youtube.com/watch?v=JWNyFEVewV0",
     "image": "https://i.ytimg.com/vi/JWNyFEVewV0/mqdefault.jpg"
-   },
-   {
-    "id": "1GKAhq0DuTY",
-    "title": "Koji je najljepši adventski izlog u Zadru? Prijavite svoj i osvojite 500 €!",
-    "channel": "Portal 023 - Zadar",
-    "date": "2026-12-04T09:26:25+00:00",
-    "link": "https://www.youtube.com/watch?v=1GKAhq0DuTY",
-    "image": "https://i.ytimg.com/vi/1GKAhq0DuTY/mqdefault.jpg"
    }
   ]
  }
