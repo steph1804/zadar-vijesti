@@ -111,11 +111,11 @@
  "power": [
   {
    "day": "10.12.2026",
-   "place": "Debeljak",
-   "street": "jugozapadni dio predjela Podvršje",
-   "note": "",
-   "time": "08:30 - 11:30",
-   "unplanned": false
+   "place": "Zadar",
+   "street": "",
+   "note": "predio Ploča",
+   "time": "12:30 - 13:00",
+   "unplanned": true
   },
   {
    "day": "10.12.2026",
@@ -123,6 +123,14 @@
    "street": "Ive Kerdića",
    "note": "",
    "time": "08:30 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "10.12.2026",
+   "place": "Debeljak",
+   "street": "jugozapadni dio predjela Podvršje",
+   "note": "",
+   "time": "08:30 - 11:30",
    "unplanned": false
   },
   {
