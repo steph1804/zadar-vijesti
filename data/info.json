@@ -36,42 +36,6 @@
  ],
  "flights": [
   {
-   "dir": "dolazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-10T14:55:00",
-   "est": "2026-12-10T14:55:00",
-   "act": "",
-   "status": "",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-10T15:20:00",
-   "est": "2026-12-10T15:20:00",
-   "act": "",
-   "status": "",
-   "gate": ""
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-10T23:00:00",
-   "est": "2026-12-10T23:00:00",
-   "act": "",
-   "status": "",
-   "gate": ""
-  },
-  {
    "dir": "odlazak",
    "flight": "OU4674",
    "airline": "Croatia Airlines",
@@ -109,38 +73,6 @@
   }
  ],
  "power": [
-  {
-   "day": "10.12.2026",
-   "place": "Zadar",
-   "street": "",
-   "note": "predio Ploča",
-   "time": "12:30 - 13:00",
-   "unplanned": true
-  },
-  {
-   "day": "10.12.2026",
-   "place": "Kožlovac",
-   "street": "dio mjesta prema Lepurima",
-   "note": "",
-   "time": "09:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "10.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "",
-   "time": "08:30 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "10.12.2026",
-   "place": "Debeljak",
-   "street": "jugozapadni dio predjela Podvršje",
-   "note": "",
-   "time": "08:30 - 11:30",
-   "unplanned": false
-  },
   {
    "day": "11.12.2026",
    "place": "Zadar",
@@ -485,7 +417,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-10T22:02:46.073476+00:00",
+  "fetched": "2026-12-10T23:03:36.033956+00:00",
   "items": [
    {
     "id": "rFv7wGv_fqI",

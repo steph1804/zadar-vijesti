@@ -44,7 +44,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-spasio-plus-25-i-ostao-sam-na-vrhu-15773617",
   "date": "2026-12-10T20:47:00+00:00",
   "summary": "Cibona - Zadar 82:85 (18:30, 14:19, 26:15, 24:21) ZAGREB Dvorana Dražena Petrovića. Gledatelja 1.500. Suci: Hadžić, Jurčević i Miletić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796942540",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796943127",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -58,7 +58,7 @@
    22.6,
    61.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796942540"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796943127"
  },
  {
   "title": "Fotogalerija s utakmice KK Cibona – KK Zadar, 11. kolo Premijer lige",
@@ -786,18 +786,6 @@
   "face_img": "https://api.hrt.hr/media/99/0a/8fdd35b0-e550-463b-8a22-e3394adbb064-20261210151927.webp"
  },
  {
-  "title": "Zbog prometnih prekršaja zaustavljen na A-1, odbio test na droge pa utvrđeno da posjeduje kokain i marihuanu",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zbog-prometnih-prekrsaja-zaustavljen-na-a-1-odbio-test-na-droge-pa-utvrdjeno-da-posjeduje-kokain-i-marihuanu/18967",
-  "date": "2026-12-10T15:15:49.313168+00:00",
-  "summary": "Policija je tijekom postupanja od vozača oduzela oko 4,06 grama kokaina i oko 0,58 grama marihuane",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DROGA/10.12.%20-DROGA.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DROGA/10.12.%20-DROGA.jpg"
- },
- {
   "title": "BLAGDANSKO DRUŽENJE Zadarska bolnica ispratila djelatnike koji su otišli u mirovinu",
   "link": "https://www.antenazadar.hr/clanak/2026/12/blagdansko-druzenje-zadarska-bolnica-ispratila-djelatnike-koji-su-otisli-u-mirovinu/",
   "date": "2026-12-10T15:14:48+00:00",
@@ -1282,18 +1270,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/1000583268-1-e1796906016822.jpg"
  },
  {
-  "title": "Prometna nesreća sa smrtno stradalom osobom- informacija",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-informacija/18968",
-  "date": "2026-12-10T12:31:08.444301+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
- },
- {
   "title": "Učenici OŠ “Voštarnica” i ove su godine okitili božićno drvce u Gradskoj upravi, a sve su ukrase izradili sami",
   "link": "https://023.hr/2026/12/ucenici-os-vostarnica-i-ove-su-godine-okitili-bozicno-drvce-u-gradskoj-upravi-a-sve-su-ukrase-izradili-sami/",
   "date": "2026-12-10T12:21:09+00:00",
@@ -1545,6 +1521,30 @@
   "face_img": "https://api.hrt.hr/media/15/ed/tajekt-20261210110951.webp"
  },
  {
+  "title": "Zbog prometnih prekršaja zaustavljen na A-1, odbio test na droge pa utvrđeno da posjeduje kokain i marihuanu",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zbog-prometnih-prekrsaja-zaustavljen-na-a-1-odbio-test-na-droge-pa-utvrdjeno-da-posjeduje-kokain-i-marihuanu/18967",
+  "date": "2026-12-10T11:00:00+00:00",
+  "summary": "Policija je tijekom postupanja od vozača oduzela oko 4,06 grama kokaina i oko 0,58 grama marihuane",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DROGA/10.12.%20-DROGA.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/DROGA/10.12.%20-DROGA.jpg"
+ },
+ {
+  "title": "Prometna nesreća sa smrtno stradalom osobom- informacija",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-informacija/18968",
+  "date": "2026-12-10T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
   "title": "Od Paklenice i Pašmana do Ljubljane: Grad Zadar ponovno traži organizatora školskih izleta",
   "link": "https://ezadar.net.hr/info/3594139/od-paklenice-i-pasmana-do-ljubljane-grad-zadar-ponovno-trazi-organizatora-skolskih-izleta/",
   "date": "2026-12-10T11:00:00+00:00",
@@ -1564,6 +1564,32 @@
    59.8
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/2026_razstavakrakovski_v2_16-2262e91d7364895157a94788-1052x696.jpg"
+ },
+ {
+  "title": "Osumnjičen za krađu parfema iz trgovine",
+  "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-kradju-parfema-iz-trgovine/18966",
+  "date": "2026-12-10T11:00:00+00:00",
+  "summary": "Materijalna šteta pričinjena trgovačkom društvu veća je od 2.200 eura",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%201.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 10. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18965/18965",
+  "date": "2026-12-10T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/15.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/15.jpg"
  },
  {
   "title": "Zadarski planinari gradili su ga vlastitim rukama, država ga preuzela, a sada je pod ključem. Što će biti s domom u Paklenici?",
@@ -2014,32 +2040,6 @@
    93.7
   ],
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32996435.jpg"
- },
- {
-  "title": "Osumnjičen za krađu parfema iz trgovine",
-  "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-kradju-parfema-iz-trgovine/18966",
-  "date": "2026-12-10T08:45:46.380028+00:00",
-  "summary": "Materijalna šteta pričinjena trgovačkom društvu veća je od 2.200 eura",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%201.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%201.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 10. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18965/18965",
-  "date": "2026-12-10T08:45:46.380028+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/15.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/15.jpg"
  },
  {
   "title": "Obnova Interne seli odjele: intenzivna i koronarna skrb privremeno su na trećem katu",
