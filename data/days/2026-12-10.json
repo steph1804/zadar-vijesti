@@ -1,5 +1,48 @@
 [
 {
+"title": "Zadar svladao Cibonu u derbiju, ali skoro je prosuo ogromno vodstvo",
+"link": "https://www.telegram.hr/telesport/na-prvu/zadar-svladao-cibonu-u-derbiju-ali-skoro-je-prosuo-ogromno-vodstvo/",
+"source": "Telegram",
+"date": "2026-12-10T20:59:18+00:00",
+"summary": "Zadrani su usamljeni na vrhu tablice",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"Zadarski list"
+]
+},
+{
+"title": "Zadar spasio plus 25, tijesno dobio Cibotu i ostao sam na vrhu",
+"link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-spasio-plus-25-i-ostao-sam-na-vrhu-15773617",
+"source": "Sportske novosti",
+"date": "2026-12-10T20:47:00+00:00",
+"summary": "Cibona - Zadar 82:85 (18:30, 14:19, 26:15, 24:21) ZAGREB Dvorana Dražena Petrovića. Gledatelja 1.500. Suci: Hadžić, Jurčević i Miletić.",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"Slobodna Dalmacija/Zadar"
+]
+},
+{
+"title": "Fotogalerija s utakmice KK Cibona – KK Zadar, 11. kolo Premijer lige",
+"link": "https://ezadar.net.hr/galerije/3594325/fotogalerija-s-utakmice-kk-cibona-kk-zadar-11-kolo-premijer-lige/",
+"source": "eZadar",
+"date": "2026-12-10T20:43:25+00:00",
+"summary": "Zadar je i 11. kolu Premijer lige u gostima porazio Cibonu s rezultatom 82:85",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"Sport023",
+"KK Zadar"
+]
+},
+{
 "title": "STIPE MODRIĆ: “Psihološki važna utakmica, ali ima ih još puno do kraja, nećemo se zavaravati ovime”",
 "link": "https://sport023.hr/2026/12/10/cibona-zadar-izjave/",
 "source": "Sport023",
@@ -9,7 +52,9 @@
 "Zadar",
 "Sport"
 ],
-"also": []
+"also": [
+"eZadar"
+]
 },
 {
 "title": "VELIKA POBJEDA POD TORNJEM Zadar furiozno otvorio pa svladao Cibonu u dramatičnoj završnici",
@@ -51,7 +96,7 @@
 "also": []
 },
 {
-"title": "Velika pobjeda košarkaša Zadra kod Cibone: vodili 25 u prvom poluvremenu pa u drami na kraju izborili pobjedu",
+"title": "Velika pobjeda košarkaša Zadra kod Cibone: vodili 25 u prvom poluvremenu pa slavili u dramatičnoj završnici",
 "link": "https://kkzadar.hr/velika-pobjeda-kosarkasa-zadra-kod-cibone-vodili-25-u-prvom-poluvremenu-pa-u-drami-na-kraju-izborili-pobjedu/",
 "source": "KK Zadar",
 "date": "2026-12-10T20:09:44+00:00",
@@ -208,11 +253,11 @@
 ]
 },
 {
-"title": "Cibona – Zadar: počelo drugo poluvrijeme",
-"link": "https://ezadar.net.hr/sport/3594277/cibona-zadar-pocelo-drugo-poluvrijeme/",
+"title": "Zadar u ludom derbiju sredio Cibonu i ostao neporažen u Premijer ligi!",
+"link": "https://ezadar.net.hr/sport/3594277/zadar-u-ludom-derbiju-sredio-cibonu-i-ostao-neporazen-u-premijer-ligi/",
 "source": "eZadar",
 "date": "2026-12-10T17:15:35+00:00",
-"summary": "Zadar u Draženovom Domu protiv Cibone igra utakmicu 11. kola Premijer lige",
+"summary": "Zadar je i 11. kolu Premijer lige u gostima porazio Cibonu s rezultatom 82:85",
 "topics": [
 "Zadar",
 "Sport"
@@ -220,11 +265,11 @@
 "also": []
 },
 {
-"title": "Zadar u ludom derbiju sredio Cibonu i ostao neporažen u Premijer ligi!",
-"link": "https://ezadar.net.hr/sport/3594277/zadar-u-ludom-derbiju-sredio-cibonu-i-ostao-neporazen-u-premijer-ligi/",
+"title": "Cibona – Zadar: počelo drugo poluvrijeme",
+"link": "https://ezadar.net.hr/sport/3594277/cibona-zadar-pocelo-drugo-poluvrijeme/",
 "source": "eZadar",
 "date": "2026-12-10T17:15:35+00:00",
-"summary": "Zadar je i 11. kolu Premijer lige u gostima porazio Cibonu s rezultatom 82:85",
+"summary": "Zadar u Draženovom Domu protiv Cibone igra utakmicu 11. kola Premijer lige",
 "topics": [
 "Zadar",
 "Sport"
@@ -1391,12 +1436,9 @@
 "date": "2026-12-10T08:57:00+00:00",
 "summary": "Košarkaši Jazina nisu uspjeli izboriti završnicu Kupa Krešimira Ćosića. U osmini finala Zabok je opravdao titulu favorita, slavivši u trojci Višnjika rezultatom 94:86 te izborivši plasman u četvrtfinale. Ali Jazine su…",
 "topics": [
-"Zadar",
-"Sport"
+"Zadar"
 ],
-"also": [
-"Sport023"
-]
+"also": []
 },
 {
 "title": "Osumnjičen za krađu parfema iz trgovine",
@@ -1601,9 +1643,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"KK Zadar"
-]
+"also": []
 },
 {
 "title": "Cukrići danas na Narodnom trgu nude palačinke, fritule i slastice bez glutena",
