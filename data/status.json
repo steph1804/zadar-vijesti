@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:45:45.925424+00:00",
+ "updated": "2026-12-10T22:01:17.187712+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -194,8 +194,8 @@
   },
   {
    "name": "Telegram",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
