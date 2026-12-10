@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:31:06.764493+00:00",
+ "updated": "2026-12-10T16:45:50.942375+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -89,12 +87,10 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
@@ -177,8 +173,8 @@
   },
   {
    "name": "tportal",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -212,7 +208,7 @@
   },
   {
    "name": "HRT",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
