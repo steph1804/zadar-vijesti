@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:31:05.105123+00:00",
+ "updated": "2026-12-10T10:45:46.316239+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,21 +73,17 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.grad-zadar.hr/rss/vijesti-s-pocetne-stranice-0.xml: <urlopen error [Errno -3] Temporary failure in name resolution>"
-   ]
+   "errors": []
   },
   {
    "name": "Zadarska županija",
@@ -198,8 +194,8 @@
   },
   {
    "name": "Telegram",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -219,8 +215,8 @@
   },
   {
    "name": "Dnevnik.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
