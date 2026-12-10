@@ -119,6 +119,14 @@
   },
   {
    "day": "10.12.2026",
+   "place": "Kožlovac",
+   "street": "dio mjesta prema Lepurima",
+   "note": "",
+   "time": "09:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "10.12.2026",
    "place": "Zadar",
    "street": "Ive Kerdića",
    "note": "",
@@ -477,7 +485,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-10T13:03:44.981614+00:00",
+  "fetched": "2026-12-10T14:02:53.493542+00:00",
   "items": [
    {
     "id": "F-g3CetdwFQ",
