@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:31:38.506679+00:00",
+ "updated": "2026-12-10T08:45:46.380028+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -38,12 +38,10 @@
   },
   {
    "name": "BNM portal",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://bnm-portal.com/feed/: mismatched tag: line 93, column 2"
-   ]
+   "errors": []
   },
   {
    "name": "023 portal",
@@ -74,33 +72,6 @@
    "errors": []
   },
   {
-   "name": "Sport023",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://sport023.hr/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
-   "name": "KK Zadar",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://kkzadar.hr/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
-   "name": "SC Višnjik",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://visnjik.hr/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
    "name": "Naši školji",
    "count": 10,
    "ok": true,
@@ -123,7 +94,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 9,
+   "count": 11,
    "ok": true,
    "feed": null,
    "errors": []
@@ -146,12 +117,10 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 4,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.bolnica-zadar.hr/feed/: mismatched tag: line 93, column 2"
-   ]
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
