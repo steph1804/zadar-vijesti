@@ -485,8 +485,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-10T14:02:53.493542+00:00",
+  "fetched": "2026-12-10T15:03:40.132300+00:00",
   "items": [
+   {
+    "id": "rFv7wGv_fqI",
+    "title": "Humanitarna akcija u Zadru: Zahvaljujući obrijanim bradama bolnica dobila robotsku ruku | RTL Danas",
+    "channel": "RTL",
+    "date": "2026-12-09T16:31:08+00:00",
+    "link": "https://www.youtube.com/watch?v=rFv7wGv_fqI",
+    "image": "https://i.ytimg.com/vi/rFv7wGv_fqI/mqdefault.jpg"
+   },
    {
     "id": "F-g3CetdwFQ",
     "title": "El mar en Zadar sigue cantando",
@@ -598,14 +606,6 @@
     "date": "2026-12-04T21:00:10+00:00",
     "link": "https://www.youtube.com/watch?v=eUod5JLnqvc",
     "image": "https://i.ytimg.com/vi/eUod5JLnqvc/mqdefault.jpg"
-   },
-   {
-    "id": "JWNyFEVewV0",
-    "title": "Stoljeća staro Zadarsko zlato i srebro",
-    "channel": "HRT vijesti",
-    "date": "2026-12-04T18:53:27+00:00",
-    "link": "https://www.youtube.com/watch?v=JWNyFEVewV0",
-    "image": "https://i.ytimg.com/vi/JWNyFEVewV0/mqdefault.jpg"
    }
   ]
  }
