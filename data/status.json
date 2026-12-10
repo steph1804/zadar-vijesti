@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:31:10.885931+00:00",
+ "updated": "2026-12-10T13:45:49.761957+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -171,8 +171,8 @@
   },
   {
    "name": "Jutarnji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -234,7 +234,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
@@ -269,7 +269,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 7,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
