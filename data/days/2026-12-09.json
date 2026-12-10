@@ -312,7 +312,6 @@
 ],
 "also": [
 "Zadarski list",
-"Znet",
 "Zadarska županija"
 ]
 },
@@ -980,15 +979,6 @@
 "also": []
 },
 {
-"title": "Kazneno prijavljeni zbog prijetnje i prisile prema službenoj osobi",
-"link": "https://zadarska-policija.gov.hr/vijesti/kazneno-prijavljeni-zbog-prijetnje-i-prisile-prema-sluzbenoj-osobi/18964",
-"source": "Policija Zadar",
-"date": "2026-12-09T11:00:00+00:00",
-"summary": "Protiv osumnjičenog 31-godišnjaka podnesena je kaznena prijava zbog kaznenog djela Prijetnja dok je protiv 30-godišnjakinje podnesena kaznena prijava zbog kaznenog djela Prisila prema službenoj osobi u pokušaju",
-"topics": [],
-"also": []
-},
-{
 "title": "Vozač u prometu sudjelovao s neregistriranim i neosiguranim automobilom",
 "link": "https://zadarska-policija.gov.hr/vijesti/vozac-u-prometu-sudjelovao-s-neregistriranim-i-neosiguranim-automobilom/18962",
 "source": "Policija Zadar",
@@ -1006,6 +996,15 @@
 "topics": [
 "Zadar"
 ],
+"also": []
+},
+{
+"title": "Kazneno prijavljeni zbog prijetnje i prisile prema službenoj osobi",
+"link": "https://zadarska-policija.gov.hr/vijesti/kazneno-prijavljeni-zbog-prijetnje-i-prisile-prema-sluzbenoj-osobi/18964",
+"source": "Policija Zadar",
+"date": "2026-12-09T11:00:00+00:00",
+"summary": "Protiv osumnjičenog 31-godišnjaka podnesena je kaznena prijava zbog kaznenog djela Prijetnja dok je protiv 30-godišnjakinje podnesena kaznena prijava zbog kaznenog djela Prisila prema službenoj osobi u pokušaju",
+"topics": [],
 "also": []
 },
 {
@@ -1648,9 +1647,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"Sportklub"
-]
+"also": []
 },
 {
 "title": "Biloglav zaprijetio raskidom suradnje s HDZ-om zbog tribine o antifašizmu: ‘Zadar je pod tim simbolom razaran’",
