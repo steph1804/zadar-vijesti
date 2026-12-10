@@ -1,5 +1,25 @@
 [
  {
+  "title": "Benkovački sajam u blagdanskom ozračju",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/benkovacki-sajam-u-blagdanskom-ozracju-13053790",
+  "date": "2026-12-10T15:21:46+00:00",
+  "summary": "Iako je do Božića još dva tjedna, blagdansko ozračje već se osjeća na mnogim prodajnim mjestima, među ostalim i na Benkovačkom sajmu. Na posljednjem ovogodišnjem gužva nije izostala, uz velik broj kupaca stigli su i prodavači iz svih krajeva zemlje.",
+  "image": "https://api.hrt.hr/media/99/0a/8fdd35b0-e550-463b-8a22-e3394adbb064-20261210151927.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   72.8,
+   78.0,
+   19.2,
+   22.0
+  ],
+  "face_img": "https://api.hrt.hr/media/99/0a/8fdd35b0-e550-463b-8a22-e3394adbb064-20261210151927.webp"
+ },
+ {
   "title": "Zbog prometnih prekršaja zaustavljen na A-1, odbio test na droge pa utvrđeno da posjeduje kokain i marihuanu",
   "link": "https://zadarska-policija.gov.hr/vijesti/zbog-prometnih-prekrsaja-zaustavljen-na-a-1-odbio-test-na-droge-pa-utvrdjeno-da-posjeduje-kokain-i-marihuanu/18967",
   "date": "2026-12-10T15:15:49.313168+00:00",
@@ -15,7 +35,7 @@
   "title": "BLAGDANSKO DRUŽENJE Zadarska bolnica ispratila djelatnike koji su otišli u mirovinu",
   "link": "https://www.antenazadar.hr/clanak/2026/12/blagdansko-druzenje-zadarska-bolnica-ispratila-djelatnike-koji-su-otisli-u-mirovinu/",
   "date": "2026-12-10T15:14:48+00:00",
-  "summary": "U Općoj bolnici Zadar su se i ove godine, na posebnom druženju, ispratili kolegice i kolege koji su tijekom 2026. godine otišli u mirovinu, zahvalivši im na godinama rada i svemu što su utkali u tu ustanovu. Ivan Bačić Predsjednik Upravnog vijeća, prof. dr. sc.",
+  "summary": "U Općoj bolnici Zadar su se i ove godine, na posebnom druženju, ispratili kolegice i kolege koji su tijekom 2026. godine otišli u mirovinu, zahvalivši im na godinama rada i svemu što su utkali u tu ustanovu. Predsjednik Upravnog vijeća, prof. dr. sc.",
   "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/um-24-860x518-1-1.jpg",
   "source": "Antena Zadar",
   "topics": [
@@ -31,10 +51,30 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/um-24-860x518-1-1.jpg"
  },
  {
+  "title": "Jelenković i Lisica briljirali i prošli dalje, Marčinković izbacio Bašića",
+  "link": "https://ezadar.net.hr/sport/3594237/jelenkovic-i-lisica-briljirali-i-prosli-dalje-marcinkovic-izbacio-basica/",
+  "date": "2026-12-10T15:13:36+00:00",
+  "summary": "Odigrane su utakmice osmine finala Kupa Krešimira Ćosića, kako su se snašli zadarski košarkaši?",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/Toni-Jelenkovic-1-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   25.2,
+   64.8,
+   1.8,
+   95.2
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/Toni-Jelenkovic-1-1052x696.jpg"
+ },
+ {
   "title": "Ovo su dalmatinski ‘kraljevi‘ ruralnog turizma za 2026. godinu! Šampionka je Nives, briljirali i Zadrani, Šibenčani...",
   "link": "https://slobodnadalmacija.hr/turizam/turisticke-vijesti/ovo-su-dalmatinski-kraljevi-ruralnog-turizma-za-2026-godinu-sampionka-je-nives-briljirali-i-zadrani-sibencani-1595017",
-  "date": "2026-12-10T15:03:50+00:00",
-  "summary": "Na nedavno održanoj 14. dodjeli nacionalnih nagrada za ruralni turizam u Varaždinskim Toplicama, u deset kategorija poveljama zlatnog, srebrnog i brončanog sjaja, ovjenčane su i neke dalmatinske inicijative, ljudi i projekti. Prijavljena su bila 272 projekata, a glavna nagrada Veliki zlatni Suncokre...",
+  "date": "2026-12-10T15:03:00+00:00",
+  "summary": "Na nedavno održanoj 14. dodjeli nacionalnih nagrada za ruralni turizam u Varaždinskim Toplicama, u deset kategorija poveljama zlatnog, srebrnog i brončanog sjaja, ovjenčane su i neke dalmatinske inicijative, ljudi i projekti. Prijavljena su bila 272 projekta, a glavna nagrada Veliki zlatni Suncokret...",
   "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32987020.jpg",
   "source": "Slobodna Dalmacija/Zadar",
   "topics": [
@@ -229,7 +269,7 @@
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/teska-nesreca-dc-106-rtina-miletici-sudar-kombi-kamion-poginula-osoba-15773500",
   "date": "2026-12-10T13:43:00+00:00",
   "summary": "Teška prometna nesreća dogodila se u četvrtak oko 12 sati na državnoj cesti DC-106, na dionici Rtina - Miletići, izvijestili su iz PU Zadarske. Prema prvim informacijama došlo je do sudara između kombija i teretnog vozila te je poginula jedna osoba. \"Danas, 10. prosinca oko 12 sati policija je zapri...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40064482_1280.jpg?1796915163",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40064482_1280.jpg?1796916526",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -237,7 +277,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40064482_1280.jpg?1796915163"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40064482_1280.jpg?1796916526"
  },
  {
   "title": "Teška prometna nesreća u Dalmaciji: U sudaru kombija i teretnog vozila poginula jedna osoba",
@@ -1762,7 +1802,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/tko-je-najbolji-u-hrvatskoj-zadar-je-opet-lovac-cibona-cuva-tron-15773348",
   "date": "2026-12-10T06:29:00+00:00",
   "summary": "Deset su puta izašli u domaći ring, deset puta su nokautirali svoje protivnike unutar hrvatskih granica. I sada, na koncu prvog od tri kruga SuperSport Premijer lige, Cibona i Zadar odmjerit će snage i u utakmici koja će početi u 19 sati (MaxSport 1) u Draženovu domu odlučiti o tome tko će biti lide...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39090588_1280.jpg?1796915327",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39090588_1280.jpg?1796915991",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1776,7 +1816,7 @@
    36.2,
    45.6
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39090588_1280.jpg?1796915327"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/09/f_39090588_1280.jpg?1796915991"
  },
  {
   "title": "Zadrani će danas napokon vidjeti sunca, evo koliko će se živa u termometru popeti",
@@ -5056,37 +5096,6 @@
    84.8
   ],
   "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/03-Zadar-Cruise-Port_Hrvoje-Mavra_Cruise-Terminal_21_23102026.webp"
- },
- {
-  "title": "Nasljednici iz Rijeke na meti zbog talijanskih vojnih mirovina. Obećavaju im i po 9.000 eura",
-  "link": "https://www.novilist.hr/novosti/crna-kronika/nasljednici-iz-rijeke-na-meti-zbog-talijanskih-vojnih-mirovina-obecavaju-im-i-po-9-000-eura/",
-  "date": "2026-12-08T15:55:30+00:00",
-  "summary": "ZADAR – Pojedini potomci hrvatskih državljana s područja Zadra, Rijeke i Istre čiji su očevi u vrijeme uprave tadašnje Kraljevine Italije nad tim područjima služili talijansku vojsku te su na temelju međudržavnih sporazuma svojedobno primali talijansku vojnu mirovinu,  Objava Nasljednici iz Rijeke na meti zbog…",
-  "image": "https://www.novilist.hr/wp-content/uploads/2026/12/12488317-717x478.jpg",
-  "source": "Novi list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.novilist.hr/",
-  "face": null,
-  "face_img": "https://www.novilist.hr/wp-content/uploads/2026/12/12488317-717x478.jpg"
- },
- {
-  "title": "XXI. ŠKRAPING Nakon rekordnog jubilarnog izdanja, otok Pašman ponovno okuplja ljubitelje sporta i avanture",
-  "link": "https://zadarskilist.novilist.hr/sport/ostali-sportovi/xxi-skraping-nakon-rekordnog-jubilarnog-izdanja-otok-pasman-ponovno-okuplja-ljubitelje-sporta-i-avanture/",
-  "date": "2026-12-08T15:50:32+00:00",
-  "summary": "Nakon rekordnog jubilarnog izdanja, otvorene su prijave za XXI. Škraping Tkon – otok Pašman, međunarodnu treking i trail utrku koja će se održati u subotu, 6. ožujka 2027. godine. Već dva desetljeća Škraping okuplja ljubitelje sporta, prirode i avanture iz Hrvatske i inozemstva.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/skraping-2026-press-05.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/skraping-2026-press-05.jpg"
  },
  {
   "title": "Gimnazija Jurja Barakovića obilježila 160 godina obrazovanja, tradicije i izvrsnosti",
