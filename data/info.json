@@ -34,7 +34,44 @@
    "date": "2026-11-27T09:00:38+00:00"
   }
  ],
- "flights": [],
+ "flights": [
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-11T06:30:00",
+   "est": "2026-12-11T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-11T15:10:00",
+   "est": "2026-12-11T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-11T15:40:00",
+   "est": "2026-12-11T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  }
+ ],
  "power": [
   {
    "day": "11.12.2026",
