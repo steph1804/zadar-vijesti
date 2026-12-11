@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:31:05.756342+00:00",
+ "updated": "2026-12-11T06:45:51.289185+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -87,16 +87,14 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 14,
+   "count": 13,
    "ok": true,
    "feed": null,
    "errors": []
@@ -245,12 +243,10 @@
   },
   {
    "name": "Poslovni dnevnik",
-   "count": 0,
-   "ok": false,
+   "count": 19,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.poslovni.hr/?s=zadar&feed=rss2: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "name": "Sportklub",
