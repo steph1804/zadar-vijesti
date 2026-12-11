@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:18:26.560114+00:00",
+ "updated": "2026-12-11T18:31:07.178951+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -45,7 +45,7 @@
   },
   {
    "name": "023 portal",
-   "count": 6,
+   "count": 5,
    "ok": true,
    "feed": null,
    "errors": []
@@ -287,7 +287,7 @@
   },
   {
    "name": "Sportske novosti",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
