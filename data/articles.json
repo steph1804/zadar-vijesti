@@ -1,5 +1,86 @@
 [
  {
+  "title": "Obavijest o javnom natječaju",
+  "link": "https://zadarska-policija.gov.hr/vijesti/obavijest-o-javnom-natjecaju-18975/18975",
+  "date": "2026-12-11T13:45:54.103059+00:00",
+  "summary": "Objavljuje se javni natječaj za prijam u državnu službu u Ministarstvo unutarnjih poslova, Policijsku upravu zadarsku",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/banner%20novi.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/banner%20novi.jpg"
+ },
+ {
+  "title": "Počele pripreme za obilježavanje 34. godišnjice VRO Maslenica",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/pocele-pripreme-za-obiljezavanje-34-godisnjice-vro-maslenica-13055478",
+  "date": "2026-12-11T13:35:41+00:00",
+  "summary": "Župan Josip Bilaver sa suradnicima održao je u Domu županije radni sastanak s predstavnicima udruga proisteklih iz Domovinskog rata u povodu priprema za obilježavanje 34. obljetnice vojno-redarstvene operacije Maslenica, jedne od najznačajnijih oslobodilačkih operacija Domovinskog rata.",
+  "image": "https://api.hrt.hr/media/8c/0a/maslenica-20261211133513.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   24.8,
+   80.2,
+   56.8,
+   84.4
+  ],
+  "face_img": "https://api.hrt.hr/media/8c/0a/maslenica-20261211133513.webp"
+ },
+ {
+  "title": "Zadranka koja se izborila za dostupnost lijeka u Hrvatskoj sada pomaže obiteljima u regiji: ‘Nijedna obitelj ne bi trebala moliti za liječenje svog djeteta’",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/zadranka-koja-se-izborila-za-dostupnost-lijeka-u-hrvatskoj-sada-pomaze-obiteljima-u-regiji-nijedna-obitelj-ne-bi-trebala-moliti-za-lijecenje-svog-djeteta/",
+  "date": "2026-12-11T13:35:24+00:00",
+  "summary": "Udruga DMD Hrvatska, čije je sjedište u Zadru, sudjelovala je na II. Nacionalnoj konferenciji pacijenata u Bosni i Hercegovini.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/931447038_122205126032895417_634671906493336587_n.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   53.2,
+   58.4,
+   75.2,
+   77.5
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/931447038_122205126032895417_634671906493336587_n.jpg"
+ },
+ {
+  "title": "Država sufinancira obnovu pročelja dviju zgrada u Zadru, za ugradnju dizala odobreno 13 projekata",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/drzava-sufinancira-obnovu-procelja-dviju-zgrada-u-zadru-za-ugradnju-dizala-odobreno-13-projekata-1595169",
+  "date": "2026-12-11T13:32:34+00:00",
+  "summary": "Zadar je dobio potporu države za unapređenje stambenih zgrada. Naime, odobreno je sufinanciranje ugradnje dizala u 13 zadarskih zgrada, dok su se još dvije zgrade našle na listi prvenstva za uređenje pročelja. Riječ je o odlukama Ministarstva prostornoga uređenja, graditeljstva i državne imovine za...",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/28372173.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
+  "face": null,
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/11/28372173.jpg"
+ },
+ {
+  "title": "Policija kod muškarca pronašla drogu za daljnju preprodaju",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/policija-kod-muskarca-pronasla-drogu-za-daljnju-preprodaju-13055472",
+  "date": "2026-12-11T13:32:12+00:00",
+  "summary": "Policijski službenici Policijske postaje Pag dovršili su kriminalističko istraživanje nad 31-godišnjim hrvatskim državljaninom kojeg se sumnjiči za kazneno djelo neovlaštene proizvodnje i prometa drogama.",
+  "image": "https://api.hrt.hr/media/f5/61/marihuana-1-20261211133143.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/f5/61/marihuana-1-20261211133143.webp"
+ },
+ {
   "title": "Interni oglasi za prijam u državnu službu u Ministarstvo unutarnjih poslova, Policijsku upravu zadarsku",
   "link": "https://zadarska-policija.gov.hr/vijesti/interni-oglasi-za-prijam-u-drzavnu-sluzbu-u-ministarstvo-unutarnjih-poslova-policijsku-upravu-zadarsku/18976",
   "date": "2026-12-11T13:31:08.501384+00:00",
@@ -69,7 +150,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/cibona-je-nakon-vise-godina-bogatija-od-zadra-ali-do-kad-ce-imati-strpljenja-za-skupo-pojacanje-15773799",
   "date": "2026-12-11T13:07:42+00:00",
   "summary": "Prvi set je otišao na stranu izazivača. Zadar se, doduše, u toj ulozi našao nakon posve neočekivanog raspleta prošlosezonskog doigravanja, kada je, iako u boljoj financijskoj poziciji, ali i s prednosti domaćeg parketa u finalu, izgubio naslov u majstorici na Višnjiku. Sada su okolnosti različite, j...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1796995619",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1796996716",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -83,7 +164,7 @@
    38.2,
    76.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1796995619"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1796996716"
  },
  {
   "title": "SUBOTA NA ADVENTU Amorose na Forumu, Kandžija na Pijaci i Matija Cvek na Trgu",
@@ -1907,7 +1988,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-spasio-plus-25-i-ostao-sam-na-vrhu-15773617",
   "date": "2026-12-10T20:47:00+00:00",
   "summary": "Cibona - Zadar 82:85 (18:30, 14:19, 26:15, 24:21) ZAGREB Dvorana Dražena Petrovića. Gledatelja 1.500. Suci: Hadžić, Jurčević i Miletić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796995619",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796996716",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1921,7 +2002,7 @@
    22.6,
    61.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796995619"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796996716"
  },
  {
   "title": "Fotogalerija s utakmice KK Cibona – KK Zadar, 11. kolo Premijer lige",
@@ -5012,20 +5093,6 @@
   "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/2e6ea03a-2079-4f02-b4ea-53f31b3f5119.jpg?fb_wtrmrk=sport.jpg&width=1200&height=630&mode=crop&format=png"
  },
  {
-  "title": "Objavljeni novi podaci o zračnom prometu: Evo gdje se nalazi Zadar",
-  "link": "https://radio.hrt.hr/radio-zadar/vijesti/objavljeni-novi-podaci-o-zracnom-prometu-evo-gdje-se-nalazi-zadar-13052054",
-  "date": "2026-12-09T16:33:51+00:00",
-  "summary": "U hrvatskim zračnim lukama u listopadu je bilo ukupno 1,2 milijuna putnika ili 2,5 posto manje nego u lanjskom listopadu, pri čemu se s porastom od 50,4 posto ističe zračna luka Rijeka, ali na maloj bazi usporedbe.",
-  "image": "https://api.hrt.hr/media/92/42/pxl-080923-102990323-1-20261209163325.webp",
-  "source": "HRT Radio Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://radio.hrt.hr/radio-zadar",
-  "face": null,
-  "face_img": "https://api.hrt.hr/media/92/42/pxl-080923-102990323-1-20261209163325.webp"
- },
- {
   "title": "Humanitarna akcija u Zadru: Zahvaljujući obrijanim bradama bolnica dobila robotsku ruku",
   "link": "https://net.hr/danas/rtl-danas/bradate-aukcije-u-zadru-humanitarna-akcija-za-opremu-zadarske-bolnice-prikupila-tisuce-eura-891729e6-f25a-11f1-96ed-9600040c8f8e",
   "date": "2026-12-09T16:20:00+00:00",
@@ -5043,61 +5110,6 @@
    77.6
   ],
   "face_img": "https://net.hr/media/2026/12/07/1651297/H-99957f8f-1907-47e0-82b7-d2dbe61ea3a4-1200.webp"
- },
- {
-  "title": "Dalija Orešković stiže u Zadar na tribinu o antifašizmu: ‘Na putu sam da ih podržim’",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/dalija-oreskovic-stize-u-zadar-na-tribinu-o-antifasizmu-na-putu-sam-da-ih-podrzim/",
-  "date": "2026-12-09T16:15:17+00:00",
-  "summary": "Saborska zastupnica Dalija Orešković najavila je dolazak u Zadar na večerašnju tribinu o antifašizmu, koja je posljednjih dana izazvala niz političkih reakcija.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/9974589.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   27.2,
-   69.0,
-   56.2,
-   72.9
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/9974589.jpg"
- },
- {
-  "title": "GIMNAZIJA JURAJA BARAKOVIĆA 160 godina obrazovanja, tradicije i izvrsnosti",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/gimnazija-juraja-barakovica-160-godina-obrazovanja-tradicije-i-izvrsnosti/",
-  "date": "2026-12-09T16:00:56+00:00",
-  "summary": "Svečanošću u Koncertnoj dvorani braće Bersa u Kneževoj palači u Zadru obilježena je 160. obljetnica Gimnazije Jurja Barakovića, jedne od najstarijih obrazovnih ustanova na području Zadarske županije, čija je bogata povijest neraskidivo povezana s obrazovnim, kulturnim i društvenim razvojem Zadra.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/1000348318-scaled.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/1000348318-scaled.jpg"
- },
- {
-  "title": "Bura oko tribine u Zadru dobila novi nastavak: Erlić prozvao predsjednika Udruge antifašista",
-  "link": "https://ezadar.net.hr/politika/3594148/bura-oko-tribine-u-zadru-dobila-novi-nastavak-erlic-prozvao-predsjednika-udruge-antifasista/",
-  "date": "2026-12-09T15:57:53+00:00",
-  "summary": "Politička prepucavanja zbog tribine u Zadru se nastavljaju: Sada se oglasio i gradonačelnik. Zbog najave okruglog stola o antifašizmu i plakata na kojem je crvena zvijezda petokraka istaknuta uz službene",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000241607-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   17.7,
-   58.4,
-   36.0,
-   60.2
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000241607-1052x696.jpg"
  },
  {
   "title": "Europski pilot-projekt u Hrvatskoj: Tri zračne luke uvode dronove, umjetnu inteligenciju i napredni nadzor prtljage",
