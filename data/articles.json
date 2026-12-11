@@ -1,5 +1,31 @@
 [
  {
+  "title": "Prometna nesreća s ozlijeđenom osobom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18971/18971",
+  "date": "2026-12-11T09:45:57.001967+00:00",
+  "summary": "Zadar - u prometnoj nesreći je ozlijeđen motociklist",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg"
+ },
+ {
+  "title": "I ovoga vikenda linije 12 i 13 te voze kući s Adventa!",
+  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/i-ovoga-vikenda-linije-12-i-13-te-voze-kuci-s-adventa-10221.html",
+  "date": "2026-12-11T09:31:00+00:00",
+  "summary": "Noćne autobusne linije povezuju Poluotok s brojnim gradskim kvartovima, a prijevoz je besplatan.",
+  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36398/2a9a2c8d-4fb4-4e11-affe-43af0a5c1364.jpeg",
+  "source": "Grad Zadar",
+  "topics": [],
+  "source_url": "https://www.grad-zadar.hr/",
+  "face": null,
+  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36398/2a9a2c8d-4fb4-4e11-affe-43af0a5c1364.jpeg"
+ },
+ {
   "title": "POZNATI DETALJI NESREĆE Vozač kombija kod Rtine prešao u suprotnu traku i poginuo u sudaru",
   "link": "https://zadarskilist.novilist.hr/crna-kronika/poznati-detalji-nesrece-vozac-kombija-kod-rtine-presao-u-suprotnu-traku-i-poginuo-u-sudaru/",
   "date": "2026-12-11T09:29:53+00:00",
@@ -1107,7 +1133,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-spasio-plus-25-i-ostao-sam-na-vrhu-15773617",
   "date": "2026-12-10T20:47:00+00:00",
   "summary": "Cibona - Zadar 82:85 (18:30, 14:19, 26:15, 24:21) ZAGREB Dvorana Dražena Petrovića. Gledatelja 1.500. Suci: Hadžić, Jurčević i Miletić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796981281",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796981669",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1121,7 +1147,7 @@
    22.6,
    61.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796981281"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/10/f_40108066_1280.jpg?1796981669"
  },
  {
   "title": "Fotogalerija s utakmice KK Cibona – KK Zadar, 11. kolo Premijer lige",
@@ -5078,34 +5104,6 @@
   "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": null,
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32992363.jpg"
- },
- {
-  "title": "ZAVRŠIO IZA REŠETAKA Prijetio policajcu, ubrzo je uhićen",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/zavrsio-iza-resetaka-prijetio-policajcu-ubrzo-je-uhicen/",
-  "date": "2026-12-09T11:18:52+00:00",
-  "summary": "Policijski službenici Policijske uprave zadarske proveli su kriminalističko istraživanje nad 31-godišnjim hrvatskim državljaninom kojeg se sumnjiči za kazneno djelo Prijetnja počinjeno na štetu policijskih službenika te 30-godišnjom hrvatskom državljankom koju se sumnjiči za kazneno djelo Prisila prema službenoj osobi.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-24-at-10.27.19-2.jpeg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-24-at-10.27.19-2.jpeg"
- },
- {
-  "title": "Sveta Luce u nedjelju dolazi na Trg Gornja vrata, Sukošan sprema adventsku večer za djecu i roditelje",
-  "link": "https://023.hr/2026/12/sveta-luce-u-nedjelju-dolazi-na-trg-gornja-vrata-sukosan-sprema-adventsku-vecer-za-djecu-i-roditelje/",
-  "date": "2026-12-09T11:18:15+00:00",
-  "summary": "Turistička zajednica Općine Sukošan djecu i roditelje poziva na još jednu adventsku večer. Program uz ples, glazbu i goste iznenađenja počinje u 18 sati. Advent u Sukošanu nastavlja se u nedjelju, 13. prosinca, na blagdan svete Lucije, programom “Sveta Luce dođi”.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261209121739_499742.avif",
-  "source": "023 portal",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261209121739_499742.avif"
  },
  {
   "title": "Tribina o antifašizmu izazvala buru u Zadru: DOMiNO prijeti raskidom suradnje s HDZ-om",
