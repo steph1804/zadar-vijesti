@@ -1,5 +1,52 @@
 [
  {
+  "title": "Policija završila očevid teške prometne kod Ražanca, poznat uzrok nesreće",
+  "link": "https://ezadar.net.hr/crna-kronika/3594360/policija-zavrsila-ocevid-teske-prometne-kod-razanca-poznat-uzrok-nesrece/",
+  "date": "2026-12-11T11:54:44+00:00",
+  "summary": "Završio je očevid o jučerašnjoj prometnoj nesreći blizu Ražanca u kojoj je poginuo 58-godišnji vozač.",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/f2757f71a54a39ece7b19ddbb42c0b94-view_article_new.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/f2757f71a54a39ece7b19ddbb42c0b94-view_article_new.jpg"
+ },
+ {
+  "title": "Kod Paga u nesreći poginuo muškarac (58). Prešao je u suprotnu traku",
+  "link": "https://www.index.hr/vijesti/clanak/kod-paga-u-nesreci-poginuo-muskarac-58-presao-je-u-suprotnu-traku/2867436.aspx",
+  "date": "2026-12-11T11:52:00+00:00",
+  "summary": "U TEŠKOJ nesreći kod Paga poginuo je 58-godišnji vozač kombija.",
+  "image": "https://ip.index.hr/remote/bucket.index.hr/b/index/4a83953e-046b-46b5-a82c-34c59d4d2858.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png",
+  "source": "Index.hr",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://www.index.hr/",
+  "face": null,
+  "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/4a83953e-046b-46b5-a82c-34c59d4d2858.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
+ },
+ {
+  "title": "U Gradskoj loži otvoren Adventski sajam rukotvorina",
+  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/u-gradskoj-lozi-otvoren-adventski-sajam-rukotvorina-10220.html",
+  "date": "2026-12-11T11:50:00+00:00",
+  "summary": "Adventski sajam rukotvorina organizira Udruženje obrtnika Zadar.",
+  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36402/SIZ_5886.jpg",
+  "source": "Grad Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.grad-zadar.hr/",
+  "face": [
+   37.8,
+   45.9,
+   54.3,
+   71.0
+  ],
+  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36402/SIZ_5886.jpg"
+ },
+ {
   "title": "Teško ozlijeđen motociklist u Zadru: Vozačica mu oduzela prednost na raskrižju",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/tesko-ozlijeden-motociklist-u-zadru-vozacica-mu-oduzela-prednost-na-raskrizju-1595140",
   "date": "2026-12-11T11:35:24+00:00",
@@ -429,6 +476,27 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg"
+ },
+ {
+  "title": "U tijeku pripreme za obilježavanje 34. obljetnice VRO Maslenica: središnja svečanost 21. siječnja",
+  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4669-u-tijeku-pripreme-za-obiljezavanje-34-obljetnice-vro-maslenica-sredisnja-svecanost-21-sijecnja",
+  "date": "2026-12-11T09:40:05+00:00",
+  "summary": "Župan Josip Bilaver sa suradnicima održao je u Domu županije radni sastanak s predstavnicima udruga proisteklih iz Domovinskog rata u povodu priprema za obilježavanje 34. obljetnice vojno-redarstvene operacije Maslenica, jedne od najznačajnijih oslobodilačkih operacija Domovinskog rata.",
+  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/4c1649a98f1721694fad3df4956deed9_M.jpg",
+  "source": "Zadarska županija",
+  "source_topic": "Županija",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.zadarska-zupanija.hr/",
+  "face": [
+   25.0,
+   80.3,
+   56.8,
+   84.5
+  ],
+  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/4c1649a98f1721694fad3df4956deed9_M.jpg"
  },
  {
   "title": "Smiljevcu se spremaju promjene: Erlić najavio naplatu parkinga i strože kontrole",
@@ -4999,72 +5067,6 @@
   "face_img": "https://api.hrt.hr/media/0e/78/740x438-shutterstock-2672314891-20261209141853.jpg"
  },
  {
-  "title": "Stigle prve božićne jelke u Zadar, nordijska jela i ove će godine biti najtraženija",
-  "link": "https://ezadar.net.hr/lifestyle/3594133/stigle-prve-bozicne-jelke-u-zadar-nordijska-jela-i-ove-ce-godine-biti-najtrazenija/",
-  "date": "2026-12-09T14:14:32+00:00",
-  "summary": "Prve božićne jelke počele su stizati na poznatu zadarsku prodajnu lokaciju, raskrižje ulice Bana Josipa Jelačića i Domovinskog rata, što mnogi asociraju kao parkiralište uz prostorije Policijske uprave Zadar, u",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/bozicne_jelke_portal_3-e12cca6676abeebf0cbf1396-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bozicne_jelke_portal_3-e12cca6676abeebf0cbf1396-1052x696.jpg"
- },
- {
-  "title": "Za KK Zadar 3,5 milijuna eura, Gaši pita gdje su investitori, Vukoša oplela po zadarskom kazalištu",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/za-kk-zadar-35-milijuna-eura-gasi-pita-gdje-su-investitori-vukosa-oplela-po-zadarskom-kazalistu/",
-  "date": "2026-12-09T14:00:50+00:00",
-  "summary": "Raspodjela proračunskog novca za sport, kulturu i tehničku kulturu u 2027. godini izazvala je niz polemika na sjednici Gradskog vijeća Zadra.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11728178.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   37.0,
-   56.0,
-   85.8,
-   92.7
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11728178.jpg"
- },
- {
-  "title": "Obavijest o privremenom premještaju odjela za intenzivnu internističku skrb",
-  "link": "https://www.bolnica-zadar.hr/obavijest-o-privremenom-premjestaju-odjela-za-intenzivnu-internisticku-skrb/",
-  "date": "2026-12-09T13:52:10+00:00",
-  "summary": "Sukladno planiranoj dinamici radova na obnovi Klinike za internu medicinu, Odjel za intenzivnu internističku skrb danas je privremeno preseljen s 5. na 3. kat Klinike, gdje se trenutno nalazi i Odjel za koronarnu skrb. Molimo pacijente i posjetitelje da prate postavljene oznake i upute bolničkog osoblja.",
-  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/koro-scaled.jpg",
-  "source": "Opća bolnica Zadar",
-  "topics": [],
-  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
-  "face": null,
-  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/koro-scaled.jpg"
- },
- {
-  "title": "SEDAM MEDALJA ZA JADERU Zadrani iz Splita donijeli i norme za Prvenstvo Hrvatske",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/sedam-medalja-za-jaderu-zadrani-iz-splita-donijeli-i-norme-za-prvenstvo-hrvatske/",
-  "date": "2026-12-09T13:47:18+00:00",
-  "summary": "Na 25 metarskom bazenu u Splitu održano je Regionalno prvenstvo Hrvatske (Regija 1) za dobne skupine i seniore, pod vodstvom trenera Marijana Čuline, boje Jadere branilo je osam natjecatelja: Dora Babić, Gabriel Bušić, Pavle Čulina, Antonio Dobrić, Noa Miočić, Adrian Pavić, Marcel Prenđa i Marin Šimičević.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/pk-jadera.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   6.0,
-   47.6,
-   76.0,
-   95.1
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/pk-jadera.jpg"
- },
- {
   "title": "Europski pilot-projekt u Hrvatskoj: Tri zračne luke uvode dronove, umjetnu inteligenciju i napredni nadzor prtljage",
   "link": "https://www.poslovni.hr/kompanije/europski-pilot-projekt-u-hrvatskoj-tri-zracne-luke-uvode-dronove-umjetnu-inteligenciju-i-napredni-nadzor-prtljage-4568290",
   "date": "2026-12-09T11:56:54+00:00",
@@ -5151,66 +5153,6 @@
    58.9
   ],
   "face_img": "https://image.dnevnik.hr/media/images/1920x1080/Dec2026/63456951-ross-williams.jpg"
- },
- {
-  "title": "Gimnazija Jurja Barakovića obilježila 160 godina obrazovanja, tradicije i izvrsnosti",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4665-gimnazija-jurja-barakovica-obiljezila-160-godina-obrazovanja,-tradicije-i-izvrsnosti",
-  "date": "2026-12-08T15:42:58+00:00",
-  "summary": "Svečanošću u Koncertnoj dvorani braće Bersa u Kneževoj palači u Zadru obilježena je 160. obljetnica Gimnazije Jurja Barakovića, jedne od najstarijih obrazovnih ustanova na području Zadarske županije, čija je bogata povijest neraskidivo povezana s obrazovnim, kulturnim i društvenim razvojem Zadra.",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/ed2b7bcea4f6c8c94f75420f549a2a85_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": [
-   17.0,
-   38.9,
-   8.1,
-   91.6
-  ],
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/ed2b7bcea4f6c8c94f75420f549a2a85_M.jpg"
- },
- {
-  "title": "Župan Bilaver o projektu aglomeracija: Bez cjelovite studije utjecaja na okoliš nema podrške projektu, o konačnom rješenju treba odlučiti struka",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4664-zupan-bilaver-o-projektu-aglomeracija-bez-cjelovite-studije-utjecaja-na-okolis-nema-podrske-projektu,-o-konacnom-rjesenju-treba-odluciti-struka",
-  "date": "2026-12-08T14:03:19+00:00",
-  "summary": "Zaštita mora i prirode te primjena najviših ekoloških standarda prioriteti su Zadarske županije u pripremi jednog od najznačajnijih vodno-komunalnih projekata na njezinu području, procijenjene vrijednosti više od 350 milijuna eura, istaknuo je župan Josip Bilaver tijekom aktualnog sata 10. sjednice Županijske…",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/e8b840056379c98e602db5d2011f7e39_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": [
-   19.6,
-   78.4,
-   50.1,
-   68.8
-  ],
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/e8b840056379c98e602db5d2011f7e39_M.jpg"
- },
- {
-  "title": "Usvojen proračun Zadarske županije za 2027. godinu vrijedan gotovo 270 milijuna eura",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4663-usvojen-proracun-zadarske-zupanije-za-2027-godinu-vrijedan-gotovo-270-milijuna-eura",
-  "date": "2026-12-08T12:53:25+00:00",
-  "summary": "Županijska skupština Zadarske županije na svojoj je 10. sjednici usvojila proračun za 2027. godinu u iznosu od 269,4 milijuna eura. U odnosu na važeći proračunski plan za 2026. godinu veći je za 12,2 milijuna eura, odnosno 4,7 posto.",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/c4ef1c5717f8e7f9d40d8ff0829d2d3a_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": null,
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/c4ef1c5717f8e7f9d40d8ff0829d2d3a_M.jpg"
  },
  {
   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",

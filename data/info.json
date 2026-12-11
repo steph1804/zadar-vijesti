@@ -72,48 +72,7 @@
    "gate": "05"
   }
  ],
- "power": [
-  {
-   "day": "11.12.2026",
-   "place": "Tkon (južni dio mjesta)",
-   "street": "",
-   "note": "kvar na dalekovodu",
-   "time": "12:00 - 13:00",
-   "unplanned": true
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Vir",
-   "street": "Put Brdonje",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Vir",
-   "street": "Kozjak 5",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "Povremeni prekidi",
-   "time": "08:30 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Sukošan",
-   "street": "Sv.Martina, 7 Domobranske pukovnije HV, Kosmatac",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  }
- ],
+ "power": null,
  "water": [
   {
    "day": "2026-12-09",
@@ -425,7 +384,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-11T11:03:01.102987+00:00",
+  "fetched": "2026-12-11T12:02:40.836475+00:00",
   "items": [
    {
     "id": "FMFa6393zOE",
