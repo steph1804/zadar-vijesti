@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:45:53.186830+00:00",
+ "updated": "2026-12-11T16:01:22.451284+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -254,7 +254,7 @@
   },
   {
    "name": "Sportklub",
-   "count": 1,
+   "count": 30,
    "ok": true,
    "feed": null,
    "errors": []
