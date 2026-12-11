@@ -395,8 +395,8 @@
 "Županija"
 ],
 "also": [
-"Antena Zadar",
 "Policija Zadar",
+"Antena Zadar",
 "Slobodna Dalmacija/Zadar"
 ]
 },
@@ -644,17 +644,6 @@
 "source": "eZadar",
 "date": "2026-12-11T13:55:58+00:00",
 "summary": "Zaboravite na još jedan poklon iz trgovine koji će se raspasti za tjedan dana. U Gradskoj loži otvoren je Adventski sajam rukotvorina na kojem 23 obrtnika iz Zadra i okolice",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
-"title": "Obavijest o javnom natječaju",
-"link": "https://zadarska-policija.gov.hr/vijesti/obavijest-o-javnom-natjecaju-18975/18975",
-"source": "Policija Zadar",
-"date": "2026-12-11T13:45:54.103059+00:00",
-"summary": "Objavljuje se javni natječaj za prijam u državnu službu u Ministarstvo unutarnjih poslova, Policijsku upravu zadarsku",
 "topics": [
 "Zadar"
 ],
@@ -1010,6 +999,66 @@
 ]
 },
 {
+"title": "Obavijest o javnom natječaju",
+"link": "https://zadarska-policija.gov.hr/vijesti/obavijest-o-javnom-natjecaju-18975/18975",
+"source": "Policija Zadar",
+"date": "2026-12-11T11:00:00+00:00",
+"summary": "Objavljuje se javni natječaj za prijam u državnu službu u Ministarstvo unutarnjih poslova, Policijsku upravu zadarsku",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "Na magistrali u Biogradu muškarac vozio pod utjecajem alkohola od 1,98 promila",
+"link": "https://zadarska-policija.gov.hr/vijesti/na-magistrali-u-biogradu-muskarac-vozio-pod-utjecajem-alkohola-od-1-98-promila/18973",
+"source": "Policija Zadar",
+"date": "2026-12-11T11:00:00+00:00",
+"summary": "Uz optužni prijedlog je odveden na nadležni sud, gdje je proglašen krivim uz novčanu kaznu od 1350 eura i zabranu upravljanja motornim vozilom",
+"topics": [
+"Županija"
+],
+"also": []
+},
+{
+"title": "Policija na Pagu oduzela marihuanu",
+"link": "https://zadarska-policija.gov.hr/vijesti/policija-na-pagu-oduzela-marihuanu/18972",
+"source": "Policija Zadar",
+"date": "2026-12-11T11:00:00+00:00",
+"summary": "Nakon provedenog kriminalističkog istraživanja, protiv osumnjičenog muškarca podnesena je kaznena prijava nadležnom općinskom državnom odvjetništvu zbog počinjenog kaznenog djela Neovlaštena proizvodnja i prometa drogama",
+"topics": [
+"Zadar",
+"Županija",
+"Otoci"
+],
+"also": [
+"Antena Zadar"
+]
+},
+{
+"title": "Sažetak dnevnih događaja",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjaja-18970/18970",
+"source": "Policija Zadar",
+"date": "2026-12-11T11:00:00+00:00",
+"summary": "",
+"topics": [],
+"also": []
+},
+{
+"title": "Prometna nesreća sa smrtno stradalom osobom-  nadopuna informacije",
+"link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-nadopuna-informacije-18968/18968",
+"source": "Policija Zadar",
+"date": "2026-12-11T11:00:00+00:00",
+"summary": "",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": [
+"Zadarski list"
+]
+},
+{
 "title": "Lovre Bašić: Liga je još uvijek ispod razine na kojoj je bila, nadam da će Zadar uzeti sve što može",
 "link": "https://ezadar.net.hr/sport/3594342/lovre-basic-liga-je-jos-uvijek-ispod-razine-na-kojoj-je-bila-nadam-da-ce-zadar-uzeti-sve-sto-moze/",
 "source": "eZadar",
@@ -1046,17 +1095,6 @@
 "topics": [
 "Županija",
 "Sport"
-],
-"also": []
-},
-{
-"title": "Na magistrali u Biogradu muškarac vozio pod utjecajem alkohola od 1,98 promila",
-"link": "https://zadarska-policija.gov.hr/vijesti/na-magistrali-u-biogradu-muskarac-vozio-pod-utjecajem-alkohola-od-1-98-promila/18973",
-"source": "Policija Zadar",
-"date": "2026-12-11T10:45:54.154705+00:00",
-"summary": "Uz optužni prijedlog je odveden na nadležni sud, gdje je proglašen krivim uz novčanu kaznu od 1350 eura i zabranu upravljanja motornim vozilom",
-"topics": [
-"Županija"
 ],
 "also": []
 },
@@ -1403,21 +1441,6 @@
 "also": []
 },
 {
-"title": "Policija na Pagu oduzela marihuanu",
-"link": "https://zadarska-policija.gov.hr/vijesti/policija-na-pagu-oduzela-marihuanu/18972",
-"source": "Policija Zadar",
-"date": "2026-12-11T09:01:21.226896+00:00",
-"summary": "Nakon provedenog kriminalističkog istraživanja, protiv osumnjičenog muškarca podnesena je kaznena prijava nadležnom općinskom državnom odvjetništvu zbog počinjenog kaznenog djela Neovlaštena proizvodnja i prometa drogama",
-"topics": [
-"Zadar",
-"Županija",
-"Otoci"
-],
-"also": [
-"Antena Zadar"
-]
-},
-{
 "title": "S Kolegija gradonačelnika: Gradskom vijeću predlažu se izmjene Odluke o komunalnom doprinosu, gotovo 974 tisuće eura za božićnice i naknade",
 "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/s-kolegija-gradonacelnika-gradskom-vijecu-predlazu-se-izmjene-odluke-o-komunalnom-doprinosu-gotovo-974-tisuce-eura-za-bozicnice-i-naknade-10218.html",
 "source": "Grad Zadar",
@@ -1566,29 +1589,6 @@
 "Zadar"
 ],
 "also": []
-},
-{
-"title": "Sažetak dnevnih događaja",
-"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjaja-18970/18970",
-"source": "Policija Zadar",
-"date": "2026-12-11T08:31:05.413777+00:00",
-"summary": "",
-"topics": [],
-"also": []
-},
-{
-"title": "Prometna nesreća sa smrtno stradalom osobom-  nadopuna informacije",
-"link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-nadopuna-informacije-18968/18968",
-"source": "Policija Zadar",
-"date": "2026-12-11T08:31:05.413777+00:00",
-"summary": "",
-"topics": [
-"Zadar",
-"Županija"
-],
-"also": [
-"Zadarski list"
-]
 },
 {
 "title": "Osumnjičen za krađu mobitela",

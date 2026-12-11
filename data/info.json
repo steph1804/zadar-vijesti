@@ -36,84 +36,43 @@
  ],
  "flights": [
   {
-   "dir": "odlazak",
-   "flight": "OU4674",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-11T06:30:00",
-   "est": "2026-12-11T06:30:00",
-   "act": "2026-12-11T06:20:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
    "dir": "dolazak",
-   "flight": "OU4675",
+   "flight": "OU634",
    "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-11T15:10:00",
-   "est": "2026-12-11T15:10:00",
-   "act": "2026-12-11T15:08:00",
-   "status": "Landed",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-13T15:50:00",
+   "est": "2026-12-13T15:50:00",
+   "act": "",
+   "status": "",
    "gate": ""
   },
   {
    "dir": "odlazak",
-   "flight": "OU674",
+   "flight": "OU634",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-13T16:20:00",
+   "est": "2026-12-13T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
    "via": "Pula",
-   "time": "2026-12-11T15:40:00",
-   "est": "2026-12-11T15:40:00",
-   "act": "2026-12-11T15:40:00",
-   "status": "Departed",
-   "gate": "05"
+   "time": "2026-12-13T23:00:00",
+   "est": "2026-12-13T23:00:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
- "power": [
-  {
-   "day": "11.12.2026",
-   "place": "Tkon (južni dio mjesta)",
-   "street": "",
-   "note": "kvar na dalekovodu",
-   "time": "12:00 - 13:00",
-   "unplanned": true
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Vir",
-   "street": "Put Brdonje",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Vir",
-   "street": "Kozjak 5",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "Povremeni prekidi",
-   "time": "08:30 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "11.12.2026",
-   "place": "Sukošan",
-   "street": "Sv.Martina, 7 Domobranske pukovnije HV, Kosmatac",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  }
- ],
+ "power": [],
  "water": [
   {
    "day": "2026-12-09",
@@ -425,7 +384,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-11T22:03:36.046761+00:00",
+  "fetched": "2026-12-11T23:03:04.778354+00:00",
   "items": [
    {
     "id": "FMFa6393zOE",
