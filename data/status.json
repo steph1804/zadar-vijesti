@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:15:49.383662+00:00",
+ "updated": "2026-12-11T08:31:05.413777+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -175,8 +175,8 @@
   },
   {
    "name": "tportal",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },

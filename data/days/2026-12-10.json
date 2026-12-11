@@ -952,15 +952,6 @@
 ]
 },
 {
-"title": "Prometna nesreća sa smrtno stradalom osobom- informacija",
-"link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-informacija/18968",
-"source": "Policija Zadar",
-"date": "2026-12-10T12:31:08.444301+00:00",
-"summary": "",
-"topics": [],
-"also": []
-},
-{
 "title": "Učenici OŠ “Voštarnica” i ove su godine okitili božićno drvce u Gradskoj upravi, a sve su ukrase izradili sami",
 "link": "https://023.hr/2026/12/ucenici-os-vostarnica-i-ove-su-godine-okitili-bozicno-drvce-u-gradskoj-upravi-a-sve-su-ukrase-izradili-sami/",
 "source": "023 portal",
@@ -1140,6 +1131,15 @@
 "topics": [
 "Zadar"
 ],
+"also": []
+},
+{
+"title": "Prometna nesreća sa smrtno stradalom osobom- informacija",
+"link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-sa-smrtno-stradalom-osobom-informacija/18968",
+"source": "Policija Zadar",
+"date": "2026-12-10T11:00:00+00:00",
+"summary": "",
+"topics": [],
 "also": []
 },
 {
@@ -1532,8 +1532,7 @@
 "Zadarski list",
 "Slobodna Dalmacija/Zadar",
 "Antena Zadar",
-"eZadar",
-"Grad Zadar"
+"eZadar"
 ]
 },
 {
@@ -1647,9 +1646,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"KK Zadar"
-]
+"also": []
 },
 {
 "title": "Cukrići danas na Narodnom trgu nude palačinke, fritule i slastice bez glutena",
