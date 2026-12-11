@@ -436,8 +436,7 @@
 ],
 "also": [
 "Slobodna Dalmacija/Zadar",
-"023 portal",
-"Policija Zadar"
+"023 portal"
 ]
 },
 {
@@ -699,13 +698,10 @@
 "Otoci"
 ],
 "also": [
-"Jutarnji list",
 "Dalmacija News",
 "Morski.hr",
 "Index.hr",
-"eZadar",
-"023 portal",
-"HRT Radio Zadar"
+"023 portal"
 ]
 },
 {
@@ -1094,19 +1090,6 @@
 "also": []
 },
 {
-"title": "Od Paklenice i Pašmana do Ljubljane: Grad Zadar ponovno traži organizatora školskih izleta",
-"link": "https://ezadar.net.hr/info/3594139/od-paklenice-i-pasmana-do-ljubljane-grad-zadar-ponovno-trazi-organizatora-skolskih-izleta/",
-"source": "eZadar",
-"date": "2026-12-10T11:00:00+00:00",
-"summary": "Za organizaciju izvanučioničke nastave učenika dviju zadarskih osnovnih škola procijenjeno je 40.312 eura bez PDV-a. Učenike očekuju posjeti Zagrebu, Ljubljani, Pagu, Biljanima Donjim, ali i brojne edukativne aktivnosti…",
-"topics": [
-"Zadar",
-"Županija",
-"Otoci"
-],
-"also": []
-},
-{
 "title": "Osumnjičen za krađu parfema iz trgovine",
 "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-kradju-parfema-iz-trgovine/18966",
 "source": "Policija Zadar",
@@ -1123,6 +1106,19 @@
 "summary": "",
 "topics": [
 "Zadar"
+],
+"also": []
+},
+{
+"title": "Od Paklenice i Pašmana do Ljubljane: Grad Zadar ponovno traži organizatora školskih izleta",
+"link": "https://ezadar.net.hr/info/3594139/od-paklenice-i-pasmana-do-ljubljane-grad-zadar-ponovno-trazi-organizatora-skolskih-izleta/",
+"source": "eZadar",
+"date": "2026-12-10T11:00:00+00:00",
+"summary": "Za organizaciju izvanučioničke nastave učenika dviju zadarskih osnovnih škola procijenjeno je 40.312 eura bez PDV-a. Učenike očekuju posjeti Zagrebu, Ljubljani, Pagu, Biljanima Donjim, ali i brojne edukativne aktivnosti…",
+"topics": [
+"Zadar",
+"Županija",
+"Otoci"
 ],
 "also": []
 },
@@ -1534,9 +1530,7 @@
 "topics": [
 "Zadar"
 ],
-"also": [
-"eZadar"
-]
+"also": []
 },
 {
 "title": "Biloglav se obrušio na Vučetića nakon tribine u Zadru: ‘Laže, a mogao bi na kraju ostati i razočaran’",
