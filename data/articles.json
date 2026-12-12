@@ -1,5 +1,78 @@
 [
  {
+  "title": "Preventivni projekt „Zdrav za 5“",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/preventivni-projekt-zdrav-za-5--13056847",
+  "date": "2026-12-12T08:21:58+00:00",
+  "summary": "U sklopu Mjeseca borbe protiv ovisnosti, policijski službenici Policijske uprave zadarske tijekom tjedna su proveli preventivna predavanja iz nacionalnog projekta „Zdrav za 5“ za učenike prvih razreda srednjih škola u Benkovcu, Obrovcu i Zadru.",
+  "image": "https://api.hrt.hr/media/12/fb/zdrav-za-5-1112-nasl-20261212082152.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   21.0,
+   86.1,
+   51.8,
+   99.0
+  ],
+  "face_img": "https://api.hrt.hr/media/12/fb/zdrav-za-5-1112-nasl-20261212082152.webp"
+ },
+ {
+  "title": "Važan iskorak u dalmatinskom zdravstvu: Prije kemoterapije pacijentima analiziraju gene, nalazi liječnicima pomažu spriječiti teške nuspojave",
+  "link": "https://www.dalmacijadanas.hr/vazan-iskorak-u-dalmatinskom-zdravstvu-prije-kemoterapije-pacijentima-analiziraju-gene-nalazi-lijecnicima-pomazu-sprijeciti-teske-nuspojave/",
+  "date": "2026-12-12T08:21:47+00:00",
+  "summary": "[NAPREDNA MEDICINA U DALMACIJI] Nova usluga zadarske bolnice omogućuje liječnicima da prije primjene određenih lijekova procijene kako će ih organizam pacijenta razgrađivati i prilagode liječenje",
+  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/david-1-scaled-1.webp",
+  "source": "Dalmacija Danas",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.dalmacijadanas.hr/",
+  "face": [
+   13.7,
+   41.1,
+   39.6,
+   62.1
+  ],
+  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/david-1-scaled-1.webp"
+ },
+ {
+  "title": "Ponavljaču prometnih prekršaja deset dana zatvora",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/ponavljacu-prometnih-prekrsaja-deset-dana-zatvora-13056846",
+  "date": "2026-12-12T08:18:41+00:00",
+  "summary": "Zadarska prometna policija uhitila je 34-godišnjeg vozača koji je u četvrtak navečer vozio bez položenog vozačkog ispita.",
+  "image": "https://api.hrt.hr/media/3b/08/policija-motor-20261212081752.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/3b/08/policija-motor-20261212081752.webp"
+ },
+ {
+  "title": "Aktualna državna prvakinja u brdskom biciklizmu i najbolja MTB biciklistica Hrvatske pojačala BK Posedarje",
+  "link": "https://zadarskilist.novilist.hr/sport/ostali-sportovi/aktualna-drzavna-prvakinja-u-brdskom-biciklizmu-i-najbolja-mtb-biciklistica-hrvatske-pojacala-bk-posedarje/",
+  "date": "2026-12-12T08:15:21+00:00",
+  "summary": "Biciklistički klub Posedarje dobio je značajno pojačanje uoči nove natjecateljske sezone. Iz istarskog kluba KBBXS Adrenalina u Posedarje prelazi Ana Rumiha, aktualna državna prvakinja u brdskom biciklizmu i najbolja MTB biciklistica Hrvatske u kategoriji Elite za 2026. godinu.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Ana-Rumiha-e1797061411497.jpeg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija",
+   "Sport"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   14.6,
+   35.7,
+   49.6,
+   57.5
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Ana-Rumiha-e1797061411497.jpeg"
+ },
+ {
   "title": "KONFERENCIJSKI KUP Kakva šteta na Višnjiku! Zadar odigrao sjajno poluvrijeme protiv Grka, ali jedan detalj skupo ih je koštao",
   "link": "https://www.antenazadar.hr/clanak/2026/12/konferencijski-kup-kakva-steta-na-visnjiku-zadar-odigrao-sjajno-poluvrijeme-protiv-grka-ali-jedan-detalj-skupo-ih-je-kostao/",
   "date": "2026-12-12T08:03:30+00:00",
@@ -62,7 +135,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/izmedu-zadra-i-legije-cibona-vec-u-subotu-ceka-buducnost-15774026",
   "date": "2026-12-12T07:59:00+00:00",
   "summary": "Od četvrtka do utorka Cibona je u ritmu od tri teške utakmice, od kojih dvije igraju na domaćem parketu, a onu posljednju u gostima. Nije to, doduše, raspored na koji pod Tornjem nisu navikli u sezoni u kojoj su se odlučili igrati u tri usporedna natjecanja, ali ovako zahtjevni program se nije namje...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797062648",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797063854",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -76,7 +149,7 @@
    8.2,
    53.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797062648"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797063854"
  },
  {
   "title": "Zadarskim školama stižu VR naočale, dronovi i podvodni robot",
@@ -96,6 +169,26 @@
    71.2
   ],
   "face_img": "https://ezadar.net.hr/wp-content/uploads/pxl_191126_162753145-1b31e81cb41d2451dd19e5d4.jpg"
+ },
+ {
+  "title": "Branitelji iz Stankovaca obnovili crkvicu prvog hrvatskog sveca, a sada obnavljaju partizansku kosturnicu: ‘Borili su se za slobodu svog zavičaja i domovine’",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/branitelji-iz-stankovaca-obnovili-crkvicu-prvog-hrvatskog-sveca-a-sada-obnavljaju-partizansku-kosturnicu-borili-su-se-za-slobodu-svog-zavicaja-i-domovine/",
+  "date": "2026-12-12T07:45:54+00:00",
+  "summary": "Rijedak primjer da je jedna braniteljska udruga poticatelj i nositelj obnove uništenog spomen-obilježja partizanskim borcima u Drugom svjetskom ratu, kakav slučaj je s Udrugom hrvatskih dragovoljaca i branitelja Domovinskog rata (UHDBDR) Stankovci koja je poticatelj i nositelj obnove partizanske spomen-kosturnice u…",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/stankovci.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   11.8,
+   25.5,
+   75.0,
+   80.5
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/stankovci.jpg"
  },
  {
   "title": "VIKEND NA VIŠNJIKU Nogomet, košarka, vaterpolo, odbojka i atletika",
@@ -1442,7 +1535,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/cibona-je-nakon-vise-godina-bogatija-od-zadra-ali-do-kad-ce-imati-strpljenja-za-skupo-pojacanje-15773799",
   "date": "2026-12-11T13:07:42+00:00",
   "summary": "Prvi set je otišao na stranu izazivača. Zadar se, doduše, u toj ulozi našao nakon posve neočekivanog raspleta prošlosezonskog doigravanja, kada je, iako u boljoj financijskoj poziciji, ali i s prednosti domaćeg parketa u finalu, izgubio naslov u majstorici na Višnjiku. Sada su okolnosti različite, j...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797062648",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797063854",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1456,7 +1549,7 @@
    38.2,
    76.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797062648"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797063854"
  },
  {
   "title": "SUBOTA NA ADVENTU Amorose na Forumu, Kandžija na Pijaci i Matija Cvek na Trgu",
@@ -5054,92 +5147,6 @@
    26.4
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/carpe-diem-0c8652a3b7266e4786997bc8-1052x669-123a291cb42f8bcefa8aee2d.jpg"
- },
- {
-  "title": "Koncertni ured Zadar traži producenta na neodređeno: Tko je dosad radio na produkciji?",
-  "link": "https://ezadar.net.hr/kultura/3594202/koncertni-ured-zadar-trazi-producenta-na-neodredeno-tko-je-dosad-radio-na-produkciji/",
-  "date": "2026-12-10T10:10:00+00:00",
-  "summary": "Koncertni ured Zadar traži producenta na neodređeno: Evo što se zna o dosadašnjem timu. Koncertni ured Zadar raspisao je javni natječaj za zapošljavanje producenta na neodređeno vrijeme. Traži se jedna",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/SIZ_1180.webp",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/SIZ_1180.webp"
- },
- {
-  "title": "Zadarski obrtnici deset dana izlažu u Gradskoj loži: 23 izlagača donose rukotvorine i blagdanske poklone",
-  "link": "https://023.hr/2026/12/zadarski-obrtnici-deset-dana-izlazu-u-gradskoj-lozi-23-izlagaca-donose-rukotvorine-i-blagdanske-poklone/",
-  "date": "2026-12-10T10:09:38+00:00",
-  "summary": "Adventski sajam rukotvorina otvara se u petak, 11. prosinca, i traje do nedjelje, 20. prosinca. Posjetitelji ga mogu obići svaki dan, prijepodne i navečer. Udruženje obrtnika Zadar organizira Adventski sajam rukotvorina zadarskih obrtnika u prostoru Gradske lože.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261210110833_297289-scaled.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261210110833_297289-scaled.avif"
- },
- {
-  "title": "Zadarski plesni ansambl spreman za  Zagreb! Dvije predstave povodom velikog jubileja",
-  "link": "https://ezadar.net.hr/kultura/3594188/zadarski-plesni-ansambl-spreman-za-zagreb-dvije-predstave-povodom-velikog-jubileja/",
-  "date": "2026-12-10T09:53:00+00:00",
-  "summary": "U Zagrebačkom plesnom centru održat će se gostovanje dvije predstave Zadarskog plesnog ansambla. Povod je obilježavanje 35-e godišnjice umjetničkog djelovanja Ansambla koji od svog osnutka djeluje na promociji i decentralizaciji",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/lgp_8033-2a09bfaf112575963045f128-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   46.1,
-   54.4,
-   59.2,
-   80.0
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/lgp_8033-2a09bfaf112575963045f128-1052x696.jpg"
- },
- {
-  "title": "Zadarski desničar koji ucjenjuje HDZ poludio na Vučetića: ‘Skriva se u stražnjici pseudointelektualnog svijeta!’",
-  "link": "https://www.telegram.hr/vijesti/zadarski-desnicar-koji-ucjenjuje-hdz-poludio-na-vucetica-skriva-se-u-straznjici-pseudointelektualnog-svijeta/",
-  "date": "2026-12-10T09:51:50+00:00",
-  "summary": "Biloglav je Vučetića nazvao 'mudrijašem lokalne razine' i optužio ga za iznošenje niza neistina",
-  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/pxl-200826-156966611-150x150.jpg",
-  "source": "Telegram",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.telegram.hr/",
-  "face": [
-   10.7,
-   51.1,
-   38.1,
-   63.2
-  ],
-  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/pxl-200826-156966611-150x150.jpg"
- },
- {
-  "title": "FESTIVAL PRIPOVIJEDANJA Učenici izveli „Zadarske mostove od priča“",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/festival-pripovijedanja-ucenici-izveli-zadarske-mostove-od-prica/",
-  "date": "2026-12-10T09:45:17+00:00",
-  "summary": "Od 3. do 5. prosinca 2026. godine u Zadru je održan Festival pripovijedanja „Zadarski mostovi od priča”, trodnevna kulturna manifestacija posvećena kamišibaju i umjetnosti usmenog pripovijedanja.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/Radionica-pripovijedanja-narodnih-prica-scaled.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   32.2,
-   55.9,
-   9.2,
-   44.4
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/Radionica-pripovijedanja-narodnih-prica-scaled.jpg"
  },
  {
   "title": "Zagreb, Zadar i Pula dobivaju privatne 5G mreže, radovi planirani 2027.",

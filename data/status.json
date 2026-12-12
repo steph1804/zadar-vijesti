@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:15:50.657041+00:00",
+ "updated": "2026-12-12T08:31:02.451328+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -89,12 +89,10 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
@@ -205,10 +203,12 @@
   },
   {
    "name": "Novi list",
-   "count": 1,
-   "ok": true,
-   "feed": null,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "feed": "https://www.novilist.hr/feed/",
+   "errors": [
+    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 49, column 128"
+   ]
   },
   {
    "name": "HRT",
@@ -240,7 +240,7 @@
   },
   {
    "name": "Dalmacija Danas",
-   "count": 10,
+   "count": 11,
    "ok": true,
    "feed": null,
    "errors": []
