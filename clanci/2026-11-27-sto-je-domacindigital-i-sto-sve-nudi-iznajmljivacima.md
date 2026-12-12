@@ -6,7 +6,7 @@ summary: >-
 
 
   To je digitalni vodič za vaše goste: Wi-Fi, dolazak i ključevi, kućni red,
-  preporuke u blizini i vaša ponuda, sve na jednom mjestu, na 15 jezika. Gost
+  preporuke u blizini i vaša ponuda, sve na jednom mjestu, na 18 jezika. Gost
   skenira QR kod u apartmanu i sve ima na mobitelu, bez aplikacije. Vi pišete
   jednom, a vodič se sam prevodi.
 
@@ -40,9 +40,9 @@ Napravili smo ga za domaćine s jednim do petnaest apartmana, soba ili kuća za 
 - **Prije odlaska:** kratak popis, na primjer gdje ostaviti ključ i što napraviti sa smećem.
 - **Kontakt i hitni brojevi:** uz njih i gumb za Google recenziju i gumb za izravnu rezervaciju idući put.
 
-## **Na 15 jezika, bez prevođenja ručno**
+## **Na 18 jezika, bez prevođenja ručno**
 
-Vodič postoji na hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, nizozemskom, poljskom, slovenskom, slovačkom, mađarskom, češkom, rumunjskom, švedskom i ukrajinskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostali jezici se popune sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
+Vodič postoji na 18 jezika, među kojima su hrvatski, engleski, njemački, talijanski, francuski, španjolski, nizozemski, poljski, slovenski, slovački, mađarski, češki, rumunjski, švedski i ukrajinski.  Vi pišete na jednom jeziku i kliknete Prevedi, a ostali jezici se popune sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
 
 ## **Kako ga domaćin uređuje**
 
@@ -58,7 +58,7 @@ Gumbom „Pošalji gostu” pošaljete link na vodič u WhatsAppu, SMS-u ili por
 
 ## **Koliko košta**
 
-- **Probni vodič:** 0 € na 7 dana, 1 jedinica, sve rubrike i svih 15 jezika, bez kartice.
+- **Probni vodič:** 0 € na 7 dana, 1 jedinica, sve rubrike i svih 18 jezika, bez kartice.
 - **Digitalni vodič:** 59 € godišnje, do 3 jedinice.
 - **Digitalni vodič Plus:** 109 € godišnje, do 8 jedinica.
 - **Digitalni vodič Pro:** 179 € godišnje, do 15 jedinica. Za više jedinica javite nam se.
