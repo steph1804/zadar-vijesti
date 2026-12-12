@@ -1,5 +1,45 @@
 [
  {
+  "title": "35. obljetnica pogibije hrvatskog redarstvenika Damira Šoše",
+  "link": "https://zadarska-policija.gov.hr/vijesti/35-obljetnica-pogibije-hrvatskog-redarstvenika-damira-sose/18963",
+  "date": "2026-12-12T08:01:18.250908+00:00",
+  "summary": "U Policijskoj upravi zadarskoj se s posebnim pijetetom prisjećaju poginulog kolege",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   12.8,
+   91.8,
+   18.7,
+   85.8
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg"
+ },
+ {
+  "title": "Između Zadra i Legije Cibona već u subotu čeka Budućnost",
+  "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/izmedu-zadra-i-legije-cibona-vec-u-subotu-ceka-buducnost-15774026",
+  "date": "2026-12-12T07:59:00+00:00",
+  "summary": "Od četvrtka do utorka Cibona je u ritmu od tri teške utakmice, od kojih dvije igraju na domaćem parketu, a onu posljednju u gostima. Nije to, doduše, raspored na koji pod Tornjem nisu navikli u sezoni u kojoj su se odlučili igrati u tri usporedna natjecanja, ali ovako zahtjevni program se nije namje...",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797062380",
+  "source": "Sportske novosti",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sportske.jutarnji.hr/",
+  "face": [
+   25.6,
+   96.6,
+   8.2,
+   53.9
+  ],
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108082_1280.jpg?1797062380"
+ },
+ {
   "title": "VIKEND NA VIŠNJIKU Nogomet, košarka, vaterpolo, odbojka i atletika",
   "link": "https://www.antenazadar.hr/clanak/2026/12/vikend-na-visnjiku-nogomet-kosarka-vaterpolo-odbojka-i-atletika/",
   "date": "2026-12-12T07:36:07+00:00",
@@ -50,6 +90,21 @@
    99.7
   ],
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg"
+ },
+ {
+  "title": "Vaterpolo, odbojka, košarka – evo što se sve tijekom vikenda odvija u ŠC Višnjik",
+  "link": "https://ezadar.net.hr/sport/3594420/vaterpolo-odbojka-kosarka-evo-sto-se-sve-tijekom-vikenda-odvija-u-sc-visnjik/",
+  "date": "2026-12-12T07:31:00+00:00",
+  "summary": "Donosimo pregled događaja tijekom vikenda u Športskom centru Višnjik. Subota, 12. prosinca VATERPOLO: Konferencijski kup, u 17:30 Vasas i Ydraikos, u 19:30 Zadar i Mataro. KOŠARKA: KK Zadar i KK",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/935263366_1831921651939020_1131595233862208423_n-2760e341fecf60fe9e897d17-1052x696-fe95ba6f476e100cde8d2bf0.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/935263366_1831921651939020_1131595233862208423_n-2760e341fecf60fe9e897d17-1052x696-fe95ba6f476e100cde8d2bf0.jpg"
  },
  {
   "title": "Ponavljač prometnih prekršaja doveden na sud, određeno zadržavanje u zatvoru",
@@ -1329,7 +1384,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/cibona-je-nakon-vise-godina-bogatija-od-zadra-ali-do-kad-ce-imati-strpljenja-za-skupo-pojacanje-15773799",
   "date": "2026-12-11T13:07:42+00:00",
   "summary": "Prvi set je otišao na stranu izazivača. Zadar se, doduše, u toj ulozi našao nakon posve neočekivanog raspleta prošlosezonskog doigravanja, kada je, iako u boljoj financijskoj poziciji, ali i s prednosti domaćeg parketa u finalu, izgubio naslov u majstorici na Višnjiku. Sada su okolnosti različite, j...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797061458",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797062380",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1343,7 +1398,7 @@
    38.2,
    76.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797061458"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797062380"
  },
  {
   "title": "SUBOTA NA ADVENTU Amorose na Forumu, Kandžija na Pijaci i Matija Cvek na Trgu",
@@ -5070,53 +5125,6 @@
   "source_url": "https://www.morski.hr/",
   "face": null,
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/933423121_1707523677453455_1046153875177324093_n-1.jpg"
- },
- {
-  "title": "Veliki udarac za planinare, omiljeni dom u NP Paklenica više ne prima goste. Evo zašto: ‘Molimo za razumijevanje‘",
-  "link": "https://slobodnadalmacija.hr/dalmacija/s-mora-i-kraja/veliki-udarac-za-planinare-omiljeni-dom-u-np-paklenica-vise-ne-prima-goste-evo-zasto-molimo-za-razumijevanje-1594955",
-  "date": "2026-12-10T09:35:00+00:00",
-  "summary": "Planinarski dom Paklenica, jedno od najpoznatijih i najvažnijih okupljališta planinara u Nacionalnom parku Paklenica, već neko vrijeme ne prima goste. Kako je objavljeno na Facebook stranici Planinarskog društva Paklenica, dom je prešao u vlasništvo Republike Hrvatske, a trenutačno je u tijeku rješa...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32992971.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32992971.jpg"
- },
- {
-  "title": "Lani je puklo zadarsko trogodišnje kraljevstvo, a večeras je na rasporedu prvi obračun s novim prvakom!",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/lani-je-puklo-zadarsko-trogodisnje-kraljevstvo-a-veceras-je-na-rasporedu-prvi-obracun-s-novim-prvakom-1594942",
-  "date": "2026-12-10T09:34:00+00:00",
-  "summary": "Danas je taj dan! Prvi ovosezonski najveći derbi hrvatske košarke. Prvi od onog spektakularnog finala u kojem je Cibona iznenadila branitelje naslova slavivši usred krcate dvorane Krešimira Ćosića.",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32985553.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": [
-   8.6,
-   61.6,
-   1.2,
-   97.9
-  ],
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32985553.jpg"
- },
- {
-  "title": "Roman Zadranke Marijane Dokoze o ratnom seksualnom nasilju predstavljen u Rimu: “Čitatelj ima osjećaj kao da i sam proživljava sudbine likova”",
-  "link": "https://023.hr/2026/12/roman-zadranke-marijane-dokoze-o-ratnom-seksualnom-nasilju-predstavljen-u-rimu-citatelj-ima-osjecaj-kao-da-i-sam-prozivljava-sudbine-likova/",
-  "date": "2026-12-10T09:33:23+00:00",
-  "summary": "Zadarska književnica bila je jedina hrvatska autorica u službenom programu sajma knjiga Più libri più liberi. Talijanska novinarka Tiziana Pasetti posebno je istaknula koliko su uvjerljivi likovi njezina romana.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261210103106_879017.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261210103106_879017.avif"
  },
  {
   "title": "Zagreb, Zadar i Pula dobivaju privatne 5G mreže, radovi planirani 2027.",
