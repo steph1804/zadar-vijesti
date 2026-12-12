@@ -1,5 +1,37 @@
 [
  {
+  "title": "Najava snimanja javnog okupljanja - 13. prosinca",
+  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-13-prosinca/18981",
+  "date": "2026-12-12T07:31:02.861419+00:00",
+  "summary": "Košarkaška utakmica \"AdmiralBet ABA\" lige",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg"
+ },
+ {
+  "title": "„Zdrav za 5“ - aktivnosti iz nacionalnog preventivnog projekta u srednjim školama u Benkovcu, Obrovcu i Zadru",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zdrav-za-5-aktivnosti-iz-nacionalnog-preventivnog-projekta-u-srednjim-skolama-u-benkovcu-obrovcu-i-zadru/18977",
+  "date": "2026-12-12T07:31:02.861419+00:00",
+  "summary": "Učenici su aktivno sudjelovali u raspravama",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   21.0,
+   88.1,
+   51.7,
+   99.7
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg"
+ },
+ {
   "title": "Ponavljač prometnih prekršaja doveden na sud, određeno zadržavanje u zatvoru",
   "link": "https://zadarska-policija.gov.hr/vijesti/ponavljac-prometnih-prekrsaja-doveden-na-sud-odredjeno-zadrzavanje-u-zatvoru-18980/18980",
   "date": "2026-12-12T07:15:51.931766+00:00",
@@ -1258,7 +1290,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/cibona-je-nakon-vise-godina-bogatija-od-zadra-ali-do-kad-ce-imati-strpljenja-za-skupo-pojacanje-15773799",
   "date": "2026-12-11T13:07:42+00:00",
   "summary": "Prvi set je otišao na stranu izazivača. Zadar se, doduše, u toj ulozi našao nakon posve neočekivanog raspleta prošlosezonskog doigravanja, kada je, iako u boljoj financijskoj poziciji, ali i s prednosti domaćeg parketa u finalu, izgubio naslov u majstorici na Višnjiku. Sada su okolnosti različite, j...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797058834",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797060400",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1272,7 +1304,7 @@
    38.2,
    76.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797058834"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40108068_1280.jpg?1797060400"
  },
  {
   "title": "SUBOTA NA ADVENTU Amorose na Forumu, Kandžija na Pijaci i Matija Cvek na Trgu",
@@ -1663,20 +1695,6 @@
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
  },
  {
-  "title": "Prometna nesreća s ozlijeđenom osobom",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18971/18971",
-  "date": "2026-12-11T11:00:00+00:00",
-  "summary": "Zadar - u prometnoj nesreći je ozlijeđen motociklist",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg"
- },
- {
   "title": "Policija na Pagu oduzela marihuanu",
   "link": "https://zadarska-policija.gov.hr/vijesti/policija-na-pagu-oduzela-marihuanu/18972",
   "date": "2026-12-11T11:00:00+00:00",
@@ -1689,6 +1707,20 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/DROGA/marihuana%20(1).jpg"
+ },
+ {
+  "title": "Prometna nesreća s ozlijeđenom osobom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18971/18971",
+  "date": "2026-12-11T11:00:00+00:00",
+  "summary": "Zadar - u prometnoj nesreći je ozlijeđen motociklist",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija22.jpg"
  },
  {
   "title": "Osumnjičen za krađu mobitela",
@@ -5076,41 +5108,6 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11607866.jpg"
- },
- {
-  "title": "Usred buđenja košarkaške euforije dolazi nam najveći derbi. Cibona i Zadar prvi put od finala, gdje gledati?",
-  "link": "https://www.telegram.hr/telesport/na-prvu/usred-budenja-kosarkaske-euforije-dolazi-nam-najveci-derbi-cibona-i-zadar-prvi-put-od-finala-gdje-gledati/",
-  "date": "2026-12-10T09:17:12+00:00",
-  "summary": "TV prijenos i najava velikog dvoboja u Zagrebu",
-  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/cibona-zadar-150x150.jpg",
-  "source": "Telegram",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.telegram.hr/",
-  "face": [
-   10.8,
-   50.2,
-   0.0,
-   41.1
-  ],
-  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/cibona-zadar-150x150.jpg"
- },
- {
-  "title": "Mladić osumnjičen da je iz zadarske trgovine otuđio parfeme vrijedne više od 2.200 eura",
-  "link": "https://023.hr/2026/12/mladic-osumnjicen-da-je-iz-zadarske-trgovine-otudio-parfeme-vrijedne-vise-od-2-200-eura/",
-  "date": "2026-12-10T09:09:11+00:00",
-  "summary": "Policijski službenici Policijske postaje Zadar s Ispostavom Nin kriminalističkim su istraživanjem utvrdili sumnju protiv 21-godišnjeg hrvatskog državljanina. Sumnja se da je 18. kolovoza 2026. otuđio razne parfeme iz trgovine jednog trgovačkog društva u Ulici Akcije Maslenice u Zadru.",
-  "image": "https://023.hr/wp-content/uploads/2026/10/20261021115904_706943.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/10/20261021115904_706943.avif"
  },
  {
   "title": "Zagreb, Zadar i Pula dobivaju privatne 5G mreže, radovi planirani 2027.",
