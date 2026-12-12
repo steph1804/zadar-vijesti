@@ -6,7 +6,7 @@ summary: >-
   Idassa.digital izrađuje web stranice za male tvrtke, obrte i smještaj:
   jasne cijene od 390 €, Google i AI optimizacija, gotovo za dva tjedna.
 author: idassa.click
-cover: /clanak/slike/idassa-digital-promo.jpg
+cover: /clanak/slike/idassa-digital-promo-logo.jpg
 promo: true
 position: 7
 cta_link: https://idassa.digital
