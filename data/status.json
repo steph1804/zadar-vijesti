@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:31:06.008093+00:00",
+ "updated": "2026-12-12T09:45:45.060270+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -87,10 +87,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -205,7 +207,7 @@
    "ok": false,
    "feed": "https://www.novilist.hr/feed/",
    "errors": [
-    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 182, column 128"
+    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 223, column 128"
    ]
   },
   {
