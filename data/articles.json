@@ -1083,6 +1083,99 @@
   "face_img": "https://net.hr/media/2026/12/12/1653042/H-ea088947-3134-4827-8319-247fecb1a99c-1200.webp"
  },
  {
+  "title": "35. obljetnica pogibije hrvatskog redarstvenika Damira Šoše",
+  "link": "https://zadarska-policija.gov.hr/vijesti/35-obljetnica-pogibije-hrvatskog-redarstvenika-damira-sose/18963",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "U Policijskoj upravi zadarskoj se s posebnim pijetetom prisjećaju poginulog kolege",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   12.8,
+   91.8,
+   18.7,
+   85.8
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg"
+ },
+ {
+  "title": "Najava snimanja javnog okupljanja - 13. prosinca",
+  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-13-prosinca/18981",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "Košarkaška utakmica \"AdmiralBet ABA\" lige",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg"
+ },
+ {
+  "title": "„Zdrav za 5“ - aktivnosti iz nacionalnog preventivnog projekta u srednjim školama u Benkovcu, Obrovcu i Zadru",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zdrav-za-5-aktivnosti-iz-nacionalnog-preventivnog-projekta-u-srednjim-skolama-u-benkovcu-obrovcu-i-zadru/18977",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "Učenici su aktivno sudjelovali u raspravama",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   21.0,
+   88.1,
+   51.7,
+   99.7
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg"
+ },
+ {
+  "title": "Ponavljač prometnih prekršaja doveden na sud, određeno zadržavanje u zatvoru",
+  "link": "https://zadarska-policija.gov.hr/vijesti/ponavljac-prometnih-prekrsaja-doveden-na-sud-odredjeno-zadrzavanje-u-zatvoru-18980/18980",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "Nakon saslušanja na sudu 34-godišnjak je predan u Zatvor u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/policija%20motor.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/policija%20motor.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 12. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18978/18978",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
+  "title": "Prijavljen zbog krađe iz trgovine",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prijavljen-zbog-kradje-iz-trgovine/18979",
+  "date": "2026-12-12T11:00:00+00:00",
+  "summary": "Policija podnosi kaznenu prijavu nadležnom državnom odvjetništvu u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/POLICIJA%20ZNAK.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/POLICIJA%20ZNAK.jpg"
+ },
+ {
   "title": "USUSRET 18. MANIFESTACIJI MLADIH VINA I ULJA NADIN / Sinoć panel, danas proglašenje šampiona i – fešta!",
   "link": "https://www.znet.hr/2026/12/12/ususret-18-manifestaciji-mladih-vina-i-ulja-nadin-sinoc-panel-danas-proglasenje-sampiona-i-festa/",
   "date": "2026-12-12T10:48:26+00:00",
@@ -1556,25 +1649,6 @@
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/Matija-Cvek-Advent-u-Zadru-15.12.2023-Foto-Bojan-Bogdanic-Large-1000x600.jpg"
  },
  {
-  "title": "35. obljetnica pogibije hrvatskog redarstvenika Damira Šoše",
-  "link": "https://zadarska-policija.gov.hr/vijesti/35-obljetnica-pogibije-hrvatskog-redarstvenika-damira-sose/18963",
-  "date": "2026-12-12T08:01:18.250908+00:00",
-  "summary": "U Policijskoj upravi zadarskoj se s posebnim pijetetom prisjećaju poginulog kolege",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": [
-   12.8,
-   91.8,
-   18.7,
-   85.8
-  ],
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/poginuli%20Sosa%20Damir%20gaklerija.jpg"
- },
- {
   "title": "Između Zadra i Legije Cibona već u subotu čeka Budućnost",
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/izmedu-zadra-i-legije-cibona-vec-u-subotu-ceka-buducnost-15774026",
   "date": "2026-12-12T07:59:00+00:00",
@@ -1655,38 +1729,6 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/SC-Vi.jpgaqaa.jpg"
  },
  {
-  "title": "Najava snimanja javnog okupljanja - 13. prosinca",
-  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-13-prosinca/18981",
-  "date": "2026-12-12T07:31:02.861419+00:00",
-  "summary": "Košarkaška utakmica \"AdmiralBet ABA\" lige",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/VI%c5%a0NJIK%201.jpg"
- },
- {
-  "title": "„Zdrav za 5“ - aktivnosti iz nacionalnog preventivnog projekta u srednjim školama u Benkovcu, Obrovcu i Zadru",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zdrav-za-5-aktivnosti-iz-nacionalnog-preventivnog-projekta-u-srednjim-skolama-u-benkovcu-obrovcu-i-zadru/18977",
-  "date": "2026-12-12T07:31:02.861419+00:00",
-  "summary": "Učenici su aktivno sudjelovali u raspravama",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": [
-   21.0,
-   88.1,
-   51.7,
-   99.7
-  ],
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/zdrav%20za%205%2011.12%20nasl.jpg"
- },
- {
   "title": "Vaterpolo, odbojka, košarka – evo što se sve tijekom vikenda odvija u ŠC Višnjik",
   "link": "https://ezadar.net.hr/sport/3594420/vaterpolo-odbojka-kosarka-evo-sto-se-sve-tijekom-vikenda-odvija-u-sc-visnjik/",
   "date": "2026-12-12T07:31:00+00:00",
@@ -1700,48 +1742,6 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/935263366_1831921651939020_1131595233862208423_n-2760e341fecf60fe9e897d17-1052x696-fe95ba6f476e100cde8d2bf0.jpg"
- },
- {
-  "title": "Ponavljač prometnih prekršaja doveden na sud, određeno zadržavanje u zatvoru",
-  "link": "https://zadarska-policija.gov.hr/vijesti/ponavljac-prometnih-prekrsaja-doveden-na-sud-odredjeno-zadrzavanje-u-zatvoru-18980/18980",
-  "date": "2026-12-12T07:15:51.931766+00:00",
-  "summary": "Nakon saslušanja na sudu 34-godišnjak je predan u Zatvor u Zadru",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/policija%20motor.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/policija%20motor.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 12. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18978/18978",
-  "date": "2026-12-12T07:15:51.931766+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
- },
- {
-  "title": "Prijavljen zbog krađe iz trgovine",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prijavljen-zbog-kradje-iz-trgovine/18979",
-  "date": "2026-12-12T07:15:51.931766+00:00",
-  "summary": "Policija podnosi kaznenu prijavu nadležnom državnom odvjetništvu u Zadru",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2021/POLICIJA%20ZNAK.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2021/POLICIJA%20ZNAK.jpg"
  },
  {
   "title": "Na Jadranu pretežno sunčano",

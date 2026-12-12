@@ -70,9 +70,62 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-14T06:30:00",
+   "est": "2026-12-14T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-14T15:10:00",
+   "est": "2026-12-14T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-14T15:40:00",
+   "est": "2026-12-14T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "14.12.2026",
+   "place": "Kožlovac",
+   "street": "dio mjesta prema Lepurima",
+   "note": "",
+   "time": "09:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "14.12.2026",
+   "place": "Zadar",
+   "street": "Put kotarskih serdara",
+   "note": "",
+   "time": "08:30 - 10:30",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-09",
@@ -384,7 +437,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-12T22:03:27.745254+00:00",
+  "fetched": "2026-12-12T23:03:38.557208+00:00",
   "items": [
    {
     "id": "c9wLUH93pXc",
