@@ -22,7 +22,7 @@
  },
  {
   "title": "CONFERENCE CUP Drugi poraz vaterpolista Zadra, Španjolci su ipak razina više",
-  "link": "https://sport023.hr/2026/12/12/zadar-mataro-izvjestaj/",
+  "link": "https://sport023.hr/2026/12/12/vk-zadar-mataro-izvjestaj/",
   "date": "2026-12-12T21:32:31+00:00",
   "summary": "U drugoj utakmici turnira Conference Cupa vaterpolisti Zadra 1952 večeras su na Višnjiku poraženi od španjolskog Matara rezultatom 13:19. Drugi... Objava CONFERENCE CUP Drugi poraz vaterpolista Zadra, Španjolci su ipak razina više pojavila se prvi puta na Sport023.",
   "image": "https://sport023.hr/wp-content/uploads/2026/12/vk-zadar-1952-conference-cup-12-26.jpg",
@@ -33,14 +33,19 @@
    "Sport"
   ],
   "source_url": "https://sport023.hr/",
-  "face": null,
+  "face": [
+   34.4,
+   44.8,
+   7.3,
+   93.0
+  ],
   "face_img": "https://sport023.hr/wp-content/uploads/2026/12/vk-zadar-1952-conference-cup-12-26.jpg"
  },
  {
   "title": "POVRATAK POBJEDAMA Puntamičani na krilima Oštrića i Prskala nadigrali Marsoniju",
   "link": "https://sport023.hr/2026/12/12/puntamika-marsonia-izvjestaj/",
   "date": "2026-12-12T21:25:10+00:00",
-  "summary": "U 10. kolu Prve muške lige košarkaši Alete Puntamike upisali su važnu pobjedu. Igrači trenera Jakova Vladovića u Jazinama su,... Objava POVRATAK POBJEDAMA Puntamičani na krilima Oštrića i Prskala nadigrali Marsoniju pojavila se prvi puta na Sport023.",
+  "summary": "U 10. kolu Prve muške lige košarkaši Alete Puntamike upisali su važnu pobjedu. Igrači trenera Jakova Vladovića u Jazinama su... Objava POVRATAK POBJEDAMA Puntamičani na krilima Oštrića i Prskala nadigrali Marsoniju pojavila se prvi puta na Sport023.",
   "image": "https://sport023.hr/wp-content/uploads/2026/03/kk-puntamika-marsonia-21-03-26.jpg",
   "source": "Sport023",
   "source_topic": "Sport",
@@ -857,7 +862,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/kako-zavrsiti-godinu-sa-stilom-debi-za-reprezentaciju-rusenje-partizana-i-cibone-to-mi-je-bio-san-15774081",
   "date": "2026-12-12T12:03:00+00:00",
   "summary": "Nakon klimavog početka sezone Zadar je proigrao. Blago rečeno. Momčad Stipe Modrića nanizala je osam pobjeda zaredom, kombinirano u ABA ligi i domaćem prvenstvu.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797111749",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797112808",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -871,7 +876,7 @@
    23.7,
    57.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797111749"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797112808"
  },
  {
   "title": "Čistoća refinancira opremu bio-kompostane u Gaženici",
