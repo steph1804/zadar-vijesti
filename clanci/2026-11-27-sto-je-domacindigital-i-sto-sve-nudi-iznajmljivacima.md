@@ -13,7 +13,7 @@ summary: >-
 
   U članku smo objasnili što gost vidi, kako vodič uređujete i koliko košta.
 author: D.D.
-cover: /clanak/slike/blog-sto-je-domacin-digital.jpg
+cover: /clanak/slike/blog-sto-je-domacin-digital-18.jpg
 gallery:
   - /clanak/slike/instagram-1-top.png
   - /clanak/slike/instagram-2-wifi.png
