@@ -1,148 +1,36 @@
 {
- "https://idassa.click/?cb=9": {
+ "https://domacin.digital/": {
   "status": 200,
-  "final": "https://idassa.click/?cb=9",
-  "len": 392428,
-  "ctype": "text/html; charset=utf-8",
-  "alt": [
-   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
-  ],
-  "links": [
-   "https://idassa.click/share.png"
-  ],
-  "api": [],
-  "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
-  "items": 0,
-  "chan": "",
-  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
-  "osm": []
- },
- "https://idassa.click/sitemap.xml?cb=9": {
-  "status": 200,
-  "final": "https://idassa.click/sitemap.xml?cb=9",
-  "len": 2128,
-  "ctype": "application/xml",
-  "alt": [],
-  "links": [],
-  "api": [],
-  "next": false,
-  "head": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\"><url><loc>https://idassa.click/</loc><lastmod>2026-12-09</lastmod><changefreq>hourly</changefreq><priority>1.0</priority></url><url><loc>https://idassa.click/zadar/</loc><lastmod>2026-12-09</lastmod><c",
-  "items": 0,
-  "chan": "",
-  "title": "",
-  "osm": []
- },
- "https://idassa.click/llms.txt?cb=9": {
-  "status": 200,
-  "final": "https://idassa.click/llms.txt?cb=9",
-  "len": 1957,
-  "ctype": "text/plain; charset=utf-8",
-  "alt": [],
-  "links": [],
-  "api": [],
-  "next": false,
-  "head": "# idassa.click – vijesti iz Zadra i Zadarske županije\n\n> Agregator vijesti za Zadar i Zadarsku županiju. Svakih 15 minuta skuplja naslove i kratke uvode s lokalnih i nacionalnih portala (Antena Zadar, Zadarski list, Slobodna Dalmacija, Znet, eZadar, 023, HRT Radio Zadar i drugi) te gradskih i javnih",
-  "items": 0,
-  "chan": "",
-  "title": "",
-  "osm": []
- },
- "https://idassa.click/robots.txt?cb=9": {
-  "status": 200,
-  "final": "https://idassa.click/robots.txt?cb=9",
-  "len": 66,
-  "ctype": "text/plain; charset=utf-8",
-  "alt": [],
-  "links": [],
-  "api": [],
-  "next": false,
-  "head": "User-agent: *\nAllow: /\n\nSitemap: https://idassa.click/sitemap.xml\n",
-  "items": 0,
-  "chan": "",
-  "title": "",
-  "osm": [],
-  "body": "User-agent: *\nAllow: /\n\nSitemap: https://idassa.click/sitemap.xml\n"
- },
- "https://idassa.click/clanak/advent-u-zadru-2026-program-koncerata-i-lokacije/?cb=9": {
-  "status": 200,
-  "final": "https://idassa.click/clanak/advent-u-zadru-2026-program-koncerata-i-lokacije/?cb=9",
-  "len": 29490,
+  "final": "https://domacin.digital/",
+  "len": 21089,
   "ctype": "text/html; charset=utf-8",
   "alt": [],
   "links": [
-   "../slike/advent-zadar-2026-kotac.jpg",
-   "https://idassa.click/clanak/slike/advent-zadar-2026-kotac.jpg",
-   "https://media.jutarnji.hr/images/slike/2026/12/09/f_39842507_1280.jpg?1796823802",
-   "https://media.jutarnji.hr/images/slike/2026/12/09/f_39960423_1280.jpg?1796823802",
-   "https://static.slobodnadalmacija.hr/images/slike/2026/12/09/32887293.jpg",
-   "https://visnjik.hr/wp-content/uploads/2026/05/dron-21-05-2026-dvorana-rolaliste.jpg",
-   "https://www.antenazadar.hr/wp-content/uploads/2026/12/DSC_6083.jpg",
-   "https://zadarskilist.novilist.hr/wp-content/uploads/2025/12/11548883.jpg"
+   "https://domacin.digital/og-image.png"
   ],
   "api": [],
   "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n<title>Advent u Zadru 2026: program koncerata do 2. siječnja i gdje je što – idassa.click</title>\n<meta name=\"description\" content=\"Advent u Zadru traje do 2. siječnja 2027",
+  "head": "<!DOCTYPE html><html lang=\"hr\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"/><link rel=\"stylesheet\" href=\"/_next/static/css/6c14fa10494cee1b.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/04f368c208f",
   "items": 0,
   "chan": "",
-  "title": "Advent u Zadru 2026: program koncerata do 2. siječnja i gdje je što – idassa.cli",
+  "title": "Stranica je u izradi · domacin.digital",
   "osm": []
  },
- "https://idassa.click/dan/2026-12-08/?cb=9": {
+ "https://www.domacin.digital/": {
   "status": 200,
-  "final": "https://idassa.click/dan/2026-12-08/?cb=9",
-  "len": 135887,
+  "final": "https://domacin.digital/",
+  "len": 21089,
   "ctype": "text/html; charset=utf-8",
   "alt": [],
   "links": [
-   "https://idassa.click/share.png"
+   "https://domacin.digital/og-image.png"
   ],
   "api": [],
   "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Vijesti iz Zadra – utorak, 8. prosinca 2026. | idassa.click</title><meta name=\"description\" content=\"Pregled 186 vijesti iz Zadra i Zadarske županije objavljenih 8. p",
+  "head": "<!DOCTYPE html><html lang=\"hr\"><head><meta charSet=\"utf-8\"/><meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\"/><link rel=\"stylesheet\" href=\"/_next/static/css/6c14fa10494cee1b.css\" data-precedence=\"next\"/><link rel=\"stylesheet\" href=\"/_next/static/css/04f368c208f",
   "items": 0,
   "chan": "",
-  "title": "Vijesti iz Zadra – utorak, 8. prosinca 2026. | idassa.click",
-  "osm": [
-   "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/donosimo-raspored-danasnjih-sprovoda-u-zadru-i-zupaniji-77/"
-  ]
- },
- "https://www.idassa.click/": {
-  "status": 200,
-  "final": "https://idassa.click/",
-  "len": 392428,
-  "ctype": "text/html; charset=utf-8",
-  "alt": [
-   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
-  ],
-  "links": [
-   "https://idassa.click/share.png"
-  ],
-  "api": [],
-  "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
-  "items": 0,
-  "chan": "",
-  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
-  "osm": []
- },
- "http://idassa.click/": {
-  "status": 200,
-  "final": "https://idassa.click/",
-  "len": 392428,
-  "ctype": "text/html; charset=utf-8",
-  "alt": [
-   "<link rel=\"alternate\" type=\"application/rss+xml\" title=\"idassa.click – vijesti iz Zadra\" href=\"./feed.xml\">"
-  ],
-  "links": [
-   "https://idassa.click/share.png"
-  ],
-  "api": [],
-  "next": false,
-  "head": "<!doctype html>\n<html lang=\"hr\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<title>Vijesti iz Zadra i Zadarske županije danas – idassa.click</title>\n<meta name=\"description\" content=\"Sve vijesti iz Zadra i Zadarske županije ",
-  "items": 0,
-  "chan": "",
-  "title": "Vijesti iz Zadra i Zadarske županije danas – idassa.click",
+  "title": "Stranica je u izradi · domacin.digital",
   "osm": []
  }
 }
