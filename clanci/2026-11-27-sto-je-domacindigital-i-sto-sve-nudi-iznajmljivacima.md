@@ -42,7 +42,7 @@ Napravili smo ga za domaćine s jednim do petnaest apartmana, soba ili kuća za 
 
 ## **Na 18 jezika, bez prevođenja ručno**
 
-Vodič postoji na 18 jezika, među kojima su hrvatski, engleski, njemački, talijanski, francuski, španjolski, nizozemski, poljski, slovenski, slovački, mađarski, češki, rumunjski, švedski i ukrajinski. Vi pišete na jednom jeziku i kliknete Prevedi, a ostali jezici se popune sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
+Vodič postoji na 18 jezika: hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom i ukrajinskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostali jezici se popune sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
 
 ## **Kako ga domaćin uređuje**
 
@@ -58,7 +58,7 @@ Gumbom „Pošalji gostu” pošaljete link na vodič u WhatsAppu, SMS-u ili por
 
 ## **Koliko košta**
 
-- **Probni vodič:** 0 € na 7 dana, 1 jedinica, sve rubrike i svih 18 jezika, bez kartice.
+- **Probni vodič:** 0 € na 10 dana, 1 jedinica, sve rubrike i svih 18 jezika, bez kartice.
 - **Digitalni vodič:** 59 € godišnje, do 3 jedinice.
 - **Digitalni vodič Plus:** 109 € godišnje, do 8 jedinica.
 - **Digitalni vodič Pro:** 179 € godišnje, do 15 jedinica. Za više jedinica javite nam se.
@@ -71,4 +71,4 @@ Podaci se čuvaju na poslužiteljima u Frankfurtu, u skladu s GDPR-om. Plaćanje
 
 ## **Kako isprobati**
 
-Pogledajte primjer vodiča na domacin.digital/primjer, kako ga vidi gost. Kad želite svoj, registrirajte se e-mailom i probni vodič radi odmah, 7 dana besplatno, bez kartice. Ako nakon probe odaberete paket, isti QR kod nastavlja raditi. Pitanja nam možete poslati na [info@domacin.digital](mailto:info@domacin.digital).
+Pogledajte primjer vodiča na domacin.digital/primjer, kako ga vidi gost. Kad želite svoj, registrirajte se e-mailom i probni vodič radi odmah, 10 dana besplatno, bez kartice. Ako nakon probe odaberete paket, isti QR kod nastavlja raditi. Pitanja nam možete poslati na [info@domacin.digital](mailto:info@domacin.digital).
