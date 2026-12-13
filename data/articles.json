@@ -1,5 +1,71 @@
 [
  {
+  "title": "Zadar u Krešinom domu dočekuje bečku Viennu",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/zadar-u-kresinom-domu-docekuje-becku-viennu-13058397",
+  "date": "2026-12-13T06:50:46+00:00",
+  "summary": "Dvanaesto kolo na rasporedu je u regionalnoj košarkaškoj ABA ligi.&nbsp;",
+  "image": "https://api.hrt.hr/media/60/17/pxl-101226-164041785-20261213065039.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   7.8,
+   65.7,
+   37.6,
+   86.5
+  ],
+  "face_img": "https://api.hrt.hr/media/60/17/pxl-101226-164041785-20261213065039.webp"
+ },
+ {
+  "title": "Na svetu Lucu sije se božićna pšenica, a zadarska su djeca nekad u čarapama nalazila smokve i bajame",
+  "link": "https://023.hr/2026/12/na-svetu-lucu-sije-se-bozicna-psenica-a-zadarska-su-djeca-nekad-u-carapama-nalazila-smokve-i-bajame/",
+  "date": "2026-12-13T06:50:33+00:00",
+  "summary": "Do Božića je ostalo točno dvanaest dana, dovoljno da zrno izraste u gust zeleni busen. Treba samo pripaziti na vodu, svjetlo i radijator. Katolička crkva danas slavi svetu Luciju, mučenicu iz Sirakuze na Siciliji.",
+  "image": "https://023.hr/wp-content/uploads/2024/12/20241213122716_019283.webp",
+  "source": "023 portal",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://023.hr/",
+  "face": [
+   33.6,
+   49.1,
+   50.4,
+   57.1
+  ],
+  "face_img": "https://023.hr/wp-content/uploads/2024/12/20241213122716_019283.webp"
+ },
+ {
+  "title": "GDJE U SPIZU? / Danas u Zadru rade sljedeće trgovine…",
+  "link": "https://www.znet.hr/2026/12/13/morate-u-spizu-sutra-u-zadru-rade-sljedece-trgovine/",
+  "date": "2026-12-13T06:50:00+00:00",
+  "summary": "Donosimo raspored rada većih marketa i supermarketa, odnosno trgovačkih lanaca u Zadru u nedjelju 13. prosinca 2026.: BAUHAUS: zatvoreno KAUFLAND: od 7 do 21 EUROSPIN: zatvoreno HEY PARK zatvoreno TOMMY Krešimirova obala 1 – od 7 do 21 Put Bokanjca 37 -od 7 do 21 Bože Peričića 5 – od 8 do 14 KONZUM: Put",
+  "image": "https://www.znet.hr/wp-content/uploads/2025/05/supermarket-435452_1280-1000x600.jpg",
+  "source": "Znet",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.znet.hr/",
+  "face": null,
+  "face_img": "https://www.znet.hr/wp-content/uploads/2025/05/supermarket-435452_1280-1000x600.jpg"
+ },
+ {
+  "title": "U Hrvatsku stiže Betlehemsko svjetlo mira",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/u-hrvatsku-stize-betlehemsko-svjetlo-mira-13058393",
+  "date": "2026-12-13T06:43:53+00:00",
+  "summary": "U Hrvatsku stiže Betlehemsko svjetlo mira. Ispred Zagrebačke katedrale donijet će ga predstavnici Saveza izviđača Hrvatske.&nbsp;",
+  "image": "https://api.hrt.hr/media/8f/f1/pxl-171225-143616046-20261213064341.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/8f/f1/pxl-171225-143616046-20261213064341.webp"
+ },
+ {
   "title": "U Zadru i županiji danas radi 20 trgovina, od Gračaca do Ugljana",
   "link": "https://023.hr/2026/12/u-zadru-i-zupaniji-danas-radi-20-trgovina-od-gracaca-do-ugljana/",
   "date": "2026-12-13T06:06:38+00:00",
@@ -921,7 +987,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/kako-zavrsiti-godinu-sa-stilom-debi-za-reprezentaciju-rusenje-partizana-i-cibone-to-mi-je-bio-san-15774081",
   "date": "2026-12-12T12:03:00+00:00",
   "summary": "Nakon klimavog početka sezone Zadar je proigrao. Blago rečeno. Momčad Stipe Modrića nanizala je osam pobjeda zaredom, kombinirano u ABA ligi i domaćem prvenstvu.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797144077",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797144591",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -935,7 +1001,7 @@
    23.7,
    57.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797144077"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/11/f_40093850_1280.jpg?1797144591"
  },
  {
   "title": "Čistoća refinancira opremu bio-kompostane u Gaženici",
@@ -5121,83 +5187,6 @@
    54.3
   ],
   "face_img": "https://kkzadar.hr/wp-content/uploads/2026/12/cibona-zadar-17-modric.jpg"
- },
- {
-  "title": "ZADAR POKORIO ZAGREB U drami do zadnje sekunde pala i Cibona, plavo-bijeli ostaju nedodirljivi!",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/zadar-pokorio-zagreb-u-drami-do-zadnje-sekunde-pala-i-cibona-plavo-bijeli-ostaju-nedodirljivi/",
-  "date": "2026-12-10T20:03:51+00:00",
-  "summary": "CIBONA – ZADAR 82:85 (18:30, 14:19, 26:15, 24:21). ZAGREB – Dvorana “Dražen Petrović”. Gledatelja: 1.500 SuperSport Premijer liga: 11. kolo.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/hhhg.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   14.3,
-   42.5,
-   3.8,
-   79.4
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/hhhg.jpg"
- },
- {
-  "title": "Mlada Zadranka poezijom napunila kazalište, njezine su pjesme jednu čitateljicu dovele do suza",
-  "link": "https://zadarskilist.novilist.hr/ostalo/mlada-zadranka-poezijom-napunila-kazaliste-njezine-su-pjesme-jednu-citateljicu-dovele-do-suza/",
-  "date": "2026-12-10T19:55:56+00:00",
-  "summary": "Promocije pjesničkih zbirki rijetko pune kazališne dvorane, no predstavljanje pjesničkog prvijenca »Revolucija ljubavi« 27-godišnje Zadranke Mije Bujan u Kazalištu lutaka Zadar pokazalo je da poezija ipak može okupiti brojnu publiku.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12489789.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   40.2,
-   56.3,
-   25.7,
-   74.3
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12489789.jpg"
- },
- {
-  "title": "Zlatna večer matematike u Dubrovniku. Učenici pokazali znanje rješavajući zanimljive zadatke i dešifrirajući skrivene poruke",
-  "link": "https://slobodnadalmacija.hr/dubrovnik/zupanija/dubrovnik/zlatna-vecer-matematike-u-dubrovniku-ucenici-pokazali-znanje-rjesavajuci-zanimljive-zadatke-i-desifrirajuci-skrivene-poruke-1595053",
-  "date": "2026-12-10T19:42:01+00:00",
-  "summary": "Dubrovnik je po treći put bio jedan od domaćina manifestacije Zlatna večer matematike, događanja koje potiče popularizaciju matematike i promiče inovativne pristupe njezinu poučavanju i učenju. Manifestacija se tradicionalno održava istoga dana i u isto vrijeme u šest gradova: Zadru, Šibeniku, Kninu...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999321.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": [
-   28.1,
-   45.0,
-   13.0,
-   79.4
-  ],
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/10/32999321.jpg"
- },
- {
-  "title": "Tko je Dijana Vican? Osam godina vodila je zadarsko Sveučilište, a u njezinu obranu stao i Plenković",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/tko-je-dijana-vican-osam-godina-vodila-je-zadarsko-sveuciliste-a-u-njezinu-obranu-stao-i-plenkovic/",
-  "date": "2026-12-10T19:02:23+00:00",
-  "summary": "Tek nešto više od mjesec dana nakon što je napustila mjesto rektorice Sveučilišta u Zadru, Dijana Vican u studenome 2023. godine završila je u istražnom zatvoru.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/9522335.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   10.8,
-   55.2,
-   51.8,
-   69.6
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/9522335.jpg"
  },
  {
   "title": "Potvrđena optužnica protiv bivše rektorice zadarskog Sveučilišta i građevinara",
