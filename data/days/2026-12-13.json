@@ -579,8 +579,8 @@
 "Zadar"
 ],
 "also": [
-"HRT Radio Zadar",
 "Policija Zadar",
+"HRT Radio Zadar",
 "Slobodna Dalmacija/Zadar",
 "Antena Zadar"
 ]
@@ -598,6 +598,26 @@
 "also": []
 },
 {
+"title": "Vozio pod utjecajem alkohola i izazvao prometnu nesreću, doveden na sud",
+"link": "https://zadarska-policija.gov.hr/vijesti/vozio-pod-utjecajem-alkohola-i-izazvao-prometnu-nesrecu-doveden-na-sud/18985",
+"source": "Policija Zadar",
+"date": "2026-12-13T11:00:00+00:00",
+"summary": "U prometnoj nesreći nastupila je materijalna šteta, policijski službenici su ubrzo pronašli vozača koji je vozilom napustio mjesto događaja",
+"topics": [],
+"also": []
+},
+{
+"title": "Sažetak dnevnih događanja PU zadarske, 13. 12.",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18983/18983",
+"source": "Policija Zadar",
+"date": "2026-12-13T11:00:00+00:00",
+"summary": "",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
 "title": "NOVA NADA ZADARSKOG TAEKWONDOA / Karlo Baričević u prve tri borbe upisao tri pobjede, sa žutim pojasom svladao i nositelja crvenog!",
 "link": "https://www.znet.hr/2026/12/13/nova-nada-zadarskog-taekwondoa-karlo-baricevic-u-prve-tri-borbe-upisao-tri-pobjede-sa-zutim-pojasom-svladao-i-nositelja-crvenog/",
 "source": "Znet",
@@ -611,15 +631,6 @@
 "eZadar",
 "023 portal"
 ]
-},
-{
-"title": "Vozio pod utjecajem alkohola i izazvao prometnu nesreću, doveden na sud",
-"link": "https://zadarska-policija.gov.hr/vijesti/vozio-pod-utjecajem-alkohola-i-izazvao-prometnu-nesrecu-doveden-na-sud/18985",
-"source": "Policija Zadar",
-"date": "2026-12-13T10:45:53.247802+00:00",
-"summary": "U prometnoj nesreći nastupila je materijalna šteta, policijski službenici su ubrzo pronašli vozača koji je vozilom napustio mjesto događaja",
-"topics": [],
-"also": []
 },
 {
 "title": "Tri pozornice, tri koncerta i odlična adventska atmosfera! Zadar sinoć uživao uz Matiju Cveka, Kandžiju i Amorose",
@@ -892,17 +903,6 @@
 "topics": [
 "Otoci",
 "Sport"
-],
-"also": []
-},
-{
-"title": "Sažetak dnevnih događanja PU zadarske, 13. 12.",
-"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18983/18983",
-"source": "Policija Zadar",
-"date": "2026-12-13T09:31:02.734031+00:00",
-"summary": "",
-"topics": [
-"Zadar"
 ],
 "also": []
 },

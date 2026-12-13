@@ -248,7 +248,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/osam-pobjeda-pa-hladan-tus-vienna-sokirala-zadar-u-kresinoj-dvorani-15774377",
   "date": "2026-12-13T18:08:34+00:00",
   "summary": "ZADAR – VIENNA 74:75 (19:21, 21:22, 17:12, 17:20) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 2000. Suci: Klaudjervić, Ćetković, Cehić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797201605",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797201956",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -262,7 +262,7 @@
    1.2,
    97.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797201605"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797201956"
  },
  {
   "title": "PRVI DOMAĆI PORAZ Kraj pozitivne serije, Zadar sam sebi presudio – Vienna kaznila brojne domaće pogreške!",
@@ -837,6 +837,70 @@
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/5614249_20bbn241223191817-stj06168_ff.jpg"
  },
  {
+  "title": "Vozio pod utjecajem alkohola i izazvao prometnu nesreću, doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozio-pod-utjecajem-alkohola-i-izazvao-prometnu-nesrecu-doveden-na-sud/18985",
+  "date": "2026-12-13T11:00:00+00:00",
+  "summary": "U prometnoj nesreći nastupila je materijalna šteta, policijski službenici su ubrzo pronašli vozača koji je vozilom napustio mjesto događaja",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija535.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija535.jpg"
+ },
+ {
+  "title": "Zaustavljen na motociklu - vozio bez položenog vozačkog ispita i odbio test na droge",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zaustavljen-na-motociklu-vozio-bez-polozenog-vozackog-ispita-i-odbio-test-na-droge/18986",
+  "date": "2026-12-13T11:00:00+00:00",
+  "summary": "Zbog počinjenih prekršaja, 34-godišnjak je uz izrečenu zaštitnu mjeru zabrane upravljanja kažnjen i novčanom kaznom od 2.640 eura",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
+ },
+ {
+  "title": "Prometna nesreća s ozlijeđenom osobom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18984/18984",
+  "date": "2026-12-13T11:00:00+00:00",
+  "summary": "U subotu, 12. prosinca oko 15.40 sati u na državnoj cesti DC-27 na području mjesta Budak dogodila se prometna nesreća u kojoj je ozljede zadobila vozačica automobila zadarskih registarskih oznaka",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 13. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18983/18983",
+  "date": "2026-12-13T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg"
+ },
+ {
+  "title": "Vozač odbio alkotestiranje i testiranje na droge",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-odbio-alkotestiranje-i-testiranje-na-droge/18982",
+  "date": "2026-12-13T11:00:00+00:00",
+  "summary": "Policija je vozača isključila iz prometa",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%205.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%205.jpg"
+ },
+ {
   "title": "NOVA NADA ZADARSKOG TAEKWONDOA / Karlo Baričević u prve tri borbe upisao tri pobjede, sa žutim pojasom svladao i nositelja crvenog!",
   "link": "https://www.znet.hr/2026/12/13/nova-nada-zadarskog-taekwondoa-karlo-baricevic-u-prve-tri-borbe-upisao-tri-pobjede-sa-zutim-pojasom-svladao-i-nositelja-crvenog/",
   "date": "2026-12-13T10:56:00+00:00",
@@ -855,18 +919,6 @@
    82.0
   ],
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/433a6d51-b502-4946-9307-840883075ec3-1000x600.jpeg"
- },
- {
-  "title": "Vozio pod utjecajem alkohola i izazvao prometnu nesreću, doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozio-pod-utjecajem-alkohola-i-izazvao-prometnu-nesrecu-doveden-na-sud/18985",
-  "date": "2026-12-13T10:45:53.247802+00:00",
-  "summary": "U prometnoj nesreći nastupila je materijalna šteta, policijski službenici su ubrzo pronašli vozača koji je vozilom napustio mjesto događaja",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija535.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija535.jpg"
  },
  {
   "title": "Tri pozornice, tri koncerta i odlična adventska atmosfera! Zadar sinoć uživao uz Matiju Cveka, Kandžiju i Amorose",
@@ -909,18 +961,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/11/20261102164949_663573.avif"
- },
- {
-  "title": "Zaustavljen na motociklu - vozio bez položenog vozačkog ispita i odbio test na droge",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zaustavljen-na-motociklu-vozio-bez-polozenog-vozackog-ispita-i-odbio-test-na-droge/18986",
-  "date": "2026-12-13T10:31:10.510505+00:00",
-  "summary": "Zbog počinjenih prekršaja, 34-godišnjak je uz izrečenu zaštitnu mjeru zabrane upravljanja kažnjen i novčanom kaznom od 2.640 eura",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
  },
  {
   "title": "Kako će izgledati budućnost cjelodnevne škole u Dalmaciji? Dvije osnovne škole pripremaju čak 116 skupina izvannastavnih aktivnosti",
@@ -1168,20 +1208,6 @@
   "face_img": "https://api.hrt.hr/media/23/b1/velebitski-kanal-20261213094554.webp"
  },
  {
-  "title": "Prometna nesreća s ozlijeđenom osobom",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenom-osobom-18984/18984",
-  "date": "2026-12-13T09:45:47.256214+00:00",
-  "summary": "U subotu, 12. prosinca oko 15.40 sati u na državnoj cesti DC-27 na području mjesta Budak dogodila se prometna nesreća u kojoj je ozljede zadobila vozačica automobila zadarskih registarskih oznaka",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
- },
- {
   "title": "Kante su im bile pred nosom, a smeće su bacali po gradilištu! Čistoća objavila fotografije iz Zadra",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/kante-su-im-bile-pred-nosom-a-smece-su-bacali-po-gradilistu-cistoca-objavila-fotografije-iz-zadra/",
   "date": "2026-12-13T09:45:37+00:00",
@@ -1223,32 +1249,6 @@
   "source_url": "https://www.morski.hr/",
   "face": null,
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/Golfer.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 13. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18983/18983",
-  "date": "2026-12-13T09:31:02.734031+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.3.jpg"
- },
- {
-  "title": "Vozač odbio alkotestiranje i testiranje na droge",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozac-odbio-alkotestiranje-i-testiranje-na-droge/18982",
-  "date": "2026-12-13T09:31:02.734031+00:00",
-  "summary": "Policija je vozača isključila iz prometa",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%205.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%205.jpg"
  },
  {
   "title": "Tri koncerta i blagdanski šušur: Ovako se uživalo na zadarskom Adventu!",
