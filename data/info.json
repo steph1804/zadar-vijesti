@@ -437,8 +437,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-13T11:02:50.445559+00:00",
+  "fetched": "2026-12-13T12:03:38.376477+00:00",
   "items": [
+   {
+    "id": "fw8l2XX3xHE",
+    "title": "Zadarska županija osvojila je dan! 🏆 #shorts",
+    "channel": "Kartolina | geografski kviz",
+    "date": "2026-12-13T11:43:10+00:00",
+    "link": "https://www.youtube.com/watch?v=fw8l2XX3xHE",
+    "image": "https://i.ytimg.com/vi/fw8l2XX3xHE/mqdefault.jpg"
+   },
    {
     "id": "c9wLUH93pXc",
     "title": "VIDA info - Zadarska vlast ponovno okrenula leđa antifašistima",
@@ -550,14 +558,6 @@
     "date": "2026-12-05T12:55:24+00:00",
     "link": "https://www.youtube.com/watch?v=ognhmJ2lPWY",
     "image": "https://i.ytimg.com/vi/ognhmJ2lPWY/mqdefault.jpg"
-   },
-   {
-    "id": "ip_lu0tZiB0",
-    "title": "ZADAR Riva Stroll",
-    "channel": "Bob Zhong",
-    "date": "2026-12-05T08:54:11+00:00",
-    "link": "https://www.youtube.com/watch?v=ip_lu0tZiB0",
-    "image": "https://i.ytimg.com/vi/ip_lu0tZiB0/mqdefault.jpg"
    }
   ]
  }
