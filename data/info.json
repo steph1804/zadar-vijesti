@@ -108,24 +108,7 @@
    "gate": ""
   }
  ],
- "power": [
-  {
-   "day": "14.12.2026",
-   "place": "Kožlovac",
-   "street": "dio mjesta prema Lepurima",
-   "note": "",
-   "time": "09:00 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "14.12.2026",
-   "place": "Zadar",
-   "street": "Put kotarskih serdara",
-   "note": "",
-   "time": "08:30 - 10:30",
-   "unplanned": false
-  }
- ],
+ "power": [],
  "water": [
   {
    "day": "2026-12-13",
