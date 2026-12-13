@@ -128,6 +128,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-13",
+   "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:    • Put Petrića - kućni brojevi od 20 do 51  • Asje Petričić - kućni brojevi od 17 do 41  • Put Nina - kućni broj 73    Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom popodnevnih sati."
+  },
+  {
    "day": "2026-12-09",
    "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., opskrba vodom je privremeno obustavljena u gradu Zadru u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe očekuje se u ranim poslijepodnevnim satima."
   },
@@ -146,10 +150,6 @@
   {
    "day": "2026-12-05",
    "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Golemi, opskrba vodom je privremeno obustavljena u zapadnom dijelu mjesta Privlaka. Radovi na sanaciji oštećenja su u toku i normalizacija vodoopskrbe očekuje se do 14 sati."
-  },
-  {
-   "day": "2026-12-03",
-   "text": "Građevinski radovi tvrtke TIM d.o.o. Nadin planirani za petak 04.12.2026. odgađaju se za ponedjeljak 07.12.2026. U vremenu od 08:00 do 15:00 sati, opskrba vodom će biti privremeno obustavljena u sljedećim mjestima:  • Zemunik Donji  • Smoković  • Murvica – istočno od magistrale  • Murvica Gornja"
   }
  ],
  "reddit": null,
