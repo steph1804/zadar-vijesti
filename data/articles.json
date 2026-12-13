@@ -189,7 +189,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/osam-pobjeda-pa-hladan-tus-vienna-sokirala-zadar-u-kresinoj-dvorani-15774377",
   "date": "2026-12-13T18:08:34+00:00",
   "summary": "ZADAR – VIENNA 74:75 (19:21, 21:22, 17:12, 17:20) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 2000. Suci: Klaudjervić, Ćetković, Cehić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797190243",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797190761",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -203,7 +203,7 @@
    1.2,
    97.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797190243"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797190761"
  },
  {
   "title": "PRVI DOMAĆI PORAZ Kraj pozitivne serije, Zadar sam sebi presudio – Vienna kaznila brojne domaće pogreške!",
@@ -317,6 +317,27 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261213182811_480724.avif"
+ },
+ {
+  "title": "CONFERENCE CUP Vaterpolisti Zadra se porazom od moćnog Vasasa oprostili od Europe",
+  "link": "https://sport023.hr/2026/12/13/conference-cup-vk-zadar-vasas/",
+  "date": "2026-12-13T17:29:00+00:00",
+  "summary": "U trećem kolu Conference Cupa vaterpolisti Zadra 1952 danas su na Višnjiku poraženi od moćnog mađarskog Vasasa rezultatom 18:23. Oba... Objava CONFERENCE CUP Vaterpolisti Zadra se porazom od moćnog Vasasa oprostili od Europe pojavila se prvi puta na Sport023.",
+  "image": "https://sport023.hr/wp-content/uploads/2026/12/vk-zadar-1952-conference-cup-12-26-2.jpg",
+  "source": "Sport023",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sport023.hr/",
+  "face": [
+   21.1,
+   56.5,
+   0.8,
+   91.7
+  ],
+  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/vk-zadar-1952-conference-cup-12-26-2.jpg"
  },
  {
   "title": "SENZACIONALAN USPJEH Biciklisti iz Posedarja pokorili Hrvatsku u dvije discipline, osvojili trostruku krunu i čak 52 medalje",
@@ -5159,18 +5180,6 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/DROGA/marihuana%20(1).jpg"
- },
- {
-  "title": "Osumnjičen za krađu mobitela",
-  "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-kradju-mobitela-18969/18969",
-  "date": "2026-12-11T11:00:00+00:00",
-  "summary": "Tijekom kriminalističkog istraživanja je mobitel oduzet i vraćen vlasnici, a protiv 38-godišnjaka je podnijeta kaznena prijava nadležnom državnom odvjetništvu",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2035.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2035.jpg"
  },
  {
   "title": "U tijeku pripreme za obilježavanje 34. obljetnice VRO Maslenica: središnja svečanost 21. siječnja",
