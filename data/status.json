@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:01:17.856722+00:00",
+ "updated": "2026-12-13T22:15:51.162307+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -66,17 +66,21 @@
   },
   {
    "name": "SC Višnjik",
-   "count": 9,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://visnjik.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error [Errno 111] Connection refused>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -87,10 +91,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -145,10 +151,12 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Index.hr",
@@ -236,7 +244,7 @@
   },
   {
    "name": "Dalmacija Danas",
-   "count": 11,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
