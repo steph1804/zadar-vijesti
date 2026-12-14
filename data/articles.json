@@ -1,5 +1,39 @@
 [
  {
+  "title": "Krševan Klarica: Košarkaš Zadra koji uspješno igra i studentsku utakmicu",
+  "link": "https://www.vecernji.hr/sport/krsevan-klarica-kosarkas-zadra-koji-uspjesno-igra-i-studentsku-utakmicu-2021050",
+  "date": "2026-12-14T08:08:00+00:00",
+  "summary": "",
+  "image": "https://www.vecernji.hr/media/img/5a/84/7d9032d468038b952759.jpeg",
+  "source": "Večernji list",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://www.vecernji.hr/",
+  "face": null,
+  "face_img": "https://www.vecernji.hr/media/img/5a/84/7d9032d468038b952759.jpeg"
+ },
+ {
+  "title": "Kad Zadranke izađu u grad, pogledi se sami okreću: Evo tko je sve uživao u koncertnoj večeri",
+  "link": "https://net.hr/hot/paparazzi/advent-u-zadru-12-12-2026-brojne-zadranke-uzivale-u-koncertnoj-veceri-27055bd8-f792-11f1-96ed-9600040c8f8e",
+  "date": "2026-12-14T08:02:19+00:00",
+  "summary": "",
+  "image": "https://net.hr/media/2026/12/14/1653683/H-bcad8208-082e-4eab-b086-f7d99dd77d02-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": [
+   8.4,
+   46.8,
+   31.5,
+   79.0
+  ],
+  "face_img": "https://net.hr/media/2026/12/14/1653683/H-bcad8208-082e-4eab-b086-f7d99dd77d02-1200.webp"
+ },
+ {
   "title": "Svečano na Sveučilištu u Zadru, pogledajte tko je sve zaslužio diplomu Kulture i turizma",
   "link": "https://ezadar.net.hr/info/3594939/svecano-na-sveucilistu-u-zadru-pogledajte-tko-je-sve-zasluzio-diplomu-kulture-i-turizma/",
   "date": "2026-12-14T07:50:00+00:00",
@@ -789,7 +823,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/osam-pobjeda-pa-hladan-tus-vienna-sokirala-zadar-u-kresinoj-dvorani-15774377",
   "date": "2026-12-13T18:08:34+00:00",
   "summary": "ZADAR – VIENNA 74:75 (19:21, 21:22, 17:12, 17:20) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 2000. Suci: Klaudjervić, Ćetković, Cehić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797234048",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797235371",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -803,7 +837,7 @@
    1.2,
    97.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797234048"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/13/f_40093864_1280.jpg?1797235371"
  },
  {
   "title": "PRVI DOMAĆI PORAZ Kraj pozitivne serije, Zadar sam sebi presudio – Vienna kaznila brojne domaće pogreške!",
@@ -5171,40 +5205,6 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11342519.jpg"
- },
- {
-  "title": "Od dobrog tima do boljih rezultata: U Zadru održana radionica za poduzetnike",
-  "link": "https://ezadar.net.hr/biznis/3594402/od-dobrog-tima-do-boljih-rezultata-u-zadru-odrzana-radionica-za-poduzetnike/",
-  "date": "2026-12-11T14:19:39+00:00",
-  "summary": "Ustanova INOVAcija održala edukativnu radionicu „Organizacija poslovanja poduzeća“ U organizaciji Ustanove INOVAcija 8. prosinca 2026. godine u Centru za kreativne industrije u Zadru održana je edukativna radionica „Organizacija poslovanja poduzeća“,",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/20261208_112836-23bd2e56859f92b739cbac16-1052x696-87be6cf522622779cf6f0a96.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   47.9,
-   64.3,
-   23.3,
-   90.0
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/20261208_112836-23bd2e56859f92b739cbac16-1052x696-87be6cf522622779cf6f0a96.jpg"
- },
- {
-  "title": "SUDSKI EPILOG Slovak osuđen na 11 godina zatvora zbog zločina koji je prošle godine zgrozio zadarsku javnost",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/sudski-epilog-slovak-osuden-na-11-godina-zatvora-zbog-zlocina-koji-je-prosle-godine-zgrozio-zadarsku-javnost/",
-  "date": "2026-12-11T14:00:38+00:00",
-  "summary": "Slučaj s početka srpnja prošle godine, koji je zgrozio hrvatsku javnost, kada je u unajmljenom apartmanu u Pakoštanima po nacionalnosti Slovak svoju nevjenčanu suprugu i sunarodnjakinju najprije brutalno prebio, nakon čega u sljedeća 24 sata praktično nije provjerio u kakvom je ona stanju, da bi ona u tom apartmanu…",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11290147.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11290147.jpg"
  },
  {
   "title": "U Gradskoj loži otvoren Adventski sajam rukotvorina",
