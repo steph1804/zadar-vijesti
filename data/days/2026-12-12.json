@@ -59,9 +59,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"KK Zadar"
-]
+"also": []
 },
 {
 "title": "Ražančani traže drukčija rješenja za otpadne vode! Na skupu predstavljene ekološki prihvatljivije alternative",
@@ -461,9 +459,7 @@
 "topics": [
 "Zadar"
 ],
-"also": [
-"Zadarski list"
-]
+"also": []
 },
 {
 "title": "Trener Cibone objasnio poraz: Ušli smo previše opušteno i bili prelijeni",
@@ -513,8 +509,7 @@
 ],
 "also": [
 "Zadarski list",
-"Znet",
-"Antena Zadar"
+"Znet"
 ]
 },
 {
@@ -805,7 +800,10 @@
 "topics": [
 "Zadar"
 ],
-"also": []
+"also": [
+"023 portal",
+"HRT Radio Zadar"
+]
 },
 {
 "title": "HZJZ ponovno testirao vodu iz Like: Evo rezultata",
@@ -874,6 +872,7 @@
 "Zadar"
 ],
 "also": [
+"Dalmacija News",
 "Antena Zadar"
 ]
 },
@@ -1138,7 +1137,6 @@
 ],
 "also": [
 "eZadar",
-"Znet",
 "SC Višnjik"
 ]
 },

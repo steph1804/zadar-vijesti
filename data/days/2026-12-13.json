@@ -581,8 +581,7 @@
 "also": [
 "Policija Zadar",
 "HRT Radio Zadar",
-"Slobodna Dalmacija/Zadar",
-"Antena Zadar"
+"Slobodna Dalmacija/Zadar"
 ]
 },
 {
@@ -603,6 +602,15 @@
 "source": "Policija Zadar",
 "date": "2026-12-13T11:00:00+00:00",
 "summary": "U prometnoj nesreći nastupila je materijalna šteta, policijski službenici su ubrzo pronašli vozača koji je vozilom napustio mjesto događaja",
+"topics": [],
+"also": []
+},
+{
+"title": "Zaustavljen na motociklu - vozio bez položenog vozačkog ispita i odbio test na droge",
+"link": "https://zadarska-policija.gov.hr/vijesti/zaustavljen-na-motociklu-vozio-bez-polozenog-vozackog-ispita-i-odbio-test-na-droge/18986",
+"source": "Policija Zadar",
+"date": "2026-12-13T11:00:00+00:00",
+"summary": "Zbog počinjenih prekršaja, 34-godišnjak je uz izrečenu zaštitnu mjeru zabrane upravljanja kažnjen i novčanom kaznom od 2.640 eura",
 "topics": [],
 "also": []
 },
@@ -682,15 +690,6 @@
 "eZadar",
 "Antena Zadar"
 ]
-},
-{
-"title": "Zaustavljen na motociklu - vozio bez položenog vozačkog ispita i odbio test na droge",
-"link": "https://zadarska-policija.gov.hr/vijesti/zaustavljen-na-motociklu-vozio-bez-polozenog-vozackog-ispita-i-odbio-test-na-droge/18986",
-"source": "Policija Zadar",
-"date": "2026-12-13T10:31:10.510505+00:00",
-"summary": "Zbog počinjenih prekršaja, 34-godišnjak je uz izrečenu zaštitnu mjeru zabrane upravljanja kažnjen i novčanom kaznom od 2.640 eura",
-"topics": [],
-"also": []
 },
 {
 "title": "Kako će izgledati budućnost cjelodnevne škole u Dalmaciji? Dvije osnovne škole pripremaju čak 116 skupina izvannastavnih aktivnosti",
