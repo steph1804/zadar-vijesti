@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:45:56.719978+00:00",
+ "updated": "2026-12-14T02:01:22.911927+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -17,7 +17,7 @@
   },
   {
    "name": "Slobodna Dalmacija/Zadar",
-   "count": 30,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
@@ -45,10 +45,12 @@
   },
   {
    "name": "023 portal",
-   "count": 4,
-   "ok": true,
-   "feed": null,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "feed": "https://023.hr/feed/",
+   "errors": [
+    "https://023.hr/feed/: The read operation timed out"
+   ]
   },
   {
    "name": "Sport023",
@@ -73,10 +75,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -87,12 +91,10 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
@@ -189,10 +191,13 @@
   },
   {
    "name": "Net.hr",
-   "count": 1,
-   "ok": true,
-   "feed": null,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "feed": "https://net.hr/feed/najnovije",
+   "errors": [
+    "http://net.hr/najnovije/rss.xml: The read operation timed out",
+    "https://net.hr/feed/najnovije: HTTP Error 404: Not Found"
+   ]
   },
   {
    "name": "Telegram",
