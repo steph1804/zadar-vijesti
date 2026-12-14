@@ -1,12 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
-   "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
-   "date": "2026-12-11T18:15:02+00:00",
-   "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -43,8 +36,8 @@
    "via": "",
    "time": "2026-12-14T06:30:00",
    "est": "2026-12-14T06:30:00",
-   "act": "",
-   "status": "",
+   "act": "2026-12-14T06:23:00",
+   "status": "Departed",
    "gate": "05"
   },
   {
@@ -54,9 +47,9 @@
    "city": "Munich",
    "via": "",
    "time": "2026-12-14T15:10:00",
-   "est": "2026-12-14T15:10:00",
-   "act": "",
-   "status": "",
+   "est": "2026-12-14T15:02:00",
+   "act": "2026-12-14T14:57:00",
+   "status": "Landed",
    "gate": ""
   },
   {
@@ -67,9 +60,9 @@
    "via": "Pula",
    "time": "2026-12-14T15:40:00",
    "est": "2026-12-14T15:40:00",
-   "act": "",
-   "status": "",
-   "gate": ""
+   "act": "2026-12-14T15:32:24",
+   "status": "Departed",
+   "gate": "05"
   },
   {
    "dir": "dolazak",
