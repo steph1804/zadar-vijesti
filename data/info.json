@@ -441,7 +441,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-14T07:03:38.057001+00:00",
+  "fetched": "2026-12-14T08:03:34.100893+00:00",
   "items": [
    {
     "id": "sOkJG0DDhlU",
@@ -466,6 +466,14 @@
     "date": "2026-12-11T13:00:13+00:00",
     "link": "https://www.youtube.com/watch?v=c9wLUH93pXc",
     "image": "https://i.ytimg.com/vi/c9wLUH93pXc/mqdefault.jpg"
+   },
+   {
+    "id": "-DIRN4pJ_58",
+    "title": "80  Obljetnica oslobođenja Zadra ispravak 2",
+    "channel": "Antifasisti Grada Zadra",
+    "date": "2026-12-10T15:58:33+00:00",
+    "link": "https://www.youtube.com/watch?v=-DIRN4pJ_58",
+    "image": "https://i.ytimg.com/vi/-DIRN4pJ_58/mqdefault.jpg"
    },
    {
     "id": "FMFa6393zOE",
@@ -554,14 +562,6 @@
     "date": "2026-12-05T12:55:24+00:00",
     "link": "https://www.youtube.com/watch?v=ognhmJ2lPWY",
     "image": "https://i.ytimg.com/vi/ognhmJ2lPWY/mqdefault.jpg"
-   },
-   {
-    "id": "ip_lu0tZiB0",
-    "title": "ZADAR Riva Stroll",
-    "channel": "Bob Zhong",
-    "date": "2026-12-05T08:54:11+00:00",
-    "link": "https://www.youtube.com/watch?v=ip_lu0tZiB0",
-    "image": "https://i.ytimg.com/vi/ip_lu0tZiB0/mqdefault.jpg"
    }
   ]
  }
