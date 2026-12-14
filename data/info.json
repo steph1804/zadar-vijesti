@@ -132,6 +132,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-14",
+   "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u ulici Put Petrića - kućni brojevi 28 A, B, C i 30 A, B, C, D.  Ekipe Vodovoda nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom prijepodnevnih sati."
+  },
+  {
    "day": "2026-12-13",
    "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:    • Put Petrića - kućni brojevi od 20 do 51  • Asje Petričić - kućni brojevi od 17 do 41  • Put Nina - kućni broj 73    Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom popodnevnih sati."
   },
@@ -150,10 +154,6 @@
   {
    "day": "2026-12-07",
    "text": "Zbog sanacije kvara nastalog prilikom izvođenja građevinskih radova od strane tvrtke Cestogradnja d.o.o.,   u naselju Srb, opskrba vodom je privremeno obustavljena.   Radovi na sanaciji su u toku i normalizacija vodoopskrbe očekuje se do 14 sati."
-  },
-  {
-   "day": "2026-12-05",
-   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Golemi, opskrba vodom je privremeno obustavljena u zapadnom dijelu mjesta Privlaka. Radovi na sanaciji oštećenja su u toku i normalizacija vodoopskrbe očekuje se do 14 sati."
   }
  ],
  "reddit": null,
@@ -441,7 +441,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-14T06:03:29.998857+00:00",
+  "fetched": "2026-12-14T07:03:38.057001+00:00",
   "items": [
    {
     "id": "sOkJG0DDhlU",
