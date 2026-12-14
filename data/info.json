@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
+   "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
+   "date": "2026-12-11T18:15:02+00:00",
+   "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -89,7 +96,40 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "14.12.2026",
+   "place": "Kožlovac",
+   "street": "dio mjesta prema Lepurima",
+   "note": "",
+   "time": "09:00 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "14.12.2026",
+   "place": "Zadar",
+   "street": "Put kotarskih serdara",
+   "note": "",
+   "time": "08:30 - 10:30",
+   "unplanned": false
+  },
+  {
+   "day": "15.12.2026",
+   "place": "Zadar",
+   "street": "Jakova Gotovca",
+   "note": "",
+   "time": "08:30 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "15.12.2026",
+   "place": "Sukošan",
+   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-14",
@@ -401,7 +441,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-14T19:02:42.376970+00:00",
+  "fetched": "2026-12-14T20:03:37.926471+00:00",
   "items": [
    {
     "id": "sOkJG0DDhlU",
