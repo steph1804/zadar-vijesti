@@ -1,12 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Linije u prekidu, 15.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-15122026",
-   "date": "2026-12-15T07:16:00+00:00",
-   "summary": "Red plovidbe u utorak, 15.12.2026"
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -84,72 +77,7 @@
    "gate": ""
   }
  ],
- "power": [
-  {
-   "day": "15.12.2026",
-   "place": "Sukošan",
-   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "15.12.2026",
-   "place": "Sukošan",
-   "street": "sv.Martina,7 Domobranske pukovnije HV,Kosmatac",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "15.12.2026",
-   "place": "Zadar",
-   "street": "Jakova Gotovca",
-   "note": "",
-   "time": "08:30 - 11:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "Povremeni prekidi",
-   "time": "08:30 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Rtina",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "08:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Kožino",
-   "street": "Put Jadra",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Donje Raštane",
-   "street": "centar mjesta",
-   "note": "",
-   "time": "08:00 - 12:30",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Medviđa",
-   "street": "Gornji Mršići",
-   "note": "",
-   "time": "08:30 - 15:00",
-   "unplanned": false
-  }
- ],
+ "power": [],
  "water": [
   {
    "day": "2026-12-15",
