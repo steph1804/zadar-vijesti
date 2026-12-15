@@ -88,15 +88,7 @@
   {
    "day": "15.12.2026",
    "place": "Sukošan",
-   "street": "",
-   "note": "predio prema pruzi - popravak kabela",
-   "time": "14:00 - 15:30",
-   "unplanned": true
-  },
-  {
-   "day": "15.12.2026",
-   "place": "Sukošan",
-   "street": "sv.Martina,7 Domobranske pukovnije HV,Kosmatac",
+   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
    "note": "",
    "time": "08:30 - 12:00",
    "unplanned": false
@@ -104,7 +96,7 @@
   {
    "day": "15.12.2026",
    "place": "Sukošan",
-   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
+   "street": "sv.Martina,7 Domobranske pukovnije HV,Kosmatac",
    "note": "",
    "time": "08:30 - 12:00",
    "unplanned": false
