@@ -205,6 +205,7 @@
   article:hover h2 a { color: var(--accent); }
   .body p { margin: 0; color: var(--muted); font-size: .89rem; display: -webkit-box; -webkit-line-clamp: 3;
             -webkit-box-orient: vertical; overflow: hidden; }
+  .meta .reads { color: var(--muted); font-size: .78rem; white-space: nowrap; }
   .also { position: relative; z-index: 1; font-size: .78rem; color: var(--muted); }
   .foot { margin-top: auto; padding-top: 4px; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
   .more { position: relative; z-index: 1; font-size: .8rem; font-weight: 700; text-decoration: none; }
@@ -250,7 +251,7 @@
   article.ov a.img::after { content: ""; position: absolute; inset: 0;
     background: linear-gradient(180deg, rgba(5,12,20,0) 25%, rgba(5,12,20,.55) 55%, rgba(5,12,20,.92) 100%); }
   article.ov .body { position: relative; color: #fff; padding: 18px 20px 20px; flex: none; }
-  article.ov .meta, article.ov .meta b, article.ov .also { color: rgba(255,255,255,.85); }
+  article.ov .meta, article.ov .meta b, article.ov .meta .reads, article.ov .also { color: rgba(255,255,255,.85); }
   article.ov .also a { color: #fff; }
   article.ov h2 { font-size: 1.2rem; line-height: 1.25; text-shadow: 0 1px 12px rgba(0,0,0,.35); }
   @media (hover: hover) { article.ov:hover h2 a { color: #fff; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; } }
@@ -571,6 +572,23 @@ function favicon(link) {
 // Rubrika za boju kartice: prva osim Zadra (Zadar je zadana plava).
 const topicOf = a => (a.topics || []).find(t => t !== "Zadar") || null;
 
+// Broj čitanja vlastitih članaka (GoatCounter, bez kolačića). Jedan upit po članku, rezultat se pamti.
+const readsCache = {};
+const readsLabel = n => {
+  const d = n % 10, h = n % 100;
+  return `${n.toLocaleString("hr-HR")} ${d === 1 && h !== 11 ? "čitanje" : d >= 2 && d <= 4 && (h < 12 || h > 14) ? "čitanja" : "čitanja"}`;
+};
+function readsEl(link) {
+  const code = DATA.settings && DATA.settings.goatcounter;
+  const span = el("span", { class: "reads", hidden: "" });
+  if (!code) return span;
+  let path; try { path = new URL(link).pathname; } catch (e) { return span; }
+  readsCache[path] = readsCache[path] || fetch(`https://${code}.goatcounter.com/counter/${encodeURIComponent(path)}.json`)
+    .then(r => r.ok ? r.json() : null).then(d => d ? parseInt(String(d.count).replace(/\D/g, ""), 10) : 0).catch(() => 0);
+  readsCache[path].then(n => { if (n > 0) { span.textContent = readsLabel(n); span.hidden = false; } });
+  return span;
+}
+
 function card(a, kind) {
   // Vlastiti članci (izvor idassa.click) otvaraju se u istom prozoru, ostali na portalu u novom.
   const link = a.own ? { href: a.link } : { href: a.link, target: "_blank", rel: "noopener" };
@@ -596,6 +614,7 @@ function card(a, kind) {
     el("div", { class: "meta" }, el("span", { class: "src" }, favicon(a.link), el("b", {}, a.source)),
       el("time", { datetime: a.date, title: fmt.format(new Date(a.date)) }, ago(a.date)),
       a.promo ? el("span", { class: "promo", title: "Promotivni sadržaj" }, "Promo") : null,
+      a.own ? readsEl(a.link) : null,
       topic && !a.promo ? el("span", { class: "tag", "data-t": topic }, topic) : null),
     el("h2", {}, el("a", link, a.title)),
     a.summary && !fold(a.summary).startsWith(fold(a.title)) ? el("p", {}, a.summary) : null,

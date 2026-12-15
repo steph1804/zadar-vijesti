@@ -1348,7 +1348,7 @@ def cf_beacon(settings):
             f"data-cf-beacon='{{\"token\": \"{tok}\"}}'></script>")
 
 
-def view_counter(settings, minimum=10):
+def view_counter(settings, minimum=1):
     """GoatCounter (bez kolačića): broji posjet članku i prikazuje broj čitanja kad ih je barem `minimum`."""
     code = re.sub(r"[^a-z0-9-]", "", (settings.get("goatcounter") or "").lower())
     if not code:
@@ -1358,7 +1358,7 @@ def view_counter(settings, minimum=10):
             f'fetch("https://{code}.goatcounter.com/counter/"+encodeURIComponent(p)+".json")'
             '.then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;'
             'var n=parseInt(String(d.count).replace(/\\D/g,""),10);'
-            f'if(n>={minimum}){{v.querySelector("b").textContent=n.toLocaleString("hr-HR");v.hidden=false}}}}).catch(function(){{}})}})()</script>')
+            f'if(n>={minimum}){{var d=n%10,h=n%100;v.querySelector("b").textContent=n.toLocaleString("hr-HR");v.lastChild.textContent=(d===1&&h!==11)?" čitanje":" čitanja";v.hidden=false}}}}).catch(function(){{}})}})()</script>')
 
 
 def write_posts(posts, site_url, settings, news=(), wordmark=""):
