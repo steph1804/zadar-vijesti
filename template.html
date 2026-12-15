@@ -589,6 +589,36 @@ function readsEl(link) {
   return span;
 }
 
+// Klikovi na vijesti drugih portala: svaki klik s idassa.click broji se u GoatCounteru kao događaj
+// "klik-<kod linka>", a kartica pokazuje broj tek kad se pojavi na ekranu (manje upita).
+const clickPath = link => { let h = 5381; for (const ch of link) h = ((h << 5) + h + ch.codePointAt(0)) >>> 0; return "klik-" + h.toString(36); };
+const clicksLabel = n => {
+  const d = n % 10, h = n % 100;
+  return `${n.toLocaleString("hr-HR")} ${d === 1 && h !== 11 ? "klik" : d >= 2 && d <= 4 && (h < 12 || h > 14) ? "klika" : "klikova"}`;
+};
+const clicksSeen = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  clicksSeen.unobserve(e.target);
+  const span = e.target.querySelector(".reads[data-path]");
+  if (!span) return;
+  const code = DATA.settings.goatcounter, path = span.dataset.path;
+  readsCache[path] = readsCache[path] || fetch(`https://${code}.goatcounter.com/counter/${encodeURIComponent(path)}.json`)
+    .then(r => r.ok ? r.json() : null).then(d => d ? parseInt(String(d.count).replace(/\D/g, ""), 10) : 0).catch(() => 0);
+  readsCache[path].then(n => { if (n > 0) { span.textContent = clicksLabel(n); span.hidden = false; } });
+}), { rootMargin: "200px" });
+function clicksEl(a) {
+  const code = DATA.settings && DATA.settings.goatcounter;
+  if (!code) return null;
+  return el("span", { class: "reads", hidden: "", "data-path": clickPath(a.link) });
+}
+function countClick(a) {
+  const path = clickPath(a.link);
+  try {
+    if (window.goatcounter && goatcounter.count) goatcounter.count({ path, title: `${a.source}: ${a.title}`.slice(0, 200), event: true });
+  } catch (e) {}
+  delete readsCache[path];
+}
+
 function card(a, kind) {
   // Vlastiti članci (izvor idassa.click) otvaraju se u istom prozoru, ostali na portalu u novom.
   const link = a.own ? { href: a.link } : { href: a.link, target: "_blank", rel: "noopener" };
@@ -614,7 +644,7 @@ function card(a, kind) {
     el("div", { class: "meta" }, el("span", { class: "src" }, favicon(a.link), el("b", {}, a.source)),
       el("time", { datetime: a.date, title: fmt.format(new Date(a.date)) }, ago(a.date)),
       a.promo ? el("span", { class: "promo", title: "Promotivni sadržaj" }, "Promo") : null,
-      a.own ? readsEl(a.link) : null,
+      a.own ? readsEl(a.link) : clicksEl(a),
       topic && !a.promo ? el("span", { class: "tag", "data-t": topic }, topic) : null),
     el("h2", {}, el("a", link, a.title)),
     a.summary && !fold(a.summary).startsWith(fold(a.title)) ? el("p", {}, a.summary) : null,
@@ -622,6 +652,8 @@ function card(a, kind) {
     el("div", { class: "foot" },
       el("a", { ...link, class: "more" }, a.own ? "Pročitaj članak →" : `Pročitaj na ${a.source} →`),
       shareBtn(a))));
+  if (!a.own && c.querySelector(".reads[data-path]")) clicksSeen.observe(c);
+  if (!a.own) c.addEventListener("click", ev => { const l = ev.target.closest("a"); if (l && l.getAttribute("href") === a.link) countClick(a); });
   return c;
 }
 
