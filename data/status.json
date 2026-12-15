@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:45:52.426045+00:00",
+ "updated": "2026-12-15T06:01:23.053292+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -80,12 +80,10 @@
   },
   {
    "name": "Grad Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.grad-zadar.hr/rss/vijesti-s-pocetne-stranice-0.xml: The read operation timed out"
-   ]
+   "errors": []
   },
   {
    "name": "Zadarska županija",

@@ -1,5 +1,39 @@
 [
  {
+  "title": "Utorak u Zadru donosi sunčano vrijeme uz “friško” jutro",
+  "link": "https://ezadar.net.hr/info/3595051/utorak-u-zadru-donosi-suncano-vrijeme-uz-frisko-jutro/",
+  "date": "2026-12-15T06:00:00+00:00",
+  "summary": "Donosimo vremensku prognozu za Zadar za današnji utorak",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000102113-10c865df1a0627593c4b3bc1-1052x696.jpg"
+ },
+ {
+  "title": "Gotovo sedam tisuća građana Zadarske županije u blokadi, dugovi jako narasli",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/gotovo-sedam-tisuca-gradana-zadarske-zupanije-u-blokadi-dugovi-jako-narasli/",
+  "date": "2026-12-15T05:59:05+00:00",
+  "summary": "Dok se na području Zadarske županije bilježe investicije vrijedne stotine milijuna eura, grade nove stambene zgrade i ulaže u turističke kapacitete, gotovo sedam tisuća njezinih stanovnika ima problema s podmirivanjem dospjelih financijskih obveza.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Untitled.png",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   0.0,
+   19.8,
+   32.8,
+   46.8
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Untitled.png"
+ },
+ {
   "title": "Sukošan i Gotovčeva ulica u Zadru prijepodne bez struje, a Gračac do podneva bez vode",
   "link": "https://023.hr/2026/12/sukosan-i-gotovceva-ulica-u-zadru-prijepodne-bez-struje-a-gracac-do-podneva-bez-vode/",
   "date": "2026-12-15T05:17:31+00:00",
@@ -5185,40 +5219,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/utorak-Covjek-iza-price-1.jpg"
- },
- {
-  "title": "Žutim pojasom svladao crveni! Ovaj mladi Zadranin još ne zna za poraz",
-  "link": "https://ezadar.net.hr/sport/3594656/zutim-pojasom-svladao-crveni-ovaj-mladi-zadranin-jos-ne-zna-za-poraz/",
-  "date": "2026-12-12T15:00:00+00:00",
-  "summary": "Tri borbe u životu – tri pobjede! Mladi Karlo Baričević tek je zakoračio u natjecateljski svijet taekwondoa, a već na svojim prvim natjecateljskim nastupima ostvario je rezultat vrijedan posebne pozornosti.",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/433a6d51-b502-4946-9307-840883075ec3-a380658d48a471f0e8736d99-1052x696-3efcf366602f5825b8c5f2e8.jpeg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   16.0,
-   47.8,
-   35.4,
-   82.3
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/433a6d51-b502-4946-9307-840883075ec3-a380658d48a471f0e8736d99-1052x696-3efcf366602f5825b8c5f2e8.jpeg"
- },
- {
-  "title": "Nesvakidašnja subota u Zadru: Neven i Dražen prihvatili se čišćenja zvonika sv. Stošije",
-  "link": "https://ezadar.net.hr/info/3594715/nesvakidasnja-subota-u-zadru-neven-i-drazen-prihvatili-se-ciscenja-zvonika-sv-stosije/",
-  "date": "2026-12-12T14:55:00+00:00",
-  "summary": "Popeti se na zvonik sv. Stošije jedno je, ali prekoračiti njegov kameni zid i krenuti se spuštati s vanjske strane sasvim je druga priča. Pogledajte kakvog su se posla ove",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/bb1_7966-1a6517995404ede570e623be-1052x696-7d84d4248ecb986fa4ff0137.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bb1_7966-1a6517995404ede570e623be-1052x696-7d84d4248ecb986fa4ff0137.jpg"
  },
  {
   "title": "HZJZ ponovno testirao vodu iz Like: Evo rezultata",
