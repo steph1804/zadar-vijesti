@@ -842,25 +842,6 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/15/33027217.jpg"
  },
  {
-  "title": "U Policijskoj upravi zadarskoj svečano uručene Spomenice domovinske zahvalnosti",
-  "link": "https://zadarska-policija.gov.hr/vijesti/u-policijskoj-upravi-zadarskoj-svecano-urucene-spomenice-domovinske-zahvalnosti/18991",
-  "date": "2026-12-15T13:42:29.277142+00:00",
-  "summary": "Zahvala za trud, rad i doprinos policijskim službenicama i službenicima",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/nagrade1.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": [
-   27.1,
-   47.8,
-   5.0,
-   93.9
-  ],
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/nagrade1.jpg"
- },
- {
   "title": "BLAGDANSKA AKCIJA Sklonište za životinje, kalendar i apel protiv korištenja pirotehnike",
   "link": "https://www.antenazadar.hr/clanak/2026/12/blagdanska-akcija-skloniste-za-zivotinje-kalendar-i-apel-protiv-koristenja-pirotehnike/",
   "date": "2026-12-15T13:35:05+00:00",
@@ -1169,6 +1150,25 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261215121130_990049.avif"
  },
  {
+  "title": "U Policijskoj upravi zadarskoj svečano uručene Spomenice domovinske zahvalnosti",
+  "link": "https://zadarska-policija.gov.hr/vijesti/u-policijskoj-upravi-zadarskoj-svecano-urucene-spomenice-domovinske-zahvalnosti/18991",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "Zahvala za trud, rad i doprinos policijskim službenicama i službenicima",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/nagrade1.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   27.1,
+   47.8,
+   5.0,
+   93.9
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/nagrade1.jpg"
+ },
+ {
   "title": "U ovoj zadarskoj knjižnici svaka je knjiga čovjek, a svaka priča stvarna!",
   "link": "https://ezadar.net.hr/info/3594401/u-ovoj-zadarskoj-knjiznici-svaka-je-knjiga-covjek-a-svaka-prica-stvarna/",
   "date": "2026-12-15T11:00:00+00:00",
@@ -1186,6 +1186,46 @@
    88.4
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/a65ed37c41e076c83eb110beab166929-view_article_new.jpg"
+ },
+ {
+  "title": "Od vozača koji je odbio alkotestiranje i test na droge, oduzet amfetamin",
+  "link": "https://zadarska-policija.gov.hr/vijesti/od-vozaca-koji-je-odbio-alkotestiranje-i-test-na-droge-oduzet-amfetamin/18994",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "Nakon saslušanja na sudu okrivljeniku je određeno zadržavanje u trajanju od 10 dana nakon čega je odveden u Zatvor u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
+ },
+ {
+  "title": "Upravljao automobilom prije položenog vozačkog ispita",
+  "link": "https://zadarska-policija.gov.hr/vijesti/upravljao-automobilom-prije-polozenog-vozackog-ispita-18993/18993",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "Zbog počinjenog prekršaja 45-godišnjak je sankcioniran novčanom kaznom i zaštitnom mjerom zabrane upravljanja motornim vozilima B kategorije",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 15. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18992/18992",
+  "date": "2026-12-15T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
  },
  {
   "title": "NOVO MJESTO ZA IGRU Ričine dobile novo igralište inspirirano mediteranskom biljkom",
@@ -1669,20 +1709,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/178170e74651b92c5ebb0f2c11e3d9fa-view_article_new.jpg"
  },
  {
-  "title": "Od vozača koji je odbio alkotestiranje i test na droge, oduzet amfetamin",
-  "link": "https://zadarska-policija.gov.hr/vijesti/od-vozaca-koji-je-odbio-alkotestiranje-i-test-na-droge-oduzet-amfetamin/18994",
-  "date": "2026-12-15T09:03:12.107302+00:00",
-  "summary": "Nakon saslušanja na sudu okrivljeniku je određeno zadržavanje u trajanju od 10 dana nakon čega je odveden u Zatvor u Zadru",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
- },
- {
   "title": "Dječji vrtić Lastavica ugostio “Betlehemsku ovčicu” i Djeda Božićnjaka",
   "link": "https://www.nasiskolji.hr/2026/12/15/bozicna-priredba-betlehemska-ovcica-djecjeg-vrtica-lastavica/",
   "date": "2026-12-15T08:47:22+00:00",
@@ -1701,32 +1727,6 @@
    74.5
   ],
   "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/1P8A3802_1575x1050.jpg"
- },
- {
-  "title": "Upravljao automobilom prije položenog vozačkog ispita",
-  "link": "https://zadarska-policija.gov.hr/vijesti/upravljao-automobilom-prije-polozenog-vozackog-ispita-18993/18993",
-  "date": "2026-12-15T08:45:55.429235+00:00",
-  "summary": "Zbog počinjenog prekršaja 45-godišnjak je sankcioniran novčanom kaznom i zaštitnom mjerom zabrane upravljanja motornim vozilima B kategorije",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 15. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18992/18992",
-  "date": "2026-12-15T08:45:55.429235+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
  },
  {
   "title": "(FOTO) Veliki uspjeh Boccia kluba Zadar: Tri sportaša, tri medalje na Kupu Hrvatske za mlade",
