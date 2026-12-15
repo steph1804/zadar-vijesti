@@ -789,12 +789,10 @@
 "date": "2026-12-14T11:39:14+00:00",
 "summary": "Građanska inicijativa “Zaštitimo Velebitski kanal” u ponedjeljak, 14. prosinca, predaje potpise prikupljene u kampanji protiv dijela rješenja predviđenih projektom Aglomeracija Ražanac.",
 "topics": [
-"Zadar",
 "Županija"
 ],
 "also": [
-"eZadar",
-"HRT Radio Zadar"
+"eZadar"
 ]
 },
 {
@@ -979,15 +977,6 @@
 ]
 },
 {
-"title": "Preventivne aktivnosti policije povodom mjeseca borbe protiv ovisnosti",
-"link": "https://zadarska-policija.gov.hr/vijesti/preventivne-aktivnosti-policije-povodom-mjeseca-borbe-protiv-ovisnosti/18990",
-"source": "Policija Zadar",
-"date": "2026-12-14T11:00:00+00:00",
-"summary": "Tijekom obilježavanja Mjeseca borbe protiv ovisnosti policijski službenici nastavili su provoditi preventivne aktivnosti",
-"topics": [],
-"also": []
-},
-{
 "title": "​Požar u stanu u Zadru",
 "link": "https://zadarska-policija.gov.hr/vijesti/pozar-u-stanu-u-zadru-18989/18989",
 "source": "Policija Zadar",
@@ -1016,6 +1005,15 @@
 "topics": [
 "Zadar"
 ],
+"also": []
+},
+{
+"title": "Preventivne aktivnosti policije povodom mjeseca borbe protiv ovisnosti",
+"link": "https://zadarska-policija.gov.hr/vijesti/preventivne-aktivnosti-policije-povodom-mjeseca-borbe-protiv-ovisnosti/18990",
+"source": "Policija Zadar",
+"date": "2026-12-14T11:00:00+00:00",
+"summary": "Tijekom obilježavanja Mjeseca borbe protiv ovisnosti policijski službenici nastavili su provoditi preventivne aktivnosti",
+"topics": [],
 "also": []
 },
 {
