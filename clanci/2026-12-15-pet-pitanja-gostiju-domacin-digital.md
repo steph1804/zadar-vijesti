@@ -1,6 +1,6 @@
 ---
 title: "Pet pitanja koja vam gosti postave svaki tjedan i kako ih riješiti prije sezone"
-date: 2026-12-15T10:30
+date: 2026-12-15T10:16
 summary: >-
   Gdje je Wi-Fi, kako do ključa, gdje parkirati, kako radi klima i koja je
   plaža najbliža. Zima je pravo vrijeme da odgovore pripremite jednom, na 18
@@ -12,7 +12,7 @@ position: 7
 cta_link: https://domacin.digital
 cta_title: Isprobajte vodič za svoj apartman
 cta_text: Probni vodič radi odmah, 10 dana besplatno i bez kartice.
-draft: true
+draft: false
 ---
 Svaki domaćin to zna: tek što gost uđe u apartman, stigne poruka. Pa druga. Pitanja su gotovo uvijek ista, samo na drugom jeziku. Zima je dobro vrijeme da odgovore pripremite jednom i više ne odgovarate na njih ručno.
 
