@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu, 15.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-15122026",
+   "date": "2026-12-15T07:16:00+00:00",
+   "summary": "Red plovidbe u utorak, 15.12.2026"
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za Kožino",
