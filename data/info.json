@@ -453,8 +453,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-15T03:02:45.028383+00:00",
+  "fetched": "2026-12-15T04:03:35.236085+00:00",
   "items": [
+   {
+    "id": "WcfMP96qbhU",
+    "title": "Kakav Advent ima Zadar! Sunčan dan izmamio građane na rivu i Kalelargu | RTL Danas",
+    "channel": "RTL",
+    "date": "2026-12-14T17:28:07+00:00",
+    "link": "https://www.youtube.com/watch?v=WcfMP96qbhU",
+    "image": "https://i.ytimg.com/vi/WcfMP96qbhU/mqdefault.jpg"
+   },
    {
     "id": "9EWvFVlWRrs",
     "title": "Tražite unikatne božićne poklone? Zavirite na Adventski sajam rukotvorina u Zadru! ✨",
@@ -566,14 +574,6 @@
     "date": "2026-12-06T17:00:10+00:00",
     "link": "https://www.youtube.com/watch?v=G-kkYGr8toM",
     "image": "https://i.ytimg.com/vi/G-kkYGr8toM/mqdefault.jpg"
-   },
-   {
-    "id": "AR8sCtlr3AE",
-    "title": "Promenada sv. Nikole | Zadar 2026",
-    "channel": "Zadar City Tourist Board",
-    "date": "2026-12-06T13:47:46+00:00",
-    "link": "https://www.youtube.com/watch?v=AR8sCtlr3AE",
-    "image": "https://i.ytimg.com/vi/AR8sCtlr3AE/mqdefault.jpg"
    }
   ]
  }
