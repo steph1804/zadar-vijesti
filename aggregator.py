@@ -699,10 +699,27 @@ def _load_blocked():
         lines = open(os.path.join(ROOT, "blocked.txt"), encoding="utf-8").read().splitlines()
     except FileNotFoundError:
         return set()
-    return {l.strip().rstrip("/") for l in lines if l.strip() and not l.lstrip().startswith("#")}
+    return {l.strip().rstrip("/") for l in lines
+            if l.strip() and not l.lstrip().startswith("#") and not l.lower().startswith("tema:")}
+
+
+def _load_blocked_topics():
+    """Retci "tema: Riječ" u blocked.txt: članak nacionalnog portala koji tu riječ (početak riječi)
+    ima u naslovu ili uvodu ne ulazi na stranicu (npr. tema: Cibon za košarkaški klub Cibona)."""
+    try:
+        lines = open(os.path.join(ROOT, "blocked.txt"), encoding="utf-8").read().splitlines()
+    except FileNotFoundError:
+        return None
+    words = [l.split(":", 1)[1].strip() for l in lines if l.lower().startswith("tema:") and l.split(":", 1)[1].strip()]
+    return re.compile(r"\b(?:" + "|".join(re.escape(w) for w in words) + ")", re.I) if words else None
 
 
 BLOCKED = _load_blocked()
+BLOCKED_TOPICS = _load_blocked_topics()
+
+
+def is_blocked_topic(a):
+    return bool(BLOCKED_TOPICS and BLOCKED_TOPICS.search(f"{a.get('title') or ''} {a.get('summary') or ''}"))
 
 
 def is_blocked(link):
@@ -716,7 +733,7 @@ def finish_items(src, items, errors):
         # "only_categories": bez te iznimke (npr. Bolnica: samo Vijesti, bez natječaja i javne nabave)
         items = [i for i in items if wanted(src, i) or (not src.get("only_categories") and is_about_zadar(i))]
     if src.get("scope") == "national":
-        items = [i for i in items if is_about_zadar(i)]
+        items = [i for i in items if is_about_zadar(i) and not is_blocked_topic(i)]
     elif src.get("local_only", True) and src.get("kind") != "info":
         items = [i for i in items if is_local(i)]
     if src.get("exclude_title"):
@@ -921,7 +938,7 @@ def main():
     cache = {k: a for k, a in cache.items() if a["source"] in enabled and not is_media(a["link"])
              and not is_blocked(a["link"])
              and (a["source"] in trusted
-                  or (is_about_zadar(a) if a["source"] in national else is_local(a)))}
+                  or (is_about_zadar(a) and not is_blocked_topic(a) if a["source"] in national else is_local(a)))}
     # Isti članak isti portal ponekad objavi pod dvije rubrike (npr. Zadarski list /style/ i /ostalo/scena/):
     # ostaje samo jedan po izvoru i naslovu.
     # Isto vrijedi kad portal promijeni naslov i adresu, a broj članka ostane (Index: .../2852125.aspx)
@@ -1340,7 +1357,7 @@ def view_counter(settings, minimum=10):
             '<script>(function(){var p=location.pathname,v=document.getElementById("vc");'
             f'fetch("https://{code}.goatcounter.com/counter/"+encodeURIComponent(p)+".json")'
             '.then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;'
-            'var n=parseInt(String(d.count).replace(/\D/g,""),10)+1;'
+            'var n=parseInt(String(d.count).replace(/\\D/g,""),10);'
             f'if(n>={minimum}){{v.querySelector("b").textContent=n.toLocaleString("hr-HR");v.hidden=false}}}}).catch(function(){{}})}})()</script>')
 
 
