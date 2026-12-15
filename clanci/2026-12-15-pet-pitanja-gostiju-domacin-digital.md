@@ -8,7 +8,7 @@ summary: >-
 author: D.D.
 cover: /clanak/slike/domacin-digital-pet-pitanja.jpg
 promo: true
-position: 7
+position: 1
 cta_link: https://domacin.digital
 cta_title: Isprobajte vodič za svoj apartman
 cta_text: Probni vodič radi odmah, 10 dana besplatno i bez kartice.
