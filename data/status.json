@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:45:55.429235+00:00",
+ "updated": "2026-12-15T09:01:21.388169+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -224,7 +224,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 5,
+   "count": 4,
    "ok": true,
    "feed": null,
    "errors": []
@@ -280,8 +280,8 @@
   },
   {
    "name": "HRTurizam",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
