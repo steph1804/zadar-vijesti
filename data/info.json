@@ -87,18 +87,26 @@
  "power": [
   {
    "day": "15.12.2026",
-   "place": "Zadar",
-   "street": "Jakova Gotovca",
+   "place": "Sukošan",
+   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
    "note": "",
-   "time": "08:30 - 11:00",
+   "time": "08:30 - 12:00",
    "unplanned": false
   },
   {
    "day": "15.12.2026",
    "place": "Sukošan",
-   "street": "Sv.Martina, 7 Domobranske pukovnije HV , Kosmatac",
+   "street": "sv.Martina,7 Domobranske pukovnije HV,Kosmatac",
    "note": "",
    "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "15.12.2026",
+   "place": "Zadar",
+   "street": "Jakova Gotovca",
+   "note": "",
+   "time": "08:30 - 11:00",
    "unplanned": false
   },
   {
