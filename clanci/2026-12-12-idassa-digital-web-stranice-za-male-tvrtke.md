@@ -8,7 +8,7 @@ summary: >-
 author: idassa.click
 cover: /clanak/slike/idassa-digital-promo-logo.jpg
 promo: true
-position: 7
+position: 9
 cta_link: https://idassa.digital
 cta_title: Trebate novu web stranicu?
 cta_text: Pogledajte radove i pakete na idassa.digital ili nam se javite.
