@@ -99,19 +99,11 @@
  "power": [
   {
    "day": "16.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "Povremeni prekidi",
+   "place": "Popovići",
+   "street": "",
+   "note": "Predjeli Čirjaci i Krč - kvar na dalekovodu",
    "time": "08:30 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Rtina",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "08:00 - 13:00",
-   "unplanned": false
+   "unplanned": true
   },
   {
    "day": "16.12.2026",
@@ -119,6 +111,14 @@
    "street": "Put Jadra",
    "note": "Povremeni prekidi",
    "time": "08:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Medviđa",
+   "street": "Gornji Mršići",
+   "note": "",
+   "time": "08:30 - 15:00",
    "unplanned": false
   },
   {
@@ -131,10 +131,18 @@
   },
   {
    "day": "16.12.2026",
-   "place": "Medviđa",
-   "street": "Gornji Mršići",
+   "place": "Zadar",
+   "street": "Ive Kerdića",
+   "note": "Povremeni prekidi",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Rtina",
+   "street": "cijelo mjesto",
    "note": "",
-   "time": "08:30 - 15:00",
+   "time": "08:00 - 13:00",
    "unplanned": false
   },
   {
@@ -489,7 +497,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-16T06:02:41.429821+00:00",
+  "fetched": "2026-12-16T07:02:42.265109+00:00",
   "items": [
    {
     "id": "WcfMP96qbhU",
