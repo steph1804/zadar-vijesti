@@ -513,7 +513,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-16T21:02:46.327576+00:00",
+  "fetched": "2026-12-16T22:03:33.579878+00:00",
   "items": [
    {
     "id": "WcfMP96qbhU",
@@ -530,6 +530,14 @@
     "date": "2026-12-14T15:00:12+00:00",
     "link": "https://www.youtube.com/watch?v=9EWvFVlWRrs",
     "image": "https://i.ytimg.com/vi/9EWvFVlWRrs/mqdefault.jpg"
+   },
+   {
+    "id": "4wIX19rBb58",
+    "title": "Zadar #croatia 14.12.26 #travel #advent",
+    "channel": "Tomi Jap",
+    "date": "2026-12-13T19:36:34+00:00",
+    "link": "https://www.youtube.com/watch?v=4wIX19rBb58",
+    "image": "https://i.ytimg.com/vi/4wIX19rBb58/mqdefault.jpg"
    },
    {
     "id": "sOkJG0DDhlU",
@@ -626,14 +634,6 @@
     "date": "2026-12-06T23:25:37+00:00",
     "link": "https://www.youtube.com/watch?v=zhIIqonhEgM",
     "image": "https://i.ytimg.com/vi/zhIIqonhEgM/mqdefault.jpg"
-   },
-   {
-    "id": "G-kkYGr8toM",
-    "title": "KRONIKE ZADARSKE ŽUPANIJE 100 - 05.12.2026.",
-    "channel": "Diadora TV",
-    "date": "2026-12-06T17:00:10+00:00",
-    "link": "https://www.youtube.com/watch?v=G-kkYGr8toM",
-    "image": "https://i.ytimg.com/vi/G-kkYGr8toM/mqdefault.jpg"
    }
   ]
  }
