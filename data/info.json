@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-16T15:50:00",
-   "est": "2026-12-16T15:45:00",
-   "act": "2026-12-16T15:40:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-16T16:20:00",
-   "est": "2026-12-16T16:20:00",
-   "act": "2026-12-16T16:08:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -94,73 +70,45 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-18T06:30:00",
+   "est": "2026-12-18T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-18T15:10:00",
+   "est": "2026-12-18T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-18T15:40:00",
+   "est": "2026-12-18T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "16.12.2026",
-   "place": "Popovići",
-   "street": "",
-   "note": "Predjeli Čirjaci i Krč - kvar na dalekovodu",
-   "time": "08:30 - 10:00",
-   "unplanned": true
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Silba",
-   "street": "",
-   "note": "centar mjesta - isključeno zbog kvara",
-   "time": "09:30 - 10:00",
-   "unplanned": true
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Zadar",
-   "street": "",
-   "note": "kratkotrajni prekidi radi popravljanja naponskih prilika na području Dikla",
-   "time": "09:00 - 13:00",
-   "unplanned": true
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Donje Raštane",
-   "street": "centar mjesta",
-   "note": "",
-   "time": "08:00 - 12:30",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Medviđa",
-   "street": "Gornji Mršići",
-   "note": "",
-   "time": "08:30 - 15:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Rtina",
-   "street": "cijelo mjesto",
-   "note": "",
-   "time": "08:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Kožino",
-   "street": "Put Jadra",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 14:00",
-   "unplanned": false
-  },
-  {
-   "day": "16.12.2026",
-   "place": "Zadar",
-   "street": "Ive Kerdića",
-   "note": "Povremeni prekidi",
-   "time": "08:30 - 10:00",
-   "unplanned": false
-  },
   {
    "day": "17.12.2026",
    "place": "Lepuri",
@@ -513,7 +461,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-16T22:03:33.579878+00:00",
+  "fetched": "2026-12-16T23:03:38.201785+00:00",
   "items": [
    {
     "id": "WcfMP96qbhU",

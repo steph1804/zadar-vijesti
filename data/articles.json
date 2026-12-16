@@ -653,20 +653,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ezadar-montaza-split-luka-jerak-d7951ff090c9364bd86dfd80-1052x696-6f2739420e026ed81f5dac8c.jpg"
  },
  {
-  "title": "Obilježena 34.obljetnica pogibije Dragana Žunića - pripadnika SJP Poskoci",
-  "link": "https://zadarska-policija.gov.hr/vijesti/obiljezena-34-obljetnica-pogibije-dragana-zunica-pripadnika-sjp-poskoci/19000",
-  "date": "2026-12-16T14:31:16.873490+00:00",
-  "summary": "Podizanjem hrvatskog stijega te čitanjem povjesnice započelo je jutros u PU zadarskoj obilježavanje pogibije pripadnika Specijalne jedinice policije Poskoci, Dragana Žunića",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg"
- },
- {
   "title": "‘Isprebijao sam ga na mrtvo ime!‘; policajcima se hvalio kako je zatukao Lalu, zapjevao, a onda pitao koliko će odguliti",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/isprebijao-sam-ga-na-mrtvo-ime-policajcima-se-hvalio-kako-je-pretukao-lalu-a-onda-pitao-koliko-ce-godina-dobiti-1596053",
   "date": "2026-12-16T14:19:00+00:00",
@@ -1400,6 +1386,20 @@
   "face_img": "https://ezadar.net.hr/wp-content/uploads/pxl_161226_164350411-f69d199b2a5231b5bcb29f0b.jpg"
  },
  {
+  "title": "Obilježena 34.obljetnica pogibije Dragana Žunića - pripadnika SJP Poskoci",
+  "link": "https://zadarska-policija.gov.hr/vijesti/obiljezena-34-obljetnica-pogibije-dragana-zunica-pripadnika-sjp-poskoci/19000",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "Podizanjem hrvatskog stijega te čitanjem povjesnice započelo je jutros u PU zadarskoj obilježavanje pogibije pripadnika Specijalne jedinice policije Poskoci, Dragana Žunića",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg"
+ },
+ {
   "title": "U Zadru otvorena neobična knjižnica u kojoj su umjesto knjiga posuđivali ljude",
   "link": "https://ezadar.net.hr/info/3595217/u-zadru-otvorena-neobicna-knjiznica-u-kojoj-su-umjesto-knjiga-posudivali-ljude/",
   "date": "2026-12-16T11:00:00+00:00",
@@ -1417,6 +1417,72 @@
    96.4
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/zive-knjige-7-e9ba35bbeb66a2f44c43848f-1052x696-ccfed2ab84c91305efc0c013.jpg"
+ },
+ {
+  "title": "Zadar: Vozio pod utjecajem alkohola, bez položenog vozačkog ispita - doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-vozio-pod-utjecajem-alkohola-bez-polozenog-vozackog-ispita-doveden-na-sud/18999",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "Vozač je uz optužni prijedlog odveden na sud",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/promet1.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/promet1.jpg"
+ },
+ {
+  "title": "Gračac: Policija od dvojice maloljetnika oduzela pirotehnička sredstva",
+  "link": "https://zadarska-policija.gov.hr/vijesti/gracac-policija-od-dvojice-maloljetnika-oduzela-pirotehnicka-sredstva/18998",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "O svim događajima u kojima pirotehniku koriste djeca i maloljetnici, policija obavještava nadležni Hrvatski zavod za socijalni rad",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/pirotehnika2.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/pirotehnika2.jpg"
+ },
+ {
+  "title": "Dovršeno kriminalističko istraživanje zbog pokušaja teškog ubojstva i neovlaštene proizvodnje i prometa drogama, muškarac predan pritvorskom nadzorniku",
+  "link": "https://zadarska-policija.gov.hr/vijesti/dovrseno-kriminalisticko-istrazivanje-zbog-pokusaja-teskog-ubojstva-i-neovlastene-proizvodnje-i-prometa-drogama-muskarac-predan-pritvorskom-nadzorniku/18995",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "Uz kaznenu prijavu 25-godišnjak je predan pritvorskom nadzorniku",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 16. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18997/18997",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.jpg"
+ },
+ {
+  "title": "​Prometna nesreća s teško ozlijeđenim osobama",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-tesko-ozlijedjenim-osobama-18996/18996",
+  "date": "2026-12-16T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
  },
  {
   "title": "OŠ Benje u novom ruhu: održana završna konferencija projekta energetske obnove",
@@ -1864,20 +1930,6 @@
   "face_img": "https://api.hrt.hr/media/df/86/f59f137b-e100-4c6a-824c-b22386f510ec-20261216093127.webp"
  },
  {
-  "title": "Zadar: Vozio pod utjecajem alkohola, bez položenog vozačkog ispita - doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-vozio-pod-utjecajem-alkohola-bez-polozenog-vozackog-ispita-doveden-na-sud/18999",
-  "date": "2026-12-16T09:31:11.122102+00:00",
-  "summary": "Vozač je uz optužni prijedlog odveden na sud",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/promet1.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/promet1.jpg"
- },
- {
   "title": "Znamo tko predstavlja Hrvatsku u Veneciji: Ovaj zadarski dvojac pomeo je konkurenciju od 16 projekata!",
   "link": "https://www.vecernji.hr/kultura/znamo-tko-predstavlja-hrvatsku-u-veneciji-ovaj-zadarski-dvojac-pomeo-je-konkurenciju-od-16-projekata-2023091",
   "date": "2026-12-16T09:31:00+00:00",
@@ -1990,20 +2042,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261216100316_540304.avif"
  },
  {
-  "title": "Gračac: Policija od dvojice maloljetnika oduzela pirotehnička sredstva",
-  "link": "https://zadarska-policija.gov.hr/vijesti/gracac-policija-od-dvojice-maloljetnika-oduzela-pirotehnicka-sredstva/18998",
-  "date": "2026-12-16T09:01:21.349986+00:00",
-  "summary": "O svim događajima u kojima pirotehniku koriste djeca i maloljetnici, policija obavještava nadležni Hrvatski zavod za socijalni rad",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/pirotehnika2.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/pirotehnika2.jpg"
- },
- {
   "title": "Osumnjičeni za pokušaj ubojstva policajca kod Poličnika iz bolnice otišao u pritvor",
   "link": "https://023.hr/2026/12/osumnjiceni-za-pokusaj-ubojstva-policajca-kod-policnika-iz-bolnice-otisao-u-pritvor/",
   "date": "2026-12-16T08:58:37+00:00",
@@ -2093,32 +2131,6 @@
    71.2
   ],
   "face_img": "https://sport023.hr/wp-content/uploads/2025/12/KKOI-Zadar-skupna-nova-e1765274072213.jpg"
- },
- {
-  "title": "Dovršeno kriminalističko istraživanje zbog pokušaja teškog ubojstva i neovlaštene proizvodnje i prometa drogama, muškarac predan pritvorskom nadzorniku",
-  "link": "https://zadarska-policija.gov.hr/vijesti/dovrseno-kriminalisticko-istrazivanje-zbog-pokusaja-teskog-ubojstva-i-neovlastene-proizvodnje-i-prometa-drogama-muskarac-predan-pritvorskom-nadzorniku/18995",
-  "date": "2026-12-16T08:45:49.869842+00:00",
-  "summary": "Uz kaznenu prijavu 25-godišnjak je predan pritvorskom nadzorniku",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 16. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-18997/18997",
-  "date": "2026-12-16T08:45:49.869842+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/pol.auto.jpg"
  },
  {
   "title": "Kod Pakoštana otkriveno dosad nepoznato potopljeno prapovijesno nalazište",
@@ -2328,18 +2340,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261216085609_327549.avif"
- },
- {
-  "title": "​Prometna nesreća s teško ozlijeđenim osobama",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-tesko-ozlijedjenim-osobama-18996/18996",
-  "date": "2026-12-16T07:45:53.906308+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
  },
  {
   "title": "DVORANSKO PRVENSTVO Abecedin put završio u četvrtfinalu – Alen Juričić:”Ne bi bilo nezasluženo ni da smo mi prošli dalje”",
