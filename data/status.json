@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:51:47.546576+00:00",
+ "updated": "2026-12-16T10:01:24.000614+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -38,7 +38,7 @@
   },
   {
    "name": "BNM portal",
-   "count": 8,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -119,7 +119,7 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 5,
+   "count": 4,
    "ok": true,
    "feed": null,
    "errors": []
