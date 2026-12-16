@@ -204,6 +204,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-16",
+   "text": "Zbog izvođenja građevinskih radova tvrtke Hydro Line d.o.o., u četvrtak, 17. 12. 2026., u vremenu od 10:00 do 12:00 sati, opskrba vodom će biti privremeno obustavljena u mjestu Privlaka u ulici Put Gornjih Begonjića."
+  },
+  {
    "day": "2026-12-15",
    "text": "Radovi na javnom sustavu odvodnje u Ulici Matije Gupca pored \"Hey Park Zadar\".  Zbog radova promet će se odvijati u usporeno u prometnoj traci iz smjera Ulice Hrvatskog sabora. Radovi počinju 16.12.2026. u 10:00 h u trajanju od 1 dana."
   },
@@ -222,10 +226,6 @@
   {
    "day": "2026-12-09",
    "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., opskrba vodom je privremeno obustavljena u gradu Zadru u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe očekuje se u ranim poslijepodnevnim satima."
-  },
-  {
-   "day": "2026-12-09",
-   "text": "Zbog izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., u četvrtak, 10. 12. 2026., u vremenu od 08:00 do 16:00 sati, opskrba vodom će biti privremeno obustavljena u gradu Zadru, u sljedećim ulicama:  • Dr. Franje Tuđmana, od rotora na Meladi do križanja sa ulicama Ivana Mažuranića i Nikole Tesle  • Ivana Meštrovića, od rotora na Meladi do križanja sa ulicama Miroslava Krleže i Oko Vrulje  • Put Bokanjca, od rotora na Meladi do križanja sa ulicom Benka Benkovića  • Put Nina, u blizini rotora na Meladi  • Ive Senjanina, kućni brojevi 1, 1 A  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15"
   }
  ],
  "reddit": null,
