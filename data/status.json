@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:15:50.165128+00:00",
+ "updated": "2026-12-16T11:31:07.449297+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -59,12 +59,10 @@
   },
   {
    "name": "KK Zadar",
-   "count": 0,
-   "ok": false,
-   "feed": "https://kkzadar.hr/feed/",
-   "errors": [
-    "https://kkzadar.hr/feed/: HTTP Error 503: Service Unavailable"
-   ]
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "SC Višnjik",
@@ -261,7 +259,7 @@
   },
   {
    "name": "Dalmacija News",
-   "count": 8,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
