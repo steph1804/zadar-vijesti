@@ -896,17 +896,6 @@
 "also": []
 },
 {
-"title": "U ovoj zadarskoj knjižnici svaka je knjiga čovjek, a svaka priča stvarna!",
-"link": "https://ezadar.net.hr/info/3594401/u-ovoj-zadarskoj-knjiznici-svaka-je-knjiga-covjek-a-svaka-prica-stvarna/",
-"source": "eZadar",
-"date": "2026-12-15T11:00:00+00:00",
-"summary": "U utorak 15. prosinca 2026. u 14.30 u Dnevnom boravku novog studentskog doma, suradnjom Udruge Feniks Split, Znanstvene knjižnice i Studentskog savjetovališta Sveučilišta u Zadru upriličit će se živa knjižnica",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
 "title": "Od vozača koji je odbio alkotestiranje i test na droge, oduzet amfetamin",
 "link": "https://zadarska-policija.gov.hr/vijesti/od-vozaca-koji-je-odbio-alkotestiranje-i-test-na-droge-oduzet-amfetamin/18994",
 "source": "Policija Zadar",
@@ -932,6 +921,17 @@
 "source": "Policija Zadar",
 "date": "2026-12-15T11:00:00+00:00",
 "summary": "",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "U ovoj zadarskoj knjižnici svaka je knjiga čovjek, a svaka priča stvarna!",
+"link": "https://ezadar.net.hr/info/3594401/u-ovoj-zadarskoj-knjiznici-svaka-je-knjiga-covjek-a-svaka-prica-stvarna/",
+"source": "eZadar",
+"date": "2026-12-15T11:00:00+00:00",
+"summary": "U utorak 15. prosinca 2026. u 14.30 u Dnevnom boravku novog studentskog doma, suradnjom Udruge Feniks Split, Znanstvene knjižnice i Studentskog savjetovališta Sveučilišta u Zadru upriličit će se živa knjižnica",
 "topics": [
 "Zadar"
 ],
@@ -1101,8 +1101,7 @@
 ],
 "also": [
 "HRT Radio Zadar",
-"Slobodna Dalmacija/Zadar",
-"023 portal"
+"Slobodna Dalmacija/Zadar"
 ]
 },
 {
@@ -1847,8 +1846,7 @@
 ],
 "also": [
 "eZadar",
-"Antena Zadar",
-"Zadarska županija"
+"Antena Zadar"
 ]
 },
 {

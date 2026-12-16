@@ -96,7 +96,112 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "16.12.2026",
+   "place": "Popovići",
+   "street": "",
+   "note": "Predjeli Čirjaci i Krč - kvar na dalekovodu",
+   "time": "08:30 - 10:00",
+   "unplanned": true
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Silba",
+   "street": "",
+   "note": "centar mjesta - isključeno zbog kvara",
+   "time": "09:30 - 10:00",
+   "unplanned": true
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Zadar",
+   "street": "",
+   "note": "kratkotrajni prekidi radi popravljanja naponskih prilika na području Dikla",
+   "time": "09:00 - 13:00",
+   "unplanned": true
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Donje Raštane",
+   "street": "centar mjesta",
+   "note": "",
+   "time": "08:00 - 12:30",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Medviđa",
+   "street": "Gornji Mršići",
+   "note": "",
+   "time": "08:30 - 15:00",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Rtina",
+   "street": "cijelo mjesto",
+   "note": "",
+   "time": "08:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Kožino",
+   "street": "Put Jadra",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "16.12.2026",
+   "place": "Zadar",
+   "street": "Ive Kerdića",
+   "note": "Povremeni prekidi",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Lepuri",
+   "street": "zapadni dio naselja",
+   "note": "",
+   "time": "09:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Lukoran",
+   "street": "zapadni dio mjesta",
+   "note": "",
+   "time": "13:00 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Sukošan",
+   "street": "PUT RASKRIŽJA, PUT BARBIRA, KRALJICE JELENE",
+   "note": "",
+   "time": "08:30 - 10:30",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Zadar",
+   "street": "Jadranska Magistrala oko križanja sa Hrvatskog Sabora i Akcije Maslenica, Hrvatskog Sabora oko odvodnje, 72. Bojne vojne policije",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Privlaka",
+   "street": "Put mula",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 13:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-15",
