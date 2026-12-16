@@ -1,5 +1,38 @@
 [
  {
+  "title": "Obilježena 34.obljetnica pogibije Dragana Žunića - pripadnika SJP Poskoci",
+  "link": "https://zadarska-policija.gov.hr/vijesti/obiljezena-34-obljetnica-pogibije-dragana-zunica-pripadnika-sjp-poskoci/19000",
+  "date": "2026-12-16T14:31:16.873490+00:00",
+  "summary": "Podizanjem hrvatskog stijega te čitanjem povjesnice započelo je jutros u PU zadarskoj obilježavanje pogibije pripadnika Specijalne jedinice policije Poskoci, Dragana Žunića",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/dragan%20zunic/dragan%20zunic%2026%20nasl.jpg"
+ },
+ {
+  "title": "„Isprebijao sam ga na mrtvo ime!”: Policajcima se hvalio kako je pretukao Lalu, a onda pitao koliko će godina dobiti",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/isprebijao-sam-ga-na-mrtvo-ime-policajcima-se-hvalio-kako-je-pretukao-lalu-a-onda-pitao-koliko-ce-godina-dobiti-1596053",
+  "date": "2026-12-16T14:19:00+00:00",
+  "summary": "„Isprebijao sam ga na mrtvo ime. Dobio je što je zaslužio. Tako mu treba...” govorio je Stipe Mamić (29) policajcima samo nekoliko minuta nakon što je šakama i nogama na smrt zatukao Milana Draču (51) 23. lipnja ove godine nešto prije ponoći kod groblja na zadarskom Bokanjcu.",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/32955582.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
+  "face": [
+   9.9,
+   60.2,
+   43.2,
+   62.5
+  ],
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/32955582.jpg"
+ },
+ {
   "title": "Mlada Zadranka Anđela Gambiraža tri dana zaredom na pobjedničkom postolju u Slovačkoj, odličan i Bepo Medić",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/mlada-zadranka-andela-gambiraza-tri-dana-zaredom-na-pobjednickom-postolju-u-slovackoj-odlican-i-bepo-medic-1596050",
   "date": "2026-12-16T14:07:13+00:00",
@@ -754,7 +787,7 @@
   "link": "https://www.jutarnji.hr/vijesti/crna-kronika/iz-bolnice-pusten-vozac-koji-je-prevozio-drogu-i-pokusao-pregaziti-policajca-pa-je-upucan-u-glavu-odmah-je-uhicen-15775209",
   "date": "2026-12-16T10:55:24+00:00",
   "summary": "Policijski službenici Policijske uprave zadarske proveli su kriminalističko istraživanje nad 25-godišnjakom vezano uz događaj od 2. prosinca 2026. godine na području Poličnika, piše Slobodna Dalmacija. Podsjetimo, 2. prosinca oko 11 sati na državnoj cesti DC-08 na području Poličnika policijski služb...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40064481_1280.jpg?1797430476",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40064481_1280.jpg?1797431430",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -767,7 +800,7 @@
    49.1,
    76.0
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40064481_1280.jpg?1797430476"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40064481_1280.jpg?1797431430"
  },
  {
   "title": "PRVENSTVO HRVATSKE Poseban povratak za Andru Mirčetu, u Samobor dolazi u dresu Zadra, ali s lijepim uspomenama",
@@ -1494,7 +1527,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/kosarka-mix/kk-zadar-jaca-i-izvan-parketa-tvrtka-ante-gotovine-postaje-jedan-od-kljucnih-partnera-kluba-15775136",
   "date": "2026-12-16T08:27:00+00:00",
   "summary": "Nakon što je obnovljeno i prošireno partnerstvo dvaju poznatih zadarskih brendova, KK Zadra i Maraske, čelni ljudi kluba s Višnjika nastavili su obavljati dobar posao „na katu“. Tako su Košarkaški klub Zadar i Delta Logistika nastavili i proširili dosadašnju suradnju potpisivanjem novog sponzorskog...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40139264_1280.jpg?1797430533",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40139264_1280.jpg?1797431392",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1508,7 +1541,7 @@
    11.7,
    89.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40139264_1280.jpg?1797430533"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40139264_1280.jpg?1797431392"
  },
  {
   "title": "Sudar tri vozila na raskrižju u mjestu Poljica-Brig, dvoje vozača teško ozlijeđeno",
@@ -5000,35 +5033,6 @@
    57.4
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bdfedb5c1192fc22438d2ff76372f649-view_article_new.jpg"
- },
- {
-  "title": "Trener HNK Zadar Marin Miletić ulazi u stručni stožer Milanova kampa u Kranjskoj Gori",
-  "link": "https://023.hr/2026/12/trener-hnk-zadar-marin-miletic-ulazi-u-strucni-stozer-milanova-kampa-u-kranjskoj-gori/",
-  "date": "2026-12-14T16:37:02+00:00",
-  "summary": "Zadarski nogomet dobio je još jednu poveznicu s AC Milanom. Luka Modrić crveno-crni dres nosi na terenu. Marin Miletić, trener iz omladinske škole HNK Zadar, ulazi u Milanovu nogometnu obitelj s druge strane – kao jedan od trenera na službenom AC Milan Junior Campu u Kranjskoj Gori.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261214173204_148452.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261214173204_148452.avif"
- },
- {
-  "title": "ZADARSKA NADBISKUPIJA Božićna duhovna obnova za studente i radničku mladež",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/zadarska-nadbiskupija-bozicna-duhovna-obnova-za-studente-i-radnicku-mladez/",
-  "date": "2026-12-14T16:25:25+00:00",
-  "summary": "Božićnu duhovnu obnovu za studente i radničku mladež u srijedu, 16. prosinca, s početkom u 20 sati, u katedrali sv. Stošije u Zadru predvodi don Ivan Grbešić. Don Ivan predvodi misu, nagovor i klanjanje.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/Studenti-.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": null,
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/Studenti-.jpg"
  },
  {
   "title": "Bečani odnijeli puni plijen s Višnjika. Ogden promašio pobjedu, Zadrani promašili 25 trica",
