@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
+   "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
+   "date": "2026-12-15T23:50:01+00:00",
+   "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -482,7 +489,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-15T23:03:43.104082+00:00",
+  "fetched": "2026-12-16T00:02:22.712009+00:00",
   "items": [
    {
     "id": "WcfMP96qbhU",
