@@ -3,10 +3,10 @@ title: "Pet pitanja koja vam gosti postave svaki tjedan i kako ih riješiti prij
 date: 2026-12-15T10:16
 summary: >-
   Gdje je Wi-Fi, kako do ključa, gdje parkirati, kako radi klima i koja je
-  plaža najbliža. Zima je pravo vrijeme da odgovore pripremite jednom, na 18
+  plaža najbliža. Zima je pravo vrijeme da odgovore pripremite jednom, na 20
   jezika, i u sezoni dobijete manje poziva i poruka.
 author: D.D.
-cover: /clanak/slike/domacin-digital-pet-pitanja.jpg
+cover: /clanak/slike/domacin-digital-pet-pitanja-20.jpg
 promo: true
 position: 1
 cta_link: https://domacin.digital
@@ -42,15 +42,15 @@ Pitanje zadnjeg dana. Kratki popis „Prije odlaska” gostu kaže gdje ostaviti
 
 ## Jednom napišete, gost čita na svom jeziku
 
-Vodič pišete na hrvatskom i kliknete Prevedi. Ostalih 17 jezika popune se sami, od engleskog i njemačkog do poljskog, češkog, danskog i grčkog. Prijevod možete ispraviti, a gost jezik mijenja kad želi.
+Vodič pišete na hrvatskom i kliknete Prevedi. Ostalih 19 jezika popune se sami, od engleskog i njemačkog do poljskog, češkog, danskog i grčkog. Prijevod možete ispraviti, a gost jezik mijenja kad želi.
 
 Svaka jedinica ima svoj vodič i svoj QR kod. Karticu ispišete u veličini A5, A6 ili A7. Kad promijenite lozinku za Wi-Fi ili bilo što drugo, promjena vrijedi odmah, a kartica ostaje ista.
 
 ## Koliko košta
 
 - **Probni vodič:** 10 dana besplatno, 1 jedinica, bez kartice
-- **Digitalni vodič:** 59 € godišnje, do 3 jedinice
-- **Digitalni vodič Plus:** 109 € godišnje, do 8 jedinica
-- **Digitalni vodič Pro:** 179 € godišnje, do 15 jedinica
+- **Digitalni vodič:** 89 € godišnje, do 3 jedinice, automatski prijevod do 30 puta mjesečno
+- **Digitalni vodič Plus:** 165 € godišnje, do 8 jedinica, prijevod do 60 puta mjesečno
+- **Digitalni vodič Pro:** 269 € godišnje, do 15 jedinica
 
 Cijene su s PDV-om, bez mjesečne pretplate i bez provizije po gostu. Kako vodič izgleda gostu, pogledajte na domacin.digital/primjer.

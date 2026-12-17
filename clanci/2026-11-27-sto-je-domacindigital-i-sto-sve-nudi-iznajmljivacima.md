@@ -6,14 +6,14 @@ summary: >-
 
 
   To je digitalni vodič za vaše goste: Wi-Fi, dolazak i ključevi, kućni red,
-  preporuke u blizini i vaša ponuda, sve na jednom mjestu, na 18 jezika. Gost
+  preporuke u blizini i vaša ponuda, sve na jednom mjestu, na 20 jezika. Gost
   skenira QR kod u apartmanu i sve ima na mobitelu, bez aplikacije. Vi pišete
   jednom, a vodič se sam prevodi.
 
 
   U članku smo objasnili što gost vidi, kako vodič uređujete i koliko košta.
 author: D.D.
-cover: /clanak/slike/blog-sto-je-domacin-digital-18.jpg
+cover: /clanak/slike/blog-sto-je-domacin-digital-20.jpg
 gallery:
   - /clanak/slike/instagram-1-top.png
   - /clanak/slike/instagram-2-wifi.png
@@ -40,9 +40,9 @@ Napravili smo ga za domaćine s jednim do petnaest apartmana, soba ili kuća za 
 - **Prije odlaska:** kratak popis, na primjer gdje ostaviti ključ i što napraviti sa smećem.
 - **Kontakt i hitni brojevi:** uz njih i gumb za Google recenziju i gumb za izravnu rezervaciju idući put.
 
-## **Na 18 jezika, bez prevođenja ručno**
+## **Na 20 jezika, bez prevođenja ručno**
 
-Vodič postoji na 18 jezika: hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom i ukrajinskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostali jezici se popune sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
+Vodič postoji na 20 jezika, među njima na hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom i ukrajinskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostalih 19 jezika popune se sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
 
 ## **Kako ga domaćin uređuje**
 
@@ -58,10 +58,10 @@ Gumbom „Pošalji gostu” pošaljete link na vodič u WhatsAppu, SMS-u ili por
 
 ## **Koliko košta**
 
-- **Probni vodič:** 0 € na 10 dana, 1 jedinica, sve rubrike i svih 18 jezika, bez kartice.
-- **Digitalni vodič:** 59 € godišnje, do 3 jedinice.
-- **Digitalni vodič Plus:** 109 € godišnje, do 8 jedinica.
-- **Digitalni vodič Pro:** 179 € godišnje, do 15 jedinica. Za više jedinica javite nam se.
+- **Probni vodič:** 0 € na 10 dana, 1 jedinica, sve rubrike i svih 20 jezika, bez kartice.
+- **Digitalni vodič:** 89 € godišnje, do 3 jedinice, automatski prijevod do 30 puta mjesečno.
+- **Digitalni vodič Plus:** 165 € godišnje, do 8 jedinica, prijevod do 60 puta mjesečno.
+- **Digitalni vodič Pro:** 269 € godišnje, do 15 jedinica. Za više jedinica javite nam se.
 
 Cijene su godišnje, s uključenim PDV-om, bez mjesečnih pretplata i bez provizije po gostu. Prvih 30 kupaca uz kod PRVIH30 dobiva 10 € popusta na prvu godinu. Ako vam vodič ne odgovara, u roku od 14 dana vraćamo cijeli iznos.
 
