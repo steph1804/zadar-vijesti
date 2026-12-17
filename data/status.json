@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:59:52.757295+00:00",
+ "updated": "2026-12-17T17:03:04.956242+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -103,7 +103,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: mismatched tag: line 93, column 2"
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
    ]
   },
   {
