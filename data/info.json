@@ -111,19 +111,11 @@
  "power": [
   {
    "day": "17.12.2026",
-   "place": "Lepuri",
-   "street": "zapadni dio naselja",
-   "note": "",
-   "time": "09:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Lukoran",
-   "street": "zapadni dio mjesta",
-   "note": "",
-   "time": "13:00 - 13:30",
-   "unplanned": false
+   "place": "Pašman, Tkon, Kraj",
+   "street": "",
+   "note": "kabel u kvaru",
+   "time": "12:30 - 13:00",
+   "unplanned": true
   },
   {
    "day": "17.12.2026",
@@ -131,6 +123,14 @@
    "street": "PUT RASKRIŽJA, PUT BARBIRA, KRALJICE JELENE",
    "note": "",
    "time": "08:30 - 10:30",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Privlaka",
+   "street": "Put mula",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 13:00",
    "unplanned": false
   },
   {
@@ -143,10 +143,18 @@
   },
   {
    "day": "17.12.2026",
-   "place": "Privlaka",
-   "street": "Put mula",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 13:00",
+   "place": "Lepuri",
+   "street": "zapadni dio naselja",
+   "note": "",
+   "time": "09:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "17.12.2026",
+   "place": "Lukoran",
+   "street": "zapadni dio mjesta",
+   "note": "",
+   "time": "13:00 - 13:30",
    "unplanned": false
   }
  ],
