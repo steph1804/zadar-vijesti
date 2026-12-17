@@ -1,5 +1,53 @@
 [
 {
+"title": "Uhićen osumnjičeni za krađu helikoptera slavnog olimpijca, posljednji signal zabilježen je iznad Paga",
+"link": "https://www.vecernji.hr/vijesti/uhicen-osumnjiceni-za-kradu-helikoptera-slavnog-olimpijca-posljednji-signal-zabiljezen-je-iznad-paga-2023489",
+"source": "Večernji list",
+"date": "2026-12-17T12:15:00+00:00",
+"summary": "Gotovo tri mjeseca nakon krađe uhićenje u Bugarskoj prvi je konkretan pomak u potrazi za počiniteljima. Ipak, sudbina helikoptera i dalje je nepoznata.",
+"topics": [
+"Otoci"
+],
+"also": []
+},
+{
+"title": "Luka Božić otišao na drugi kraj svijeta: „Takvu ponudu nisam mogao odbiti”",
+"link": "https://radio.hrt.hr/radio-zadar/sport/luka-bozic-otisao-na-drugi-kraj-svijeta-takvu-ponudu-nisam-mogao-odbiti--13065859",
+"source": "HRT Radio Zadar",
+"date": "2026-12-17T12:14:46+00:00",
+"summary": "Hrvatski košarkaški reprezentativac Luka Božić novi je igrač mongolskog kluba Omni Erdenet Miners, u koji je stigao nakon što je u studenome završio svoju kratku epizodu u Kini.Tridesetogodišnji košarkaš tako je,…",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"eZadar"
+]
+},
+{
+"title": "OVAJ PETAK Tradicionalna humanitarna akcija Veliko srce zadarskog sporta - Mladen Malik Barba!",
+"link": "https://radio.hrt.hr/radio-zadar/vijesti/ovaj-petak-tradicionalna-humanitarna-akcija-veliko-srce-zadarskog-sporta-mladen-malik-barba--13065836",
+"source": "HRT Radio Zadar",
+"date": "2026-12-17T12:06:09+00:00",
+"summary": "Pred nama je 12. humanitarna akcija za Socijalnu samoposlugu Zadar u organizaciji zadarske sekcije Hrvatskog zbora sportskih novinara.Akcija će se održati ovaj petak, 18. prosinca 2026., s početkom u 9:00 sati na…",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"eZadar"
+]
+},
+{
+"title": "U Strossmayerovoj položen prvi sloj asfalta",
+"link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/u-strossmayerovoj-polozen-prvi-sloj-asfalta-10239.html",
+"source": "Grad Zadar",
+"date": "2026-12-17T12:00:00+00:00",
+"summary": "Otvaranje dionice za vozila očekuje se prije Badnjaka, ovisno o vremenskim uvjetima.",
+"topics": [],
+"also": []
+},
+{
 "title": "Drama u HDZ-ovoj utvrdi! Zbog izostanka jednog vijećnika pao proračun, predsjednik Gradskog vijeća odmah podnio ostavku",
 "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/drama-u-hdz-ovoj-utvrdi-zbog-izostanka-jednog-vijecnika-pao-proracun-predsjednik-gradskog-vijeca-odmah-podnio-ostavku/",
 "source": "Zadarski list",
@@ -569,9 +617,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"eZadar"
-]
+"also": []
 },
 {
 "title": "Zadrani večeras kod Samobora otvaraju drugi krug prvenstva",
