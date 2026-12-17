@@ -57,7 +57,7 @@
    "est": "2026-12-17T15:20:00",
    "act": "",
    "status": "",
-   "gate": ""
+   "gate": "05"
   },
   {
    "dir": "dolazak",
@@ -461,8 +461,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-17T08:03:45.001004+00:00",
+  "fetched": "2026-12-17T09:01:44.966300+00:00",
   "items": [
+   {
+    "id": "3jwjVQ60fyQ",
+    "title": "Ovaj hrvatski grad povećava porez na nekretnine!  | RTL Direkt",
+    "channel": "RTL",
+    "date": "2026-12-15T14:30:23+00:00",
+    "link": "https://www.youtube.com/watch?v=3jwjVQ60fyQ",
+    "image": "https://i.ytimg.com/vi/3jwjVQ60fyQ/mqdefault.jpg"
+   },
    {
     "id": "WcfMP96qbhU",
     "title": "Kakav Advent ima Zadar! Sunčan dan izmamio građane na rivu i Kalelargu | RTL Danas",
@@ -574,14 +582,6 @@
     "date": "2026-12-07T23:51:00+00:00",
     "link": "https://www.youtube.com/watch?v=i-lVvDPhIzg",
     "image": "https://i.ytimg.com/vi/i-lVvDPhIzg/mqdefault.jpg"
-   },
-   {
-    "id": "OgOOW3Z88Qg",
-    "title": "10. Javni kolegij župana Zadarske županije",
-    "channel": "ZADARSKA ZUPANIJA",
-    "date": "2026-12-07T23:36:55+00:00",
-    "link": "https://www.youtube.com/watch?v=OgOOW3Z88Qg",
-    "image": "https://i.ytimg.com/vi/OgOOW3Z88Qg/mqdefault.jpg"
    }
   ]
  }
