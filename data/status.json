@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T10:45:56.942101+00:00",
+ "updated": "2026-12-17T11:01:34.651961+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -24,10 +24,12 @@
   },
   {
    "name": "Znet",
-   "count": 6,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.znet.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "eZadar",
@@ -38,10 +40,12 @@
   },
   {
    "name": "BNM portal",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://bnm-portal.com/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "023 portal",
@@ -52,33 +56,37 @@
   },
   {
    "name": "Sport023",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "KK Zadar",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "SC Višnjik",
-   "count": 9,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "Naši školji",
    "count": 0,
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+    "https://sport023.hr/feed/: mismatched tag: line 93, column 2"
    ]
+  },
+  {
+   "name": "KK Zadar",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://kkzadar.hr/feed/: <urlopen error timed out>"
+   ]
+  },
+  {
+   "name": "SC Višnjik",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://visnjik.hr/feed/: <urlopen error timed out>"
+   ]
+  },
+  {
+   "name": "Naši školji",
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -89,10 +97,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -119,10 +129,12 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 5,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.bolnica-zadar.hr/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "Liburnija Zadar",
@@ -276,7 +288,9 @@
    "count": 0,
    "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://hrvatska-danas.com/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "HRTurizam",
