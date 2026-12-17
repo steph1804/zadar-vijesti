@@ -42,7 +42,7 @@ Napravili smo ga za domaćine s jednim do petnaest apartmana, soba ili kuća za 
 
 ## **Na 20 jezika, bez prevođenja ručno**
 
-Vodič postoji na 20 jezika, među njima na hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom i ukrajinskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostalih 19 jezika popune se sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
+Vodič postoji na 20 jezika: hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, norveškom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom, ukrajinskom i korejskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostalih 19 jezika popune se sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
 
 ## **Kako ga domaćin uređuje**
 

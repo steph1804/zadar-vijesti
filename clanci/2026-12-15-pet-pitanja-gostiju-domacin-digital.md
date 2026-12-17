@@ -42,7 +42,7 @@ Pitanje zadnjeg dana. Kratki popis „Prije odlaska” gostu kaže gdje ostaviti
 
 ## Jednom napišete, gost čita na svom jeziku
 
-Vodič pišete na hrvatskom i kliknete Prevedi. Ostalih 19 jezika popune se sami, od engleskog i njemačkog do poljskog, češkog, danskog i grčkog. Prijevod možete ispraviti, a gost jezik mijenja kad želi.
+Vodič pišete na hrvatskom i kliknete Prevedi. Ostalih 19 jezika popune se sami, od engleskog i njemačkog do poljskog, grčkog, norveškog i korejskog. Prijevod možete ispraviti, a gost jezik mijenja kad želi.
 
 Svaka jedinica ima svoj vodič i svoj QR kod. Karticu ispišete u veličini A5, A6 ili A7. Kad promijenite lozinku za Wi-Fi ili bilo što drugo, promjena vrijedi odmah, a kartica ostaje ista.
 
