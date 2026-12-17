@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:45:50.067998+00:00",
+ "updated": "2026-12-17T08:01:28.124469+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -38,7 +38,7 @@
   },
   {
    "name": "BNM portal",
-   "count": 9,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
@@ -98,7 +98,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 11,
+   "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
