@@ -7,33 +7,7 @@
    "summary": "Red plovidbe za petak, 18.12.2026."
   }
  ],
- "buses": [
-  {
-   "title": "Obavijest za Kožino",
-   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
-   "date": "2026-12-09T07:16:12+00:00"
-  },
-  {
-   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
-   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
-   "date": "2026-12-08T07:30:10+00:00"
-  },
-  {
-   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
-   "date": "2026-12-04T08:29:43+00:00"
-  },
-  {
-   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
-   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
-   "date": "2026-11-27T09:32:49+00:00"
-  },
-  {
-   "title": "Obavijest za gradske autobusne linije",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
-   "date": "2026-11-27T09:00:38+00:00"
-  }
- ],
+ "buses": null,
  "flights": [
   {
    "dir": "dolazak",
@@ -108,56 +82,7 @@
    "gate": ""
   }
  ],
- "power": [
-  {
-   "day": "17.12.2026",
-   "place": "Pašman, Tkon, Kraj",
-   "street": "",
-   "note": "kabel u kvaru",
-   "time": "12:30 - 13:00",
-   "unplanned": true
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Sukošan",
-   "street": "PUT RASKRIŽJA, PUT BARBIRA, KRALJICE JELENE",
-   "note": "",
-   "time": "08:30 - 10:30",
-   "unplanned": false
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Privlaka",
-   "street": "Put mula",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Zadar",
-   "street": "Jadranska Magistrala oko križanja sa Hrvatskog Sabora i Akcije Maslenica, Hrvatskog Sabora oko odvodnje, 72. Bojne vojne policije",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Lepuri",
-   "street": "zapadni dio naselja",
-   "note": "",
-   "time": "09:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "17.12.2026",
-   "place": "Lukoran",
-   "street": "zapadni dio mjesta",
-   "note": "",
-   "time": "13:00 - 13:30",
-   "unplanned": false
-  }
- ],
+ "power": [],
  "water": [
   {
    "day": "2026-12-16",
@@ -469,7 +394,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-17T20:03:43.641336+00:00",
+  "fetched": "2026-12-17T21:02:41.907133+00:00",
   "items": [
    {
     "id": "3jwjVQ60fyQ",
