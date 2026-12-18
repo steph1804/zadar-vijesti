@@ -5,12 +5,6 @@
    "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-19122026_2",
    "date": "2026-12-18T12:10:00+00:00",
    "summary": "Red plovidbe za subotu 19.12.2026."
-  },
-  {
-   "title": "Linije u prekidu , 18.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-za-18122026",
-   "date": "2026-12-17T14:32:00+00:00",
-   "summary": "Red plovidbe za petak, 18.12.2026."
   }
  ],
  "buses": [
@@ -42,40 +36,40 @@
  ],
  "flights": [
   {
-   "dir": "odlazak",
-   "flight": "OU4674",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-18T06:30:00",
-   "est": "2026-12-18T06:30:00",
-   "act": "2026-12-18T06:30:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
    "dir": "dolazak",
-   "flight": "OU4675",
+   "flight": "OU634",
    "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-18T15:10:00",
-   "est": "2026-12-18T15:30:00",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-20T15:50:00",
+   "est": "2026-12-20T15:50:00",
    "act": "",
    "status": "",
    "gate": ""
   },
   {
    "dir": "odlazak",
-   "flight": "OU674",
+   "flight": "OU634",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-20T16:20:00",
+   "est": "2026-12-20T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
    "via": "Pula",
-   "time": "2026-12-18T15:40:00",
-   "est": "2026-12-18T16:00:00",
+   "time": "2026-12-20T23:00:00",
+   "est": "2026-12-20T23:00:00",
    "act": "",
    "status": "",
-   "gate": "05"
+   "gate": ""
   }
  ],
  "power": [],
@@ -390,7 +384,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-18T22:03:38.006353+00:00",
+  "fetched": "2026-12-18T23:03:42.187489+00:00",
   "items": [
    {
     "id": "Utxp_8kgdSM",

@@ -976,20 +976,6 @@
   "face_img": "https://api.hrt.hr/media/98/5f/dsc-7464-20261218141608.webp"
  },
  {
-  "title": "Prometna nesreća s ozlijeđenim osobama",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-19011/19011",
-  "date": "2026-12-18T14:15:57.991827+00:00",
-  "summary": "Prometna nesreća dogodila se na dionici ceste između Vrane i Pakoštana",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
- },
- {
   "title": "Odricanje, trud i godine učenja danas su dobili potvrdu: Sveučilište u Zadru promoviralo nove magistre",
   "link": "https://ezadar.net.hr/info/3595447/odricanje-trud-i-godine-ucenja-danas-su-dobili-potvrdu-sveuciliste-u-zadru-promoviralo-nove-magistre/",
   "date": "2026-12-18T14:15:00+00:00",
@@ -1222,37 +1208,6 @@
    62.5
   ],
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/32851080.jpg"
- },
- {
-  "title": "Na božićnoj izložbi radova djelatnika MUP-a izloženi radovi Damire Fuzul",
-  "link": "https://zadarska-policija.gov.hr/vijesti/na-bozicnoj-izlozbi-radova-djelatnika-mup-a-izlozeni-radovi-damire-fuzul/19008",
-  "date": "2026-12-18T12:45:52.858614+00:00",
-  "summary": "Talenti koje djelatnici MUP-a njeguju u slobodno vrijeme: slike „Ruke u molitvi“, „Majka i dijete“, „Sirena u moru“ - likovni radovi službenice Policijske uprave zadarske izloženi na božićnoj izložbi Muzeja policije",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/bozicna%20izlozba%20mup.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": [
-   28.1,
-   42.5,
-   12.0,
-   87.7
-  ],
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/bozicna%20izlozba%20mup.jpg"
- },
- {
-  "title": "Muškarac osumnjičen za kazneno djelo Ugrožavanje okoliša otpadom",
-  "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-osumnjicen-za-kazneno-djelo-ugrozavanje-okolisa-otpadom/19007",
-  "date": "2026-12-18T12:45:52.858614+00:00",
-  "summary": "Policijski službenici su na mjestu događaja proveli očevid",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
  },
  {
   "title": "RED reagira na očitovanje Bolnice uz snimku spornog otpada",
@@ -1608,6 +1563,105 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/18/26993129.jpg"
  },
  {
+  "title": "Prometna nesreća s ozlijeđenim osobama",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-19011/19011",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Prometna nesreća dogodila se na dionici ceste između Vrane i Pakoštana",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
+  "title": "Na božićnoj izložbi radova djelatnika MUP-a izloženi radovi Damire Fuzul",
+  "link": "https://zadarska-policija.gov.hr/vijesti/na-bozicnoj-izlozbi-radova-djelatnika-mup-a-izlozeni-radovi-damire-fuzul/19008",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Talenti koje djelatnici MUP-a njeguju u slobodno vrijeme: slike „Ruke u molitvi“, „Majka i dijete“, „Sirena u moru“ - likovni radovi službenice Policijske uprave zadarske izloženi na božićnoj izložbi Muzeja policije",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/bozicna%20izlozba%20mup.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   28.1,
+   42.5,
+   12.0,
+   87.7
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/bozicna%20izlozba%20mup.jpg"
+ },
+ {
+  "title": "Muškarac osumnjičen za kazneno djelo Ugrožavanje okoliša otpadom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-osumnjicen-za-kazneno-djelo-ugrozavanje-okolisa-otpadom/19007",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Policijski službenici su na mjestu događaja proveli očevid",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Bez položenog vozačkog ispita upravljao motociklom kojem je isteklo važenje prometne dozvole, uhićen i doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/bez-polozenog-vozackog-ispita-upravljao-motociklom-kojem-je-isteklo-vazenje-prometne-dozvole-uhicen-i-doveden-na-sud-19009/19009",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Vozač je isključen iz prometa i uhićen",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg"
+ },
+ {
+  "title": "Policija od muškarca u Zadru oduzela oko 174 grama marihuane, sadnice marihuane te opremu za uzgoj",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policija-od-muskarca-u-zadru-oduzela-oko-174-grama-marihuane-sadnice-marihuane-te-opremu-za-uzgoj/19006",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Muškarca se sumnjiči za kazneno djelo Neovlaštena proizvodnja i promet drogama",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 18. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19005/19005",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
+ },
+ {
+  "title": "Biograd: zatečen u prometu bez položenog vozačkog ispita i bez pojasa",
+  "link": "https://zadarska-policija.gov.hr/vijesti/biograd-zatecen-u-prometu-bez-polozenog-vozackog-ispita-i-bez-pojasa/19004",
+  "date": "2026-12-18T11:00:00+00:00",
+  "summary": "Zbog prekršaja vožnje prije stjecanja prava na upravljanje te nekorištenja sigurnosnog pojasa muškarac je kažnjen novčanom kaznom od 1450 eura",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
+ },
+ {
   "title": "BLAGDANSKO OZRAČJE Župan u posjetu korisnicima zadarskih domova i Centra Mocire",
   "link": "https://www.antenazadar.hr/clanak/2026/12/blagdansko-ozracje-zupan-u-posjetu-korisnicima-zadarskih-domova-i-centra-mocire/",
   "date": "2026-12-18T11:00:00+00:00",
@@ -1776,18 +1830,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261218061347_167171-scaled.avif"
- },
- {
-  "title": "Bez položenog vozačkog ispita upravljao motociklom kojem je isteklo važenje prometne dozvole, uhićen i doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/bez-polozenog-vozackog-ispita-upravljao-motociklom-kojem-je-isteklo-vazenje-prometne-dozvole-uhicen-i-doveden-na-sud-19009/19009",
-  "date": "2026-12-18T10:01:27.815826+00:00",
-  "summary": "Vozač je isključen iz prometa i uhićen",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg"
  },
  {
   "title": "Lauri Gnjatović pauk u Zadru odnio auto: \"Zbog 15 minuta parkinga. Not cool\"",
@@ -1967,20 +2009,6 @@
   "face_img": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_011026_159700046.jpg"
  },
  {
-  "title": "Policija od muškarca u Zadru oduzela oko 174 grama marihuane, sadnice marihuane te opremu za uzgoj",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policija-od-muskarca-u-zadru-oduzela-oko-174-grama-marihuane-sadnice-marihuane-te-opremu-za-uzgoj/19006",
-  "date": "2026-12-18T09:15:54.121468+00:00",
-  "summary": "Muškarca se sumnjiči za kazneno djelo Neovlaštena proizvodnja i promet drogama",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
- },
- {
   "title": "VK ZADAR 1952 Kadeti pred velikim ispitom – na domaćem bazenu love mjesto među najboljima u Hrvatskoj!",
   "link": "https://www.antenazadar.hr/clanak/2026/12/vk-zadar-1952-kadeti-pred-velikim-ispitom-na-domacem-bazenu-love-mjesto-medu-najboljima-u-hrvatskoj/",
   "date": "2026-12-18T09:15:53+00:00",
@@ -2077,34 +2105,6 @@
   "source_url": "https://bnm-portal.com/",
   "face": null,
   "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/936168390_1159885520279335_5844088563610480270_n.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 18. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19005/19005",
-  "date": "2026-12-18T09:01:29.594416+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
- },
- {
-  "title": "Biograd: zatečen u prometu bez položenog vozačkog ispita i bez pojasa",
-  "link": "https://zadarska-policija.gov.hr/vijesti/biograd-zatecen-u-prometu-bez-polozenog-vozackog-ispita-i-bez-pojasa/19004",
-  "date": "2026-12-18T09:01:29.594416+00:00",
-  "summary": "Zbog prekršaja vožnje prije stjecanja prava na upravljanje te nekorištenja sigurnosnog pojasa muškarac je kažnjen novčanom kaznom od 1450 eura",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
  },
  {
   "title": "VIKEND NA VIŠNJIKU – košarka, gimnastika…",
