@@ -34,15 +34,19 @@ Napravili smo ga za domaćine s jednim do petnaest apartmana, soba ili kuća za 
 - **Wi-Fi:** naziv mreže i lozinku, te QR kod kojim se mobitel spoji bez upisivanja.
 - **Dolazak i odlazak:** adresu, poveznicu na karte, vrijeme prijave i odjave, upute za ključ i parking, s fotografijama.
 - **Kako radi:** upute za klimu, perilicu, kuhalo, TV i ostale uređaje.
-- **Kućni red:** noćni mir, pušenje, ljubimci, otpad. Najčešća pravila već su prevedena, vi samo odaberete što vrijedi kod vas.
+- **Kućni red:** noćni mir, pušenje, ljubimci. Najčešća pravila već su prevedena, vi samo odaberete što vrijedi kod vas.
+- **Razvrstavanje otpada:** koji spremnik je za papir, plastiku, staklo i biootpad, u bojama kakve su kod vas, i gdje stoje.
 - **Preporuke u blizini:** plaže, konobe, trgovine, ljekarna, izleti, s poveznicom na karte.
 - **Ponuda domaćina:** domaće ulje, vino, najam bicikla ili SUP-a, transfer. Gost vam se javlja gumbom koji otvara WhatsApp.
 - **Prije odlaska:** kratak popis, na primjer gdje ostaviti ključ i što napraviti sa smećem.
-- **Kontakt i hitni brojevi:** uz njih i gumb za Google recenziju i gumb za izravnu rezervaciju idući put.
+- **Kontakt i hitni brojevi:** 112, policija, hitna pomoć i vaš broj, uz gumb za Google recenziju.
+- **Idući put:** kod za popust i gumb za izravnu rezervaciju, da se gost sljedeće godine vrati bez provizije.
+- **Online prijava:** gost prije dolaska mobitelom skenira putovnicu ili osobnu, a vi podatke imate spremne za eVisitor.
+- **Preporuka prijatelju:** gost jednim dodirom pošalje prijatelju lokaciju vašeg smještaja na Google kartama.
 
 ## **Na 20 jezika, bez prevođenja ručno**
 
-Vodič postoji na 20 jezika: hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, norveškom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom, ukrajinskom i korejskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostalih 19 jezika popune se sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik.
+Vodič postoji na 20 jezika: hrvatskom, engleskom, njemačkom, talijanskom, francuskom, španjolskom, portugalskom, nizozemskom, danskom, švedskom, norveškom, poljskom, češkom, slovačkom, slovenskom, mađarskom, rumunjskom, grčkom, ukrajinskom i korejskom. Vi pišete na jednom jeziku i kliknete Prevedi, a ostalih 19 jezika popune se sami. Prijevod možete ispraviti, a gost u svakom trenutku može promijeniti jezik. Kad ga gost jednom otvori, vodič se spremi na mobitel i radi i bez interneta.
 
 ## **Kako ga domaćin uređuje**
 
