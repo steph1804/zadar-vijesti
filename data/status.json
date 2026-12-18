@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:01:29.594416+00:00",
+ "updated": "2026-12-18T09:15:54.121468+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 5,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
@@ -89,10 +89,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 503: Service Unavailable"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
