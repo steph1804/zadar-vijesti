@@ -390,7 +390,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-18T11:05:42.655677+00:00",
+  "fetched": "2026-12-18T12:02:08.127600+00:00",
   "items": [
    {
     "id": "3jwjVQ60fyQ",
@@ -449,6 +449,14 @@
     "image": "https://i.ytimg.com/vi/fw8l2XX3xHE/mqdefault.jpg"
    },
    {
+    "id": "aPJe1DwO5_8",
+    "title": "Prosvjed mladih na Narodnom trgu u Zadru #Zadar #Shorts",
+    "channel": "Kalelarga info Zadar",
+    "date": "2026-12-13T02:51:20+00:00",
+    "link": "https://www.youtube.com/watch?v=aPJe1DwO5_8",
+    "image": "https://i.ytimg.com/vi/aPJe1DwO5_8/mqdefault.jpg"
+   },
+   {
     "id": "c9wLUH93pXc",
     "title": "VIDA info - Zadarska vlast ponovno okrenula leđa antifašistima",
     "channel": "VIDA",
@@ -503,14 +511,6 @@
     "date": "2026-12-08T16:37:35+00:00",
     "link": "https://www.youtube.com/watch?v=LaTMzaNg-Qg",
     "image": "https://i.ytimg.com/vi/LaTMzaNg-Qg/mqdefault.jpg"
-   },
-   {
-    "id": "HwJvGMySoXE",
-    "title": "Čišćenje apartmana i vila Zadar | CAPE Luxury Cleaning #Shorts",
-    "channel": "CAPE Luxury Cleaning & Property Management",
-    "date": "2026-12-08T10:45:03+00:00",
-    "link": "https://www.youtube.com/watch?v=HwJvGMySoXE",
-    "image": "https://i.ytimg.com/vi/HwJvGMySoXE/mqdefault.jpg"
    }
   ]
  }
