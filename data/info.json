@@ -13,7 +13,33 @@
    "summary": "Red plovidbe za subotu 19.12.2026."
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  },
+  {
+   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
+   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
+   "date": "2026-12-08T07:30:10+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
+   "date": "2026-12-04T08:29:43+00:00"
+  },
+  {
+   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
+   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
+   "date": "2026-11-27T09:32:49+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
+   "date": "2026-11-27T09:00:38+00:00"
+  }
+ ],
  "flights": [
   {
    "dir": "odlazak",
@@ -364,8 +390,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-18T13:02:43.436525+00:00",
+  "fetched": "2026-12-18T14:02:43.739375+00:00",
   "items": [
+   {
+    "id": "Utxp_8kgdSM",
+    "title": "24nep I Hrvaška – Sukošan, Zadarska županija I Apartmajska hiša z depandanso I PRODAMO",
+    "channel": "24nep d.o.o. I Nepremičninska agencija",
+    "date": "2026-12-18T13:50:21+00:00",
+    "link": "https://www.youtube.com/watch?v=Utxp_8kgdSM",
+    "image": "https://i.ytimg.com/vi/Utxp_8kgdSM/mqdefault.jpg"
+   },
    {
     "id": "x-MPApSADKc",
     "title": "Zadarska županija: tko raste, a tko gubi ljude? #Shorts",
@@ -477,14 +511,6 @@
     "date": "2026-12-09T16:31:08+00:00",
     "link": "https://www.youtube.com/watch?v=rFv7wGv_fqI",
     "image": "https://i.ytimg.com/vi/rFv7wGv_fqI/mqdefault.jpg"
-   },
-   {
-    "id": "F-g3CetdwFQ",
-    "title": "El mar en Zadar sigue cantando",
-    "channel": "World Adventurer",
-    "date": "2026-12-09T07:39:52+00:00",
-    "link": "https://www.youtube.com/watch?v=F-g3CetdwFQ",
-    "image": "https://i.ytimg.com/vi/F-g3CetdwFQ/mqdefault.jpg"
    }
   ]
  }
