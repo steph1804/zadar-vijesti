@@ -1,5 +1,19 @@
 [
  {
+  "title": "Prometna nesreća s ozlijeđenim osobama",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-19011/19011",
+  "date": "2026-12-18T14:15:57.991827+00:00",
+  "summary": "Prometna nesreća dogodila se na dionici ceste između Vrane i Pakoštana",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
   "title": "Prvi papa koji je posjetio Hrvatsku stigao je upravo u Zadar, nakon 850 godina nadbiskup Zgrablić najavio veliko slavlje",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/prvi-papa-koji-je-posjetio-hrvatsku-stigao-je-upravo-u-zadar-nakon-850-godina-nadbiskup-zgrablic-najavio-veliko-slavlje/",
   "date": "2026-12-18T14:00:27+00:00",
@@ -38,7 +52,7 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/img_8042-d69c388165fe58647fac4c6f-1052x696-b2b064f594592f24605e60c4.jpeg"
  },
  {
-  "title": "LOŠA VREMENSKA PROGNOZA Otkazan večerašnji koncert Stjepana Lacha na Forumu – najava događanja za sutra na Adventu u Zadru",
+  "title": "LOŠA VREMENSKA PROGNOZA Otkazan večerašnji koncert Stjepana Lacha na Forumu",
   "link": "https://www.antenazadar.hr/clanak/2026/12/losa-vremenska-prognoza-otkazan-vecerasnji-koncert-stjepana-lacha-na-forumu-najava-dogadanja-za-sutra-na-adventu-u-zadru/",
   "date": "2026-12-18T13:58:38+00:00",
   "summary": "Glazbeni program na Trgu Petra Zoranića i Božićnom gramofonu, sajmovi rukotvorina i druženje za djecu dio su programa Adventa u Zadru u subotu, 19. prosinca. Poslijepodne je rezervirano i za razgovor o izazovima roditeljstva te čitanje biblijskih priča.",
@@ -1827,7 +1841,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/zadar-se-nije-oznojio-samobor-razbijen-s-pola-gasa-a-modric-je-sacuvao-glavne-adute-za-cluj-15775752",
   "date": "2026-12-17T19:43:00+00:00",
   "summary": "SAMOBOR – ZADAR 66:100 (13:34, 19:26, 14:22, 20:18) SAMOBOR – SD Samobor. Gledatelja: 250. Suci: Mikulić, Hartman, Lipovac.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/17/f_40093860_1280.jpg?1797602008",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/17/f_40093860_1280.jpg?1797603018",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1841,7 +1855,7 @@
    44.3,
    48.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/17/f_40093860_1280.jpg?1797602008"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/17/f_40093860_1280.jpg?1797603018"
  },
  {
   "title": "Zadar sa “stotkom” riješio Samobor i zagrijao se za Cluj, Mirčeta i Bičić iskoristili priliku",
@@ -5077,25 +5091,6 @@
   "source_url": "https://radio.hrt.hr/radio-zadar",
   "face": null,
   "face_img": "https://api.hrt.hr/media/12/85/pirotehnika2-20261216132813.webp"
- },
- {
-  "title": "HAVC odobrio 103.000 eura za film Melite Vrsaljko o otpadu zakopanom kod Benkovca",
-  "link": "https://ezadar.net.hr/kultura/3595270/havc-odobrio-103-000-eura-za-film-melite-vrsaljko-o-otpadu-zakopanom-kod-benkovca/",
-  "date": "2026-12-16T13:25:00+00:00",
-  "summary": "Istraživačka novinarka i dokumentaristica potpisuje scenarij i režiju filma koji se bavi ilegalnim odlaganjem otpada u benkovačkim kamenolomima, ali i pritiscima kojima je bila izložena tijekom istraživanja. HAVC je isti",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_180323_98920054.webp",
-  "source": "eZadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   5.8,
-   34.8,
-   41.7,
-   53.4
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_180323_98920054.webp"
  },
  {
   "title": "Iz bolnice pušten vozač koji je prevozio drogu i pokušao pregaziti policajca pa je upucan u glavu. Odmah je uhićen",
