@@ -14,6 +14,26 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12436899.jpg"
  },
  {
+  "title": "Cluj dolazi u Zadar: Rumunji su nakon doselekcije prekinuli negativan niz, ali u obrani je i dalje “promaja”",
+  "link": "https://ezadar.net.hr/sport/3595396/cluj-dolazi-u-zadar-rumunji-su-nakon-doselekcije-prekinuli-negativan-niz-ali-u-obrani-je-i-dalje-promaja/",
+  "date": "2026-12-18T10:02:42+00:00",
+  "summary": "U 12. kolu ABA lige Zadar će na Višnjiku biti domaćin rumunjskom Cluju. Od posljednjeg međusobnog dvoboja ova dva kluba i gostujuće pobjede Zadra prošlo je manje od mjesec dana,",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/cluj-williams-1536x1206-c979163b9c608f8acc726f85-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   0.7,
+   33.3,
+   36.4,
+   75.9
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/cluj-williams-1536x1206-c979163b9c608f8acc726f85-1052x696.jpg"
+ },
+ {
   "title": "Hrpe otpada u krugu zadarske bolnice, uprava priznaje: “Kapaciteti više ne odgovaraju opsegu poslovanja”",
   "link": "https://023.hr/2026/12/hrpe-otpada-u-krugu-zadarske-bolnice-uprava-priznaje-kapaciteti-vise-ne-odgovaraju-opsegu-poslovanja/",
   "date": "2026-12-18T10:01:59+00:00",
@@ -136,7 +156,7 @@
   "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/20261218_093701.jpg"
  },
  {
-  "title": "Kod Zadra se priprema željeznički tunel koji će srušiti rekord: Ogroman projekt riješit će veliki problem",
+  "title": "Kod Zadra se priprema tunel koji će srušiti rekord",
   "link": "https://www.tportal.hr/biznis/clanak/kod-zadra-se-priprema-zeljeznicki-tunel-koji-ce-srusiti-rekord-ogroman-projekt-rijesit-ce-veliki-problem-20261218",
   "date": "2026-12-18T09:34:00+00:00",
   "summary": "HŽ Infrastruktura raspisala je natječaj za geotehnička istraživanja na trasi buduće željezničke obilaznice Bibinja i teretnog kolodvora Gaženica. Projekt procijenjen na oko 150 milijuna eura uključuje uklanjanje pruge iz središta mjesta i gradnju tunela dugog tri kilometra, koji bi nadmašio današnji hrvatski rekord",
@@ -2381,26 +2401,6 @@
   "face_img": "https://media.jutarnji.hr/images/slike/2026/12/16/f_40076470_1280.jpg?1797544868"
  },
  {
-  "title": "Zadarska profesorica okupila 70 mladih volontera: „Nećemo promijeniti svijet, ali nekome možemo promijeniti dan“",
-  "link": "https://ezadar.net.hr/info/3595320/zadarska-profesorica-okupila-70-mladih-volontera-necemo-promijeniti-svijet-ali-nekome-mozemo-promijeniti-dan/",
-  "date": "2026-12-17T11:00:00+00:00",
-  "summary": "Kada su je iz Volonterskog centra Zadar nazvali i rekli joj da je ponovno nominirana za volonterku godine u Zadarskoj županiji, profesorica Ana Lukanović Grgurović gotovo je odlučila ne otići",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ana_volonterka-5e032c07b774ab707d239fef-1052x696-7410989ca10b57a513b50278.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   12.3,
-   36.7,
-   40.7,
-   49.7
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ana_volonterka-5e032c07b774ab707d239fef-1052x696-7410989ca10b57a513b50278.jpg"
- },
- {
   "title": "Obavijest korisnicima",
   "link": "https://www.cistoca-zadar.hr/novosti/novosti-1/obavijest-korisnicima-511.html",
   "date": "2026-12-17T11:00:00+00:00",
@@ -2454,6 +2454,26 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
+  "title": "Zadarska profesorica okupila 70 mladih volontera: „Nećemo promijeniti svijet, ali nekome možemo promijeniti dan“",
+  "link": "https://ezadar.net.hr/info/3595320/zadarska-profesorica-okupila-70-mladih-volontera-necemo-promijeniti-svijet-ali-nekome-mozemo-promijeniti-dan/",
+  "date": "2026-12-17T11:00:00+00:00",
+  "summary": "Kada su je iz Volonterskog centra Zadar nazvali i rekli joj da je ponovno nominirana za volonterku godine u Zadarskoj županiji, profesorica Ana Lukanović Grgurović gotovo je odlučila ne otići",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ana_volonterka-5e032c07b774ab707d239fef-1052x696-7410989ca10b57a513b50278.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   12.3,
+   36.7,
+   40.7,
+   49.7
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ana_volonterka-5e032c07b774ab707d239fef-1052x696-7410989ca10b57a513b50278.jpg"
  },
  {
   "title": "Najvolonterka Zadarske županije Ana Lukanović Grgurović: “Nećemo promijeniti svijet, ali nekome možemo promijeniti dan”",
