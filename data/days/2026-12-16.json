@@ -310,8 +310,7 @@
 "also": [
 "HRT Radio Zadar",
 "Slobodna Dalmacija/Zadar",
-"Antena Zadar",
-"eZadar"
+"Antena Zadar"
 ]
 },
 {
@@ -401,7 +400,9 @@
 "topics": [
 "Zadar"
 ],
-"also": []
+"also": [
+"Opća bolnica Zadar"
+]
 },
 {
 "title": "ODABRAN DOBAVLJAČ OPREME Grad Zadar proširuje nadzor brzine na tri nove",
@@ -512,9 +513,7 @@
 "topics": [
 "Zadar"
 ],
-"also": [
-"023 portal"
-]
+"also": []
 },
 {
 "title": "Modrić o idućem protivniku Zadra: Doveli su tri nova igrača, trebali bi biti u sastavu protiv nas",
@@ -656,9 +655,7 @@
 "topics": [
 "Županija"
 ],
-"also": [
-"Zadarski list"
-]
+"also": []
 },
 {
 "title": "Pale prve ostavke u DP-u, što će učiniti državni tajnik iz Benkovca Frane Tokić?",
