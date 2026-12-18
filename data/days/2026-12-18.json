@@ -1,5 +1,62 @@
 [
 {
+"title": "Bez položenog vozačkog ispita upravljao motociklom kojem je isteklo važenje prometne dozvole, uhićen i doveden na sud",
+"link": "https://zadarska-policija.gov.hr/vijesti/bez-polozenog-vozackog-ispita-upravljao-motociklom-kojem-je-isteklo-vazenje-prometne-dozvole-uhicen-i-doveden-na-sud-19009/19009",
+"source": "Policija Zadar",
+"date": "2026-12-18T10:01:27.815826+00:00",
+"summary": "Vozač je isključen iz prometa i uhićen",
+"topics": [],
+"also": []
+},
+{
+"title": "Lauri Gnjatović pauk u Zadru odnio auto: \"Zbog 15 minuta parkinga. Not cool\"",
+"link": "https://www.index.hr/magazin/clanak/lauri-gnjatovic-pauk-u-zadru-odnio-auto-zbog-15-minuta-parkinga-not-cool/2870218.aspx",
+"source": "Index.hr",
+"date": "2026-12-18T09:56:00+00:00",
+"summary": "BIVŠOJ Miss Universe Hrvatske Lauri Gnjatović pauk je u Zadru odvezao automobil.",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "RED upozorio na gomilanje otpada u dvorištu zadarske bolnice, evo što na prozivke kaže Uprava",
+"link": "https://radio.hrt.hr/radio-zadar/vijesti/red-upozorio-na-gomilanje-otpada-u-dvoristu-zadarske-bolnice-evo-sto-na-prozivke-kaze-uprava-13067608",
+"source": "HRT Radio Zadar",
+"date": "2026-12-18T09:54:00+00:00",
+"summary": "Građanska inicijativa RED upozorila je na zabrinjavajuće gomilanje medicinskog otpada u krugu Opće bolnice Zadar. Iz inicijative poručuju kako je nedopustivo da se ovakvi prizori događaju u zdravstvenoj ustanovi dok…",
+"topics": [
+"Zadar"
+],
+"also": [
+"eZadar"
+]
+},
+{
+"title": "OD TRENINGA DO UTAKMICA Josip Pedić o svemu što je obilježilo polusezonu NK Zara",
+"link": "https://www.antenazadar.hr/clanak/2026/12/od-treninga-do-utakmica-josip-pedic-o-svemu-sto-je-obiljezilo-polusezonu-nk-zara/",
+"source": "Antena Zadar",
+"date": "2026-12-18T09:53:22+00:00",
+"summary": "Voditelj škole nogoneta i trener NK Zara iz Zadra, Josip Pedić (41), osvrnuo se na polusezonu koja je upravo završila. Kadeti Polusezonu su završili s 5 pobjeda i 4 poraza, uz gol-razliku 17:17, što ih trenutno svrstava…",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": []
+},
+{
+"title": "Na tržnici otvoreni Dani meda, Kocet: “Zatvorimo granice onome što nije pravi med”",
+"link": "https://023.hr/2026/12/na-trznici-otvoreni-dani-meda-kocet-zatvorimo-granice-onome-sto-nije-pravi-med/",
+"source": "023 portal",
+"date": "2026-12-18T09:51:08+00:00",
+"summary": "Na zadarskoj tržnici do subote izlaže tridesetak pčelara i proizvođača, a Zadarska županija za potpore pčelarima ima spremno oko 250.000 eura. Predsjednik Hrvatskog pčelarskog saveza upozorio je da je trećina meda koji…",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": []
+},
+{
 "title": "Zbog gripe stroža pravila u zadarskoj bolnici: jedan posjetitelj dnevno i najviše 10 minuta uz pacijenta",
 "link": "https://023.hr/2026/12/zbog-gripe-stroza-pravila-u-zadarskoj-bolnici-jedan-posjetitelj-dnevno-i-najvise-10-minuta-uz-pacijenta/",
 "source": "023 portal",
@@ -13,6 +70,17 @@
 "Znet",
 "Zadarski list"
 ]
+},
+{
+"title": "Pakoška lignjada ove godine postaje brkata u čast Miši Kovaču",
+"link": "https://bnm-portal.com/pakoska-lignjada-ove-godine-postaje-brkata-u-cast-misi-kovacu/",
+"source": "BNM portal",
+"date": "2026-12-18T09:36:27+00:00",
+"summary": "Pakoštane se pripremaju za devetu po redu lignjadu, a ovogodišnje izdanje nosi poseban šarm – bit će to Brkata lignjada, posvećena Miši Kovaču. Iako je prvotno bila planirana za ovaj vikend, zbog najave juga i…",
+"topics": [
+"Županija"
+],
+"also": []
 },
 {
 "title": "Kod Zadra se priprema željeznički tunel koji će srušiti rekord: Ogroman projekt riješit će veliki problem",
@@ -81,13 +149,11 @@
 "link": "https://zadarska-policija.gov.hr/vijesti/policija-od-muskarca-u-zadru-oduzela-oko-174-grama-marihuane-sadnice-marihuane-te-opremu-za-uzgoj/19006",
 "source": "Policija Zadar",
 "date": "2026-12-18T09:15:54.121468+00:00",
-"summary": "",
+"summary": "Muškarca se sumnjiči za kazneno djelo Neovlaštena proizvodnja i promet drogama",
 "topics": [
 "Zadar"
 ],
-"also": [
-"Slobodna Dalmacija/Zadar"
-]
+"also": []
 },
 {
 "title": "VK ZADAR 1952 Kadeti pred velikim ispitom – na domaćem bazenu love mjesto među najboljima u Hrvatskoj!",
@@ -126,7 +192,9 @@
 "Zadar",
 "Županija"
 ],
-"also": []
+"also": [
+"Slobodna Dalmacija/Zadar"
+]
 },
 {
 "title": "OB Zadar: Privremeno se ograničavaju posjeti pacijentima",
