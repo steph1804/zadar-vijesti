@@ -1,6 +1,12 @@
 {
  "Jadrolinija": [
   {
+   "title": "Linije u prekidu 20.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-20122026",
+   "date": "2026-12-19T16:53:00+00:00",
+   "summary": "Red plovidbe u nedjelju, 20.12.2026"
+  },
+  {
    "title": "Linije u prekidu 19.12.2026.",
    "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-19122026_2",
    "date": "2026-12-18T12:10:00+00:00",
@@ -384,7 +390,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-19T15:03:42.733682+00:00",
+  "fetched": "2026-12-19T16:03:40.736320+00:00",
   "items": [
    {
     "id": "Utxp_8kgdSM",
