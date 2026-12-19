@@ -468,18 +468,6 @@
   "face_img": "https://api.hrt.hr/media/58/d3/pirotehnika3-20261219135550.webp"
  },
  {
-  "title": "Policija ponovno upozorava: Lažni liječnici telefonom nazivaju i traže novac od građana",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policija-ponovno-upozorava-lazni-lijecnici-telefonom-nazivaju-i-traze-novac-od-gradjana-19015/19015",
-  "date": "2026-12-19T13:45:52.787485+00:00",
-  "summary": "Prevaranti se predstavljaju kao liječnici, izmišljaju hitne operacije članova obitelji i traže predaju gotovine ispred kuće ili na ulici",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
- },
- {
   "title": "DRAMA U ZADRU Kupci platili stanove, neki već otplaćuju kredite, a ključeva nema ni nakon pola godine",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/drama-u-zadru-kupci-platili-stanove-neki-vec-otplacuju-kredite-a-kljuceva-nema-ni-nakon-pola-godine/",
   "date": "2026-12-19T13:45:23+00:00",
@@ -780,9 +768,21 @@
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/DSC03856.jpg"
  },
  {
+  "title": "Policija ponovno upozorava: Lažni liječnici telefonom nazivaju i traže novac od građana",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policija-ponovno-upozorava-lazni-lijecnici-telefonom-nazivaju-i-traze-novac-od-gradjana-19015/19015",
+  "date": "2026-12-19T11:00:00+00:00",
+  "summary": "Prevaranti se predstavljaju kao liječnici, izmišljaju hitne operacije članova obitelji i traže predaju gotovine ispred kuće ili na ulici",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
+ },
+ {
   "title": "Mir i dobro: Zadarska policija sinoć od tri osobe oduzela ukupno 243 razna pirotehnička sredstva",
   "link": "https://zadarska-policija.gov.hr/vijesti/mir-i-dobro-zadarska-policija-sinoc-od-tri-osobe-oduzela-ukupno-243-razna-pirotehnicka-sredstva/19014",
-  "date": "2026-12-19T11:01:25.656370+00:00",
+  "date": "2026-12-19T11:00:00+00:00",
   "summary": "Uporaba pirotehnička sredstva kategorije F2 i F3 dozvoljena je u razdoblju od 27. prosinca do 1. siječnja, ali samo osobama starijima od 18 godina",
   "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/PIROTEHNIKA3.jpg",
   "source": "Policija Zadar",
@@ -807,6 +807,60 @@
   "source_url": "https://www.znet.hr/",
   "face": null,
   "face_img": "https://www.znet.hr/wp-content/uploads/2024/12/shopping-mall-2605815_1280-1000x600.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 19. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19012/19012",
+  "date": "2026-12-19T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/policija05.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/policija05.jpg"
+ },
+ {
+  "title": "Prometna nesreća s ozlijeđenim osobama - nadopuna informacije",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-nadopuna-informacije/19011",
+  "date": "2026-12-19T11:00:00+00:00",
+  "summary": "Od posljedica ozljeda zadobivenih u prometnoj nesreći, 40-godišnji vozač je noćas preminuo u zadarskoj bolnici",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
+  "title": "Kod vozača utvrđeno 1,78 promila alkohola, doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/kod-vozaca-utvrdjeno-1-78-promila-alkohola-doveden-na-sud/19010",
+  "date": "2026-12-19T11:00:00+00:00",
+  "summary": "Policija je u optužnom prijedlogu za vozača zatražila zadržavanje, kaznu zatvora te izricanje zaštitne mjere zabrane upravljanja",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
+ },
+ {
+  "title": "Zadar: Rezultati provedene akcije u prometu - \"Brzina\"",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-rezultati-provedene-akcije-u-prometu-brzina/19013",
+  "date": "2026-12-19T11:00:00+00:00",
+  "summary": "Tijekom osmosatne prometne akcije policijski službenici prometne policije utvrdili su 153 prekršaja",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/Brzinomjer.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/Brzinomjer.jpg"
  },
  {
   "title": "Poljoprivrednicima u Zadarskoj županiji 280 tisuća eura, donosimo popis dobitnika",
@@ -1153,34 +1207,6 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33044346.jpg"
  },
  {
-  "title": "Sažetak dnevnih događanja PU zadarske, 19. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19012/19012",
-  "date": "2026-12-19T09:31:13.050809+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/policija05.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//PU_ZD/policija05.jpg"
- },
- {
-  "title": "Prometna nesreća s ozlijeđenim osobama - nadopuna informacije",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-nadopuna-informacije/19011",
-  "date": "2026-12-19T09:31:13.050809+00:00",
-  "summary": "Od posljedica ozljeda zadobivenih u prometnoj nesreći, 40-godišnji vozač je noćas preminuo u zadarskoj bolnici",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
- },
- {
   "title": "Ciklon o skladištu opasnog otpada u Bibinjama: \"Razumijemo zabrinutost mještana, ali ne predstavljamo prijetnju\"",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/ciklon-o-skladistu-opasnog-otpada-u-bibinjama-razumijemo-zabrinutost-mjestana-ali-ne-predstavljamo-prijetnju-1596516",
   "date": "2026-12-19T09:30:00+00:00",
@@ -1194,32 +1220,6 @@
   "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": null,
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/19/33041339.jpg"
- },
- {
-  "title": "Kod vozača utvrđeno 1,78 promila alkohola, doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/kod-vozaca-utvrdjeno-1-78-promila-alkohola-doveden-na-sud/19010",
-  "date": "2026-12-19T09:15:54.268627+00:00",
-  "summary": "Policija je u optužnom prijedlogu za vozača zatražila zadržavanje, kaznu zatvora te izricanje zaštitne mjere zabrane upravljanja",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
- },
- {
-  "title": "Zadar: Rezultati provedene akcije u prometu - \"Brzina\"",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-rezultati-provedene-akcije-u-prometu-brzina/19013",
-  "date": "2026-12-19T09:15:54.268627+00:00",
-  "summary": "Tijekom osmosatne prometne akcije policijski službenici prometne policije utvrdili su 153 prekršaja",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/Brzinomjer.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/Brzinomjer.jpg"
  },
  {
   "title": "Zadarska profesorica dobila jedno od najvećih priznanja u hrvatskom školskom sportu",
