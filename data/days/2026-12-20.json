@@ -24,6 +24,18 @@
 "also": []
 },
 {
+"title": "Modrić: Zamjene nisu dobro reagirale, potrebni su mi svi igrači da se ne dogode ovakve situacije",
+"link": "https://ezadar.net.hr/sport/3595784/modric-zamjene-nisu-dobro-reagirale-potrebni-su-mi-svi-igraci-da-se-ne-dogode-ovakve-situacije/",
+"source": "eZadar",
+"date": "2026-12-20T18:32:08+00:00",
+"summary": "Zadar je na Višnjiku poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": []
+},
+{
 "title": "Zadar upisao drugi uzastopni poraz u ABA ligi",
 "link": "https://sportklub.hr/kosarka/zadar-upisao-drugi-uzastopni-poraz-u-aba-ligi/",
 "source": "Sportklub",
@@ -124,17 +136,6 @@
 "also": []
 },
 {
-"title": "Koliko ljeptoica na jednom mjestu: Pogledajte kako su se djevojke zabavljale u centru Zadra",
-"link": "https://net.hr/hot/zvijezde/koliko-ljeptoica-na-jednom-mjestu-pogledajte-kako-su-se-djevojke-zabavljale-u-centru-zadra-3c99cc8e-fc8c-11f1-96ed-9600040c8f8e",
-"source": "Net.hr",
-"date": "2026-12-20T16:08:50+00:00",
-"summary": "",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
 "title": "Božićni koncert i druženje s prijateljima Udruge Điran",
 "link": "https://www.nasiskolji.hr/2026/12/20/bozicni-koncert-i-druzenje-s-prijateljima-udruge-diran/",
 "source": "Naši školji",
@@ -142,6 +143,17 @@
 "summary": "Već četrnaest godina Udruga Điran iz Ugljana za svoje sumještane, prijatelje i sve ljude dobre volje organizira božićni koncert i prigodno druženje uz tradicionalne dalmatinske specijalitete.",
 "topics": [
 "Otoci"
+],
+"also": []
+},
+{
+"title": "Koliko ljepotica na jednom mjestu: Pogledajte kako su se djevojke zabavljale u centru Zadra",
+"link": "https://net.hr/hot/zvijezde/koliko-ljeptoica-na-jednom-mjestu-pogledajte-kako-su-se-djevojke-zabavljale-u-centru-zadra-3c99cc8e-fc8c-11f1-96ed-9600040c8f8e",
+"source": "Net.hr",
+"date": "2026-12-20T16:08:00+00:00",
+"summary": "",
+"topics": [
+"Zadar"
 ],
 "also": []
 },
@@ -229,12 +241,14 @@
 "link": "https://ezadar.net.hr/sport/3595771/novi-poraz-zadra-cluj-se-na-visnjiku-revansirao-u-divljoj-utakmici-punoj-preokreta/",
 "source": "eZadar",
 "date": "2026-12-20T15:13:19+00:00",
-"summary": "Zadar je na Višnjiku igra poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
+"summary": "Zadar je na Višnjiku poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
 "topics": [
 "Zadar",
 "Sport"
 ],
-"also": []
+"also": [
+"023 portal"
+]
 },
 {
 "title": "Zadar – Cluj: Zadar u minusu na poluvremenu",
@@ -602,8 +616,7 @@
 "Sport"
 ],
 "also": [
-"Slobodna Dalmacija/Zadar",
-"KK Zadar"
+"Slobodna Dalmacija/Zadar"
 ]
 },
 {

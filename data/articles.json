@@ -35,6 +35,26 @@
   "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/niko-sare-zadar-150x150.jpg"
  },
  {
+  "title": "Modrić: Zamjene nisu dobro reagirale, potrebni su mi svi igrači da se ne dogode ovakve situacije",
+  "link": "https://ezadar.net.hr/sport/3595784/modric-zamjene-nisu-dobro-reagirale-potrebni-su-mi-svi-igraci-da-se-ne-dogode-ovakve-situacije/",
+  "date": "2026-12-20T18:32:08+00:00",
+  "summary": "Zadar je na Višnjiku poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ajv04100-scaled-07adbfd3211aade90d0af47d-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   8.5,
+   53.4,
+   48.4,
+   99.2
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ajv04100-scaled-07adbfd3211aade90d0af47d-1052x696.jpg"
+ },
+ {
   "title": "Zadar upisao drugi uzastopni poraz u ABA ligi",
   "link": "https://sportklub.hr/kosarka/zadar-upisao-drugi-uzastopni-poraz-u-aba-ligi/",
   "date": "2026-12-20T18:20:44+00:00",
@@ -109,7 +129,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/prva-petorka-nosila-zadar-klupa-nije-pratila-cluj-se-osvetio-u-kresinoj-dvorani-15776567",
   "date": "2026-12-20T18:01:00+00:00",
   "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791964",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797793215",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -123,7 +143,7 @@
    22.5,
    64.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791964"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797793215"
  },
  {
   "title": "Čija je briga za djecu iskrenija i što od te rasprave imaju žrtve?",
@@ -196,25 +216,6 @@
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/Vedran-Doru--i----1-.jpg"
  },
  {
-  "title": "Koliko ljeptoica na jednom mjestu: Pogledajte kako su se djevojke zabavljale u centru Zadra",
-  "link": "https://net.hr/hot/zvijezde/koliko-ljeptoica-na-jednom-mjestu-pogledajte-kako-su-se-djevojke-zabavljale-u-centru-zadra-3c99cc8e-fc8c-11f1-96ed-9600040c8f8e",
-  "date": "2026-12-20T16:08:50+00:00",
-  "summary": "",
-  "image": "https://net.hr/media/2026/12/20/1658351/H-306828f2-3265-498a-8ad9-2ccdad5ea2db-1200.webp",
-  "source": "Net.hr",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://net.hr/",
-  "face": [
-   0.0,
-   54.5,
-   11.4,
-   78.9
-  ],
-  "face_img": "https://net.hr/media/2026/12/20/1658351/H-306828f2-3265-498a-8ad9-2ccdad5ea2db-1200.webp"
- },
- {
   "title": "Božićni koncert i druženje s prijateljima Udruge Điran",
   "link": "https://www.nasiskolji.hr/2026/12/20/bozicni-koncert-i-druzenje-s-prijateljima-udruge-diran/",
   "date": "2026-12-20T16:08:20+00:00",
@@ -233,6 +234,25 @@
    96.7
   ],
   "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/1P8A4238_1580x1050.jpg"
+ },
+ {
+  "title": "Koliko ljepotica na jednom mjestu: Pogledajte kako su se djevojke zabavljale u centru Zadra",
+  "link": "https://net.hr/hot/zvijezde/koliko-ljeptoica-na-jednom-mjestu-pogledajte-kako-su-se-djevojke-zabavljale-u-centru-zadra-3c99cc8e-fc8c-11f1-96ed-9600040c8f8e",
+  "date": "2026-12-20T16:08:00+00:00",
+  "summary": "",
+  "image": "https://net.hr/media/2026/12/20/1658351/H-306828f2-3265-498a-8ad9-2ccdad5ea2db-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": [
+   0.0,
+   54.5,
+   11.4,
+   78.9
+  ],
+  "face_img": "https://net.hr/media/2026/12/20/1658351/H-306828f2-3265-498a-8ad9-2ccdad5ea2db-1200.webp"
  },
  {
   "title": "Sedam medalja za plivače Jadere na Regionalnom prvenstvu Hrvatske, Dora Babić osvojila četiri srebra",
@@ -351,7 +371,7 @@
   "title": "Novi poraz Zadra: Cluj se na Višnjiku revanširao u “divljoj” utakmici punoj preokreta",
   "link": "https://ezadar.net.hr/sport/3595771/novi-poraz-zadra-cluj-se-na-visnjiku-revansirao-u-divljoj-utakmici-punoj-preokreta/",
   "date": "2026-12-20T15:13:19+00:00",
-  "summary": "Zadar je na Višnjiku igra poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
+  "summary": "Zadar je na Višnjiku poražen u utakmici 12. kola ABA lige. Gostujući Cluj slavio je s rezultatom 79:87",
   "image": "https://cdn-ezadar.net.hr/wp-content/uploads/20261207-194534-top_1890-b44a6a3fad70b701ab173b0f-1052x696.jpg",
   "source": "eZadar",
   "topics": [
@@ -751,7 +771,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/rumunjski-sastav-stize-po-osvetu-a-zadar-se-zeli-vratiti-pobjedama-u-aba-ligi-15776463",
   "date": "2026-12-20T10:26:07+00:00",
   "summary": "Košarkaši Zadra će u nedjelju od 17 sati u 12. kolu ABA lige ugostiti momčad Cluja. Nedjelja u 17 sati. Poznat termin?",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791964",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797793215",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -765,7 +785,7 @@
    39.3,
    67.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791964"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797793215"
  },
  {
   "title": "Plivači PK Zadar uspješni na Prvenstvu Hrvatske: Filip Župan osvojio srebro!",
@@ -5044,20 +5064,6 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/13.jpg"
- },
- {
-  "title": "Policija od muškarca u Zadru oduzela oko 174 grama marihuane, sadnice marihuane te opremu za uzgoj",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policija-od-muskarca-u-zadru-oduzela-oko-174-grama-marihuane-sadnice-marihuane-te-opremu-za-uzgoj/19006",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "Muškarca se sumnjiči za kazneno djelo Neovlaštena proizvodnja i promet drogama",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
  },
  {
   "title": "Pakoška lignjada ove godine postaje brkata u čast Miši Kovaču",

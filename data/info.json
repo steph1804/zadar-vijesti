@@ -116,6 +116,14 @@
  ],
  "power": [
   {
+   "day": "20.12.2026",
+   "place": "Bibinje (područje kod crkve)",
+   "street": "",
+   "note": "kvar na niskonaponskoj mreži",
+   "time": "19:40 - 21:00",
+   "unplanned": true
+  },
+  {
    "day": "21.12.2026",
    "place": "Zadar",
    "street": "Josipa Jovića,Benedikta Mihaljevića,Put Kotlara",
