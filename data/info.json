@@ -114,32 +114,7 @@
    "gate": ""
   }
  ],
- "power": [
-  {
-   "day": "21.12.2026",
-   "place": "Zadar",
-   "street": "Josipa Jovića,Benedikta Mihaljevića,Put Kotlara",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "21.12.2026",
-   "place": "Privlaka",
-   "street": "Put Sabunika",
-   "note": "Povremeni prekidi",
-   "time": "10:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "21.12.2026",
-   "place": "Privlaka",
-   "street": "Put Mletka",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 10:00",
-   "unplanned": false
-  }
- ],
+ "power": [],
  "water": [
   {
    "day": "2026-12-16",
