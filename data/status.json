@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:53:11.268894+00:00",
+ "updated": "2026-12-20T19:56:09.520983+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -126,10 +126,13 @@
   },
   {
    "name": "Liburnija Zadar",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "feed": "https://liburnija-zadar.hr/feed/",
+   "errors": [
+    "https://liburnija-zadar.hr/category/novosti/feed/: HTTP Error 500: Internal Server Error",
+    "https://liburnija-zadar.hr/feed/: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "Policija Zadar",
