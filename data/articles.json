@@ -1,5 +1,60 @@
 [
  {
+  "title": "Prva petorka vukla, klupa ostala nijema, a tako se teško može svladati Cluj",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/prva-petorka-vukla-klupa-ostala-nijema-a-tako-se-tesko-moze-svladati-cluj-1596724",
+  "date": "2026-12-20T18:02:40+00:00",
+  "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32985540.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
+  "face": [
+   7.6,
+   36.5,
+   9.2,
+   100.0
+  ],
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32985540.jpg"
+ },
+ {
+  "title": "Cluj servirao osvetu Modrićevim igračima koji su u utakmici punoj preokreta pokleknuli u samoj završnici",
+  "link": "https://zadarskilist.novilist.hr/sport/cluj-servirao-osvetu-modricevim-igracima-koji-su-u-utakmici-punoj-preokreta-pokleknuli-u-samoj-zavrsnici/",
+  "date": "2026-12-20T18:02:03+00:00",
+  "summary": "Priželjkivali su košarkaši Zadra pobjedom protiv Cluja podariti svojim navijačima najljepši božićni poklon, no unatoč silnom trudu u tome nisu uspjeli.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12495979.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12495979.jpg"
+ },
+ {
+  "title": "Prva petorka nosila Zadar, klupa nije pratila: Cluj se osvetio u Krešinoj dvorani",
+  "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/prva-petorka-nosila-zadar-klupa-nije-pratila-cluj-se-osvetio-u-kresinoj-dvorani-15776567",
+  "date": "2026-12-20T18:01:24+00:00",
+  "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797789710",
+  "source": "Sportske novosti",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sportske.jutarnji.hr/",
+  "face": [
+   14.6,
+   46.0,
+   22.5,
+   64.5
+  ],
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797789710"
+ },
+ {
   "title": "Čija je briga za djecu iskrenija i što od te rasprave imaju žrtve?",
   "link": "https://ezadar.net.hr/politika/3595780/cija-je-briga-za-djecu-iskrenija-i-sto-od-te-rasprave-imaju-zrtve/",
   "date": "2026-12-20T17:56:18+00:00",
@@ -12,22 +67,6 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/fa247058-2e79-4866-b7ef-0ca27b53ec2c-5bb3e133f84248d98622fd4a-1052x696.jpeg"
- },
- {
-  "title": "U-BT Cluj-Napoca boljom završnicom došao do bodova na Višnjiku",
-  "link": "https://kkzadar.hr/u-bt-cluj-napoca-boljom-zavrsnicom-dosao-do-bodova-na-visnjiku/",
-  "date": "2026-12-20T17:55:50+00:00",
-  "summary": "Košarkaši Zadra u 12. kolu AdmiralBet ABA lige upisali su drugi uzastopni poraz na Višnjiku, protiv rumunjskog kluba U-BT Cluj-Napoca rezultatom 79:87 (20:29, 17:14, 22:20, 20:24).",
-  "image": "https://kkzadar.hr/wp-content/uploads/2026/12/zadar_cluj_201226-45.jpg",
-  "source": "KK Zadar",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://kkzadar.hr/novosti/",
-  "face": null,
-  "face_img": "https://kkzadar.hr/wp-content/uploads/2026/12/zadar_cluj_201226-45.jpg"
  },
  {
   "title": "NOVI DEBAKL Rumunji puno bolji – slaba posjeta, mizerno navijanje i drugi poraz Zadra pred svojim navijačima!",
@@ -625,7 +664,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/rumunjski-sastav-stize-po-osvetu-a-zadar-se-zeli-vratiti-pobjedama-u-aba-ligi-15776463",
   "date": "2026-12-20T10:26:07+00:00",
   "summary": "Košarkaši Zadra će u nedjelju od 17 sati u 12. kolu ABA lige ugostiti momčad Cluja. Nedjelja u 17 sati. Poznat termin?",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797789219",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797789710",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -639,7 +678,7 @@
    39.3,
    67.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797789219"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797789710"
  },
  {
   "title": "Plivači PK Zadar uspješni na Prvenstvu Hrvatske: Filip Župan osvojio srebro!",
@@ -5013,40 +5052,6 @@
    56.8
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/933409654_1211469581402837_1848736151003802417_n-3b792afb96afc945b703faae-1052x696-f595a1e8bc8cce0aa91dddf7.jpg"
- },
- {
-  "title": "Turistička zajednica  Zadarske županije provela zimsku promotivnu kampanju na njemačkom tržištu: “Bis bald oder bis gleich!”",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/turisticka-zajednica-zadarske-zupanije-provela-zimsku-promotivnu-kampanju-na-njemackom-trzistu-bis-bald-oder-bis-gleich/",
-  "date": "2026-12-18T10:46:39+00:00",
-  "summary": "Turistička zajednica Zadarske županije je tijekom studenoga i prosinca 2026. godine provela zimsku promotivnu kampanju na njemačkom tržištu pod nazivom „Bis bald oder bis gleich!“ s ciljem dodatnog jačanja prepoznatljivosti i vidljivosti destinacije u zimskom razdoblju, ali i pozicioniranja Zadarske županije kao…",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Muenchen_HBF_DMT_D.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   51.2,
-   60.9,
-   96.7,
-   99.9
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Muenchen_HBF_DMT_D.jpg"
- },
- {
-  "title": "Zvona u ponoć označila luncijanje u Arbanasima, ove godine u znaku 300. obljetnice naselja",
-  "link": "https://023.hr/2026/12/zvona-u-ponoc-oznacila-luncijanje-u-arbanasima-ove-godine-u-znaku-300-obljetnice-naselja/",
-  "date": "2026-12-18T10:45:37+00:00",
-  "summary": "Arbanasi su u noći s 17. na 18. prosinca ponovno obilježili luncijanje, jedan od najstarijih božićnih običaja u naselju. Točno u ponoć svečano su zazvonila zvona, označila osam dana do Božića i najavila rođenje Isusa Krista. Druženje je počelo oko 23:00.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261218111315_071440.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261218111315_071440.avif"
  },
  {
   "title": "Pakoška lignjada ove godine postaje brkata u čast Miši Kovaču",
