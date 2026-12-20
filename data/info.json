@@ -7,44 +7,34 @@
    "summary": "Red plovidbe u ponedjeljak, 21.12.2026"
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  },
+  {
+   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
+   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
+   "date": "2026-12-08T07:30:10+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
+   "date": "2026-12-04T08:29:43+00:00"
+  },
+  {
+   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
+   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
+   "date": "2026-11-27T09:32:49+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
+   "date": "2026-11-27T09:00:38+00:00"
+  }
+ ],
  "flights": [
-  {
-   "dir": "dolazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-20T15:50:00",
-   "est": "2026-12-20T16:00:00",
-   "act": "2026-12-20T16:29:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-20T16:20:00",
-   "est": "2026-12-20T16:20:00",
-   "act": "2026-12-20T17:04:00",
-   "status": "Departed",
-   "gate": ""
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-20T23:00:00",
-   "est": "2026-12-20T23:00:00",
-   "act": "",
-   "status": "Canclled ",
-   "gate": ""
-  },
   {
    "dir": "odlazak",
    "flight": "OU4674",
@@ -80,6 +70,30 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-22T14:55:00",
+   "est": "2026-12-22T14:55:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-22T15:20:00",
+   "est": "2026-12-22T15:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
@@ -105,6 +119,30 @@
    "street": "Put Mletka",
    "note": "Povremeni prekidi",
    "time": "08:00 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Zadar",
+   "street": "ALBERTA HALLERA, MILA CIPRE, FRANJE FANCEVA, FRANJE BARUNA TRENKA, GRGURA BUDISLAVIĆA",
+   "note": "",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Plata",
+   "note": "Povremeni prekidi",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Trsine",
+   "note": "Povremeni prekidi",
+   "time": "09:00 - 10:00",
    "unplanned": false
   }
  ],
