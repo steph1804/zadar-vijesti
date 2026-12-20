@@ -1,18 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Linije u prekidu 20.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-20122026",
-   "date": "2026-12-19T16:53:00+00:00",
-   "summary": "Red plovidbe u nedjelju, 20.12.2026"
-  },
-  {
-   "title": "Linije u prekidu 19.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-19122026_2",
-   "date": "2026-12-18T12:10:00+00:00",
-   "summary": "Red plovidbe za subotu 19.12.2026."
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Obavijest za Kožino",
