@@ -12,8 +12,7 @@
 "also": [
 "Antena Zadar",
 "Znet",
-"023 portal",
-"Zadarska županija"
+"023 portal"
 ]
 },
 {
@@ -658,7 +657,10 @@
 "topics": [
 "Zadar"
 ],
-"also": []
+"also": [
+"Antena Zadar",
+"HRT Radio Zadar"
+]
 },
 {
 "title": "Babić, Baradić i Deur na popisu zastupnika koji su glasali protiv prijedloga da nijedan slučaj spolnog zlostavljanja djece ne zastari",
@@ -890,9 +892,7 @@
 "Zadar",
 "Županija"
 ],
-"also": [
-"023 portal"
-]
+"also": []
 },
 {
 "title": "BEZ PANIKE Kada će se „vlak” satelita Starlink vidjeti iznad Zadra",
@@ -1160,9 +1160,7 @@
 "topics": [
 "Zadar"
 ],
-"also": [
-"023 portal"
-]
+"also": []
 },
 {
 "title": "Marina Tomašević zapjevala svojim Zadranima na Adventu",
