@@ -1,5 +1,18 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu 20.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-20122026",
+   "date": "2026-12-19T16:53:00+00:00",
+   "summary": "Red plovidbe u nedjelju, 20.12.2026"
+  },
+  {
+   "title": "Linije u prekidu 19.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-19122026_2",
+   "date": "2026-12-18T12:10:00+00:00",
+   "summary": "Red plovidbe za subotu 19.12.2026."
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -101,7 +114,32 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "21.12.2026",
+   "place": "Zadar",
+   "street": "Josipa Jovića,Benedikta Mihaljevića,Put Kotlara",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "21.12.2026",
+   "place": "Privlaka",
+   "street": "Put Sabunika",
+   "note": "Povremeni prekidi",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "21.12.2026",
+   "place": "Privlaka",
+   "street": "Put Mletka",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 10:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-16",
@@ -413,7 +451,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-20T00:02:39.581383+00:00",
+  "fetched": "2026-12-20T01:01:43.325609+00:00",
   "items": [
    {
     "id": "Utxp_8kgdSM",
