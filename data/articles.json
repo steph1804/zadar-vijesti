@@ -1,5 +1,40 @@
 [
  {
+  "title": "Zadar poražen na Višnjiku",
+  "link": "https://www.dalmacijadanas.hr/zadar-porazen-na-visnjiku/",
+  "date": "2026-12-20T18:42:49+00:00",
+  "summary": "Zadar drži petu poziciju na ljestvici",
+  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/10/split-zadar-foto-renato-pezzi-32.webp",
+  "source": "Dalmacija Danas",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://www.dalmacijadanas.hr/",
+  "face": [
+   7.3,
+   19.9,
+   44.4,
+   49.3
+  ],
+  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/10/split-zadar-foto-renato-pezzi-32.webp"
+ },
+ {
+  "title": "Zadar na svom terenu upisao poraz u ABA ligi, nije mogao zaustaviti raspoloženog Estonca",
+  "link": "https://www.telegram.hr/telesport/na-prvu/zadar-na-svom-terenu-upisao-poraz-u-aba-ligi-nije-mogao-zaustaviti-raspolozenog-estonca/",
+  "date": "2026-12-20T18:38:03+00:00",
+  "summary": "Mihailović je bio najbolji strijelac kod domaćina",
+  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/niko-sare-zadar-150x150.jpg",
+  "source": "Telegram",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://www.telegram.hr/",
+  "face": null,
+  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/niko-sare-zadar-150x150.jpg"
+ },
+ {
   "title": "Zadar upisao drugi uzastopni poraz u ABA ligi",
   "link": "https://sportklub.hr/kosarka/zadar-upisao-drugi-uzastopni-poraz-u-aba-ligi/",
   "date": "2026-12-20T18:20:44+00:00",
@@ -54,7 +89,7 @@
   "title": "Prva petorka vukla, klupa ostala nijema, a tako se teško može svladati Cluj",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/prva-petorka-vukla-klupa-ostala-nijema-a-tako-se-tesko-moze-svladati-cluj-1596724",
   "date": "2026-12-20T18:02:00+00:00",
-  "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
+  "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana \"Krešimir Ćosić\". Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
   "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/20/32985540.jpg",
   "source": "Slobodna Dalmacija/Zadar",
   "topics": [
@@ -74,7 +109,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/prva-petorka-nosila-zadar-klupa-nije-pratila-cluj-se-osvetio-u-kresinoj-dvorani-15776567",
   "date": "2026-12-20T18:01:00+00:00",
   "summary": "ZADAR – CLUJ 79:87 (20:29, 17:14, 22:20, 20:24) ZADAR – Dvorana Krešimir Ćosić. Gledatelja: 1500. Suci: Nikšić, Bajgorić, Marić.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791411",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791964",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -88,7 +123,7 @@
    22.5,
    64.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791411"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/20/f_40126405_1280.jpg?1797791964"
  },
  {
   "title": "Čija je briga za djecu iskrenija i što od te rasprave imaju žrtve?",
@@ -716,7 +751,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/rumunjski-sastav-stize-po-osvetu-a-zadar-se-zeli-vratiti-pobjedama-u-aba-ligi-15776463",
   "date": "2026-12-20T10:26:07+00:00",
   "summary": "Košarkaši Zadra će u nedjelju od 17 sati u 12. kolu ABA lige ugostiti momčad Cluja. Nedjelja u 17 sati. Poznat termin?",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791411",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791964",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -730,7 +765,7 @@
    39.3,
    67.5
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791411"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/19/f_40154319_1280.jpg?1797791964"
  },
  {
   "title": "Plivači PK Zadar uspješni na Prvenstvu Hrvatske: Filip Župan osvojio srebro!",
@@ -5025,34 +5060,6 @@
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
  },
  {
-  "title": "Sažetak dnevnih događanja PU zadarske, 18. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19005/19005",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
- },
- {
-  "title": "Biograd: zatečen u prometu bez položenog vozačkog ispita i bez pojasa",
-  "link": "https://zadarska-policija.gov.hr/vijesti/biograd-zatecen-u-prometu-bez-polozenog-vozackog-ispita-i-bez-pojasa/19004",
-  "date": "2026-12-18T11:00:00+00:00",
-  "summary": "Zbog prekršaja vožnje prije stjecanja prava na upravljanje te nekorištenja sigurnosnog pojasa muškarac je kažnjen novčanom kaznom od 1450 eura",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
- },
- {
   "title": "Pakoška lignjada ove godine postaje brkata u čast Miši Kovaču",
   "link": "https://bnm-portal.com/pakoska-lignjada-ove-godine-postaje-brkata-u-cast-misi-kovacu/",
   "date": "2026-12-18T09:36:27+00:00",
@@ -5149,21 +5156,6 @@
    47.2
   ],
   "face_img": "https://n1info.hr/media/images/2026/12/18/1797579426_PXL_050315_10142648.width-1200.jpg"
- },
- {
-  "title": "Zadar je otišao na gostovanje u Samobor i bez većih problema razbio domaćine s promiješanim sastavom",
-  "link": "https://www.telegram.hr/telesport/na-prvu/zadar-je-otisao-na-gostovanje-u-samobor-i-bez-vecih-problema-razbio-domacine-s-promijesanim-sastavom/",
-  "date": "2026-12-17T20:53:36+00:00",
-  "summary": "Uz to je nastavio i savršeni niz u domaćem prvenstvu",
-  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/samobor-zadar-150x150.jpg",
-  "source": "Telegram",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.telegram.hr/",
-  "face": null,
-  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/samobor-zadar-150x150.jpg"
  },
  {
   "title": "U Bugarskoj uhićen muškarac osumnjičen za krađu Morgensternovog helikoptera",
