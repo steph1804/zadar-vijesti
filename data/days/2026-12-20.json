@@ -1,5 +1,64 @@
 [
 {
+"title": "Policija jučer oduzela još 131 komada pirotehnike",
+"link": "https://radio.hrt.hr/radio-zadar/vijesti/policija-jucer-oduzela-jos-131-komada-pirotehnike-13070709",
+"source": "HRT Radio Zadar",
+"date": "2026-12-20T09:55:39+00:00",
+"summary": "U Zadru na gradskom predjelu Smiljevac policijski službenici Policijske postaje Zadar s Ispostavom Nin, jučer 19. prosinca oko 20.30 sati utvrdili su da nedopuštena pirotehnička sredstva posjeduje dijete mlađe od 14…",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": [
+"Policija Zadar",
+"eZadar",
+"Morski.hr",
+"Zadarski list"
+]
+},
+{
+"title": "Više od 800 građana želi povratak Pobjede: od Ministarstva kulture zatražena zaštita nekadašnjeg zadarskog kina!",
+"link": "https://slobodnadalmacija.hr/dalmacija/zadar/vise-od-800-gradana-zeli-povratak-pobjede-od-ministarstva-kulture-zatrazena-zastita-nekadasnjeg-zadarskog-kina-1596663",
+"source": "Slobodna Dalmacija/Zadar",
+"date": "2026-12-20T09:55:12+00:00",
+"summary": "Više od 800 građana potpisalo je peticiju za očuvanje nekadašnjeg kina Pobjeda i njegov povratak u kulturni život Zadra. Nakon prikupljanja potpisa, pokretači građanske inicijative obratili su se Ministarstvu kulture i…",
+"topics": [
+"Zadar"
+],
+"also": [
+"Morski.hr",
+"Zadarski list",
+"023 portal",
+"eZadar"
+]
+},
+{
+"title": "SUCI POD POVEĆALOM Zadar – Cluj, pogledajte kakav dosje imaju arbitri današnjeg susreta!",
+"link": "https://www.antenazadar.hr/clanak/2026/12/suci-pod-povecalom-zadar-cluj-pogledajte-kakav-dosje-imaju-arbitri-danasnjeg-susreta/",
+"source": "Antena Zadar",
+"date": "2026-12-20T09:50:05+00:00",
+"summary": "Košarkaše Zadra danas (17 sati, Arena Sport 2), u 12. kolu ABA lige na parketu dvorane “Krešimir Ćosić” očekuje susret protiv rumunjskog prvaka U-Banca Transilvania Cluj-Napoca.",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": []
+},
+{
+"title": "Udruga iz Selina proziva načelnika Čavića zbog promjene stava o ispustu u Velebitski kanal, objavili tri njegova dopisa",
+"link": "https://slobodnadalmacija.hr/dalmacija/zadar/udruga-iz-selina-proziva-nacelnika-cavica-zbog-promjene-stava-o-ispustu-u-velebitski-kanal-objavili-tri-njegova-dopisa-1596662",
+"source": "Slobodna Dalmacija/Zadar",
+"date": "2026-12-20T09:50:01+00:00",
+"summary": "Udruga za održivi razvoj Selina „Seline” prozvala je načelnika Općine Starigrad Marina Čavića zbog promjene stava o projektu uređaja za pročišćavanje otpadnih voda Starigrad s ispustom u Velebitski kanal. Iz udruge su…",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": [
+"eZadar"
+]
+},
+{
 "title": "Đir po Kalelargi s Davorom Petrovićem: Život posvećen glazbi i klapskoj pjesmi!",
 "link": "https://radio.hrt.hr/radio-zadar/glazba/dir-po-kalelargi-s-davorom-petrovicem-zivot-posvecen-glazbi-i-klapskoj-pjesmi--13070692",
 "source": "HRT Radio Zadar",
@@ -25,17 +84,18 @@
 ]
 },
 {
-"title": "Zadar: Policija jučer oduzela još 131 komada pirotehnike kategorija F2 i P1",
-"link": "https://zadarska-policija.gov.hr/vijesti/zadar-policija-jucer-oduzela-jos-131-komada-pirotehnike-kategorija-f2-i-p1/19018",
-"source": "Policija Zadar",
-"date": "2026-12-20T09:31:08.722595+00:00",
-"summary": "Djeca mlađa od 14 godina ne smiju koristiti pirotehnička sredstva",
+"title": "Zajedno su već 58 godina, a nakon posjeta mladih zadarskom Domu za starije Ivo i Ljubica imaju jednu želju",
+"link": "https://ezadar.net.hr/info/3595753/zajedno-su-vec-58-godina-a-nakon-posjeta-mladih-zadarskom-domu-za-starije-ivo-i-ljubica-imaju-jednu-zelju/",
+"source": "eZadar",
+"date": "2026-12-20T09:41:35+00:00",
+"summary": "Glazba, pjesma i druženje mladih sa stanarima Doma u sklopu projekta „Volontiramo četvrtkom”.",
 "topics": [
-"Zadar",
-"Županija"
+"Zadar"
 ],
 "also": [
-"Morski.hr"
+"Zadarski list",
+"Antena Zadar",
+"Grad Zadar"
 ]
 },
 {
@@ -57,6 +117,20 @@
 "Zadar"
 ],
 "also": []
+},
+{
+"title": "Zadar: Policija jučer oduzela još 131 komada pirotehnike kategorija F2 i P1",
+"link": "https://zadarska-policija.gov.hr/vijesti/zadar-policija-jucer-oduzela-jos-131-komada-pirotehnike-kategorija-f2-i-p1/19018",
+"source": "Policija Zadar",
+"date": "2026-12-20T09:31:08.722595+00:00",
+"summary": "Djeca mlađa od 14 godina ne smiju koristiti pirotehnička sredstva",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": [
+"Morski.hr"
+]
 },
 {
 "title": "Dijete na Smiljevcu imalo čak 131 komad pirotehnike, policija pokreće postupak protiv roditelja",
