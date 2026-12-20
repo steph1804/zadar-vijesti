@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:18:56.195715+00:00",
+ "updated": "2026-12-20T16:31:09.802707+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,20 +73,6 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "SC Višnjik",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "Naši školji",
    "count": 0,
    "ok": false,
    "feed": null,
@@ -103,10 +89,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
