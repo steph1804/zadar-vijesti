@@ -1,10 +1,10 @@
 {
  "Jadrolinija": [
   {
-   "title": "Linije u prekidu 21.12.2026.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-21122026",
-   "date": "2026-12-20T10:48:00+00:00",
-   "summary": "Red plovidbe u ponedjeljak, 21.12.2026"
+   "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
+   "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
+   "date": "2026-12-21T23:50:02+00:00",
+   "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
  "buses": [
@@ -36,42 +36,6 @@
  ],
  "flights": [
   {
-   "dir": "odlazak",
-   "flight": "OU4674",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-21T06:30:00",
-   "est": "2026-12-21T06:30:00",
-   "act": "",
-   "status": "Cancelled",
-   "gate": ""
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU4675",
-   "airline": "Croatia Airlines",
-   "city": "Munich",
-   "via": "",
-   "time": "2026-12-21T15:10:00",
-   "est": "2026-12-21T16:30:00",
-   "act": "",
-   "status": "Delay",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-21T15:20:00",
-   "est": "2026-12-21T16:00:00",
-   "act": "",
-   "status": "Boarding",
-   "gate": "07"
-  },
-  {
    "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
@@ -94,33 +58,33 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-23T15:50:00",
+   "est": "2026-12-23T15:50:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-23T16:20:00",
+   "est": "2026-12-23T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [
-  {
-   "day": "21.12.2026",
-   "place": "Zadar",
-   "street": "Josipa Jovića,Benedikta Mihaljevića,Put Kotlara",
-   "note": "",
-   "time": "08:30 - 12:00",
-   "unplanned": false
-  },
-  {
-   "day": "21.12.2026",
-   "place": "Privlaka",
-   "street": "Put Sabunika",
-   "note": "Povremeni prekidi",
-   "time": "10:00 - 13:00",
-   "unplanned": false
-  },
-  {
-   "day": "21.12.2026",
-   "place": "Privlaka",
-   "street": "Put Mletka",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 10:00",
-   "unplanned": false
-  },
   {
    "day": "22.12.2026",
    "place": "Zadar",
@@ -143,6 +107,70 @@
    "street": "Put Trsine",
    "note": "Povremeni prekidi",
    "time": "09:00 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Srpljica 7",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 09:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Lozice 4",
+   "note": "Povremeni prekidi",
+   "time": "09:30 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Straža 29",
+   "note": "Povremeni prekidi",
+   "time": "11:00 - 12:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Krneza",
+   "street": "Predio oko škole, Čolaci",
+   "note": "",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Zadar",
+   "street": "HANIBALA LUCIĆA, ISTOČNI DIO ULICE LJUDEVITA GAJA,PAŠKI PRILAZ,BRIBIRSKI PRILAZ, KORNATSKI PRILAZ",
+   "note": "",
+   "time": "08:00 - 12:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Donje Raštane",
+   "street": "centar mjesta",
+   "note": "",
+   "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Iž Veli",
+   "street": "Iž Veli od hotela prema Dragama",
+   "note": "",
+   "time": "09:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Prezida 17",
+   "note": "Povremeni prekidi",
+   "time": "12:30 - 14:00",
    "unplanned": false
   }
  ],
@@ -457,7 +485,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-21T22:03:41.463815+00:00",
+  "fetched": "2026-12-21T23:03:48.100348+00:00",
   "items": [
    {
     "id": "P7dHRQDnwTo",

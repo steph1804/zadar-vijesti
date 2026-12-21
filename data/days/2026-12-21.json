@@ -517,26 +517,6 @@
 "also": []
 },
 {
-"title": "Kažnjeni zbog posjedovanja pirotehnike",
-"link": "https://zadarska-policija.gov.hr/vijesti/kaznjeni-zbog-posjedovanja-pirotehnike/19021",
-"source": "Policija Zadar",
-"date": "2026-12-21T14:45:59.794997+00:00",
-"summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
-"topics": [],
-"also": []
-},
-{
-"title": "Rezultati vikend akcije na zadarskim prometnicama",
-"link": "https://zadarska-policija.gov.hr/vijesti/rezultati-vikend-akcije-na-zadarskim-prometnicama-19025/19025",
-"source": "Policija Zadar",
-"date": "2026-12-21T14:45:59.794997+00:00",
-"summary": "Najveći broj utvrđenih prekršaja, ukupno 26 se odnosi na prekoračenje dopuštene brzine kretanja, a iz prometa su isključena 33 vozača",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
 "title": "Završeni ovogodišnji Camino Zadar dani – hodočasnička ruta koja povezuje ljude, mjesta i baštinu",
 "link": "https://bnm-portal.com/zavrseni-ovogodisnji-camino-zadar-dani-hodocasnicka-ruta-koja-povezuje-ljude-mjesta-i-bastinu/",
 "source": "BNM portal",
@@ -1064,8 +1044,8 @@
 "Zadar"
 ],
 "also": [
-"HRT Radio Zadar",
-"Policija Zadar"
+"Policija Zadar",
+"HRT Radio Zadar"
 ]
 },
 {
@@ -1102,6 +1082,60 @@
 "topics": [
 "Zadar",
 "Županija"
+],
+"also": []
+},
+{
+"title": "Kažnjeni zbog posjedovanja pirotehnike",
+"link": "https://zadarska-policija.gov.hr/vijesti/kaznjeni-zbog-posjedovanja-pirotehnike/19021",
+"source": "Policija Zadar",
+"date": "2026-12-21T11:00:00+00:00",
+"summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
+"topics": [],
+"also": []
+},
+{
+"title": "Rezultati vikend akcije na zadarskim prometnicama",
+"link": "https://zadarska-policija.gov.hr/vijesti/rezultati-vikend-akcije-na-zadarskim-prometnicama-19025/19025",
+"source": "Policija Zadar",
+"date": "2026-12-21T11:00:00+00:00",
+"summary": "Najveći broj utvrđenih prekršaja, ukupno 26 se odnosi na prekoračenje dopuštene brzine kretanja, a iz prometa su isključena 33 vozača",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "Zbog vožnje pod utjecajem alkohola trojica vozača kažnjeni novčanim kaznama od 660 eura",
+"link": "https://zadarska-policija.gov.hr/vijesti/zbog-voznje-pod-utjecajem-alkohola-trojica-vozaca-kaznjeni-novcanim-kaznama-od-660-eura/19024",
+"source": "Policija Zadar",
+"date": "2026-12-21T11:00:00+00:00",
+"summary": "Tijekom pojačane kontrole prometa, kod trojice vozača je alkotestiranjem utvrđena prisutnost alkohola u organizmu",
+"topics": [],
+"also": []
+},
+{
+"title": "Prijevara: Lažno se predstavio kao liječnik i tražio novac",
+"link": "https://zadarska-policija.gov.hr/vijesti/prijevara-lazno-se-predstavio-kao-lijecnik-i-trazio-novac/19022",
+"source": "Policija Zadar",
+"date": "2026-12-21T11:00:00+00:00",
+"summary": "Policija ponovno upozorava da pravi liječnici ne pozivaju osobe na telefon i ne traže od njih novac u gotovini i vrijedne stvari kako bi liječili njihove bližnje",
+"topics": [
+"Zadar"
+],
+"also": [
+"HRT Radio Zadar",
+"Dalmacija Danas"
+]
+},
+{
+"title": "Sažetak dnevnih događanja PU zadarske, 21. 12.",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19020/19020",
+"source": "Policija Zadar",
+"date": "2026-12-21T11:00:00+00:00",
+"summary": "",
+"topics": [
+"Zadar"
 ],
 "also": []
 },
@@ -1176,15 +1210,6 @@
 "topics": [
 "Zadar"
 ],
-"also": []
-},
-{
-"title": "Zbog vožnje pod utjecajem alkohola trojica vozača kažnjeni novčanim kaznama od 660 eura",
-"link": "https://zadarska-policija.gov.hr/vijesti/zbog-voznje-pod-utjecajem-alkohola-trojica-vozaca-kaznjeni-novcanim-kaznama-od-660-eura/19024",
-"source": "Policija Zadar",
-"date": "2026-12-21T10:46:15.546687+00:00",
-"summary": "Tijekom pojačane kontrole prometa, kod trojice vozača je alkotestiranjem utvrđena prisutnost alkohola u organizmu",
-"topics": [],
 "also": []
 },
 {
@@ -1489,31 +1514,6 @@
 ],
 "also": [
 "Dalmacija News"
-]
-},
-{
-"title": "Sažetak dnevnih događanja PU zadarske, 21. 12.",
-"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19020/19020",
-"source": "Policija Zadar",
-"date": "2026-12-21T09:31:11.962831+00:00",
-"summary": "",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
-"title": "Prijevara: Lažno se predstavio kao liječnik i tražio novac",
-"link": "https://zadarska-policija.gov.hr/vijesti/prijevara-lazno-se-predstavio-kao-lijecnik-i-trazio-novac/19022",
-"source": "Policija Zadar",
-"date": "2026-12-21T09:31:11.962831+00:00",
-"summary": "Policija ponovno upozorava da pravi liječnici ne pozivaju osobe na telefon i ne traže od njih novac u gotovini i vrijedne stvari kako bi liječili njihove bližnje",
-"topics": [
-"Zadar"
-],
-"also": [
-"Dalmacija Danas",
-"Zadarski list"
 ]
 },
 {

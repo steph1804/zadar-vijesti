@@ -737,32 +737,6 @@
   "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/dc91b88022b0ddb5e5de52fd983c3e7f_XL.webp"
  },
  {
-  "title": "Kažnjeni zbog posjedovanja pirotehnike",
-  "link": "https://zadarska-policija.gov.hr/vijesti/kaznjeni-zbog-posjedovanja-pirotehnike/19021",
-  "date": "2026-12-21T14:45:59.794997+00:00",
-  "summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg"
- },
- {
-  "title": "Rezultati vikend akcije na zadarskim prometnicama",
-  "link": "https://zadarska-policija.gov.hr/vijesti/rezultati-vikend-akcije-na-zadarskim-prometnicama-19025/19025",
-  "date": "2026-12-21T14:45:59.794997+00:00",
-  "summary": "Najveći broj utvrđenih prekršaja, ukupno 26 se odnosi na prekoračenje dopuštene brzine kretanja, a iz prometa su isključena 33 vozača",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
- },
- {
   "title": "Završeni ovogodišnji Camino Zadar dani – hodočasnička ruta koja povezuje ljude, mjesta i baštinu",
   "link": "https://bnm-portal.com/zavrseni-ovogodisnji-camino-zadar-dani-hodocasnicka-ruta-koja-povezuje-ljude-mjesta-i-bastinu/",
   "date": "2026-12-21T14:44:30+00:00",
@@ -1574,6 +1548,82 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/21/32705861.jpg"
  },
  {
+  "title": "Kažnjeni zbog posjedovanja pirotehnike",
+  "link": "https://zadarska-policija.gov.hr/vijesti/kaznjeni-zbog-posjedovanja-pirotehnike/19021",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "Suzdržite se od korištenja pirotehnike i kreirajte mirno i sigurno okruženje za vašu obitelj, prijatelje i sugrađane",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/Mir%20i%20dobro.jpg"
+ },
+ {
+  "title": "Rezultati vikend akcije na zadarskim prometnicama",
+  "link": "https://zadarska-policija.gov.hr/vijesti/rezultati-vikend-akcije-na-zadarskim-prometnicama-19025/19025",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "Najveći broj utvrđenih prekršaja, ukupno 26 se odnosi na prekoračenje dopuštene brzine kretanja, a iz prometa su isključena 33 vozača",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
+ },
+ {
+  "title": "Zbog vožnje pod utjecajem alkohola trojica vozača kažnjeni novčanim kaznama od 660 eura",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zbog-voznje-pod-utjecajem-alkohola-trojica-vozaca-kaznjeni-novcanim-kaznama-od-660-eura/19024",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "Tijekom pojačane kontrole prometa, kod trojice vozača je alkotestiranjem utvrđena prisutnost alkohola u organizmu",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
+ },
+ {
+  "title": "Prošao kroz crveno svjetlo, vozio pod utjecajem alkohola - doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prosao-kroz-crveno-svjetlo-vozio-pod-utjecajem-alkohola-doveden-na-sud/19023",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "Policija je u optužnom prijedlogu za vozača zatražila zadržavanje te kaznu zatvora u trajanju od 60 dana",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/SEMAFOR.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/SEMAFOR.jpg"
+ },
+ {
+  "title": "Prijevara: Lažno se predstavio kao liječnik i tražio novac",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prijevara-lazno-se-predstavio-kao-lijecnik-i-trazio-novac/19022",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "Policija ponovno upozorava da pravi liječnici ne pozivaju osobe na telefon i ne traže od njih novac u gotovini i vrijedne stvari kako bi liječili njihove bližnje",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 21. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19020/19020",
+  "date": "2026-12-21T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg"
+ },
+ {
   "title": "VK Zadar 1952 izborio završnicu Prvenstva Hrvatske za kadete!",
   "link": "https://sport023.hr/2026/12/21/vk-zadar-1952-izborio-zavrsnicu-prvenstva-hrvatske-za-kadete/",
   "date": "2026-12-21T10:55:57+00:00",
@@ -1691,18 +1741,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/10/policija-telefon.jpg"
- },
- {
-  "title": "Zbog vožnje pod utjecajem alkohola trojica vozača kažnjeni novčanim kaznama od 660 eura",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zbog-voznje-pod-utjecajem-alkohola-trojica-vozaca-kaznjeni-novcanim-kaznama-od-660-eura/19024",
-  "date": "2026-12-21T10:46:15.546687+00:00",
-  "summary": "Tijekom pojačane kontrole prometa, kod trojice vozača je alkotestiranjem utvrđena prisutnost alkohola u organizmu",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
  },
  {
   "title": "Batur i Ražov pred domaćom publikom: Zadrani predvode borilački spektakl FNC 38 na Višnjiku!",
@@ -1899,18 +1937,6 @@
    56.6
   ],
   "face_img": "https://023.hr/wp-content/uploads/2025/08/20250801122851_620224.webp"
- },
- {
-  "title": "Prošao kroz crveno svjetlo, vozio pod utjecajem alkohola - doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prosao-kroz-crveno-svjetlo-vozio-pod-utjecajem-alkohola-doveden-na-sud/19023",
-  "date": "2026-12-21T10:01:27.045702+00:00",
-  "summary": "Policija je u optužnom prijedlogu za vozača zatražila zadržavanje te kaznu zatvora u trajanju od 60 dana",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/SEMAFOR.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/SEMAFOR.jpg"
  },
  {
   "title": "Stigle privremene rang-liste za stipendije Grada Zadra, provjerite svoje bodove",
@@ -2130,32 +2156,6 @@
   "source_url": "https://www.index.hr/",
   "face": null,
   "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/5245bdc4-09da-410b-a5ad-018df315011c.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
- },
- {
-  "title": "Prijevara: Lažno se predstavio kao liječnik i tražio novac",
-  "link": "https://zadarska-policija.gov.hr/vijesti/prijevara-lazno-se-predstavio-kao-lijecnik-i-trazio-novac/19022",
-  "date": "2026-12-21T09:31:11.962831+00:00",
-  "summary": "Policija ponovno upozorava da pravi liječnici ne pozivaju osobe na telefon i ne traže od njih novac u gotovini i vrijedne stvari kako bi liječili njihove bližnje",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 21. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19020/19020",
-  "date": "2026-12-21T09:31:11.962831+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg"
  },
  {
   "title": "NAJAVA IZLOŽBE: Jubilarna 20. Interkulturalna art – promocija Zadar 2026. „Ljepota različitosti“",
