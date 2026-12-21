@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:31:32.145179+00:00",
+ "updated": "2026-12-21T23:46:09.886559+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,10 +24,12 @@
   },
   {
    "name": "Znet",
-   "count": 9,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.znet.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "eZadar",
@@ -67,7 +69,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://kkzadar.hr/feed/: mismatched tag: line 93, column 2"
+    "https://kkzadar.hr/feed/: <urlopen error timed out>"
    ]
   },
   {
@@ -136,10 +138,12 @@
   },
   {
    "name": "Liburnija Zadar",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://liburnija-zadar.hr/category/novosti/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Policija Zadar",
@@ -157,12 +161,10 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Index.hr",
@@ -243,10 +245,13 @@
   },
   {
    "name": "Croatian Aviation",
-   "count": 5,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://croatianaviation.com/feed/: <urlopen error timed out>",
+    "https://croatianaviation.com/?s=zadar&feed=rss2: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Dalmacija Danas",
