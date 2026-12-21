@@ -1264,6 +1264,7 @@ POST_CSS = """
 .pn a.nx{flex-direction:row-reverse;text-align:right;grid-column:2}
 .pn img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none;background:var(--line)}
 .pn small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin-bottom:3px}
+.pn .rc{display:block;font-style:normal;font-size:12px;color:var(--muted);margin-top:4px}
 .pn b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.35}
 @media (max-width:560px){.pn{grid-template-columns:1fr}.pn a.nx{grid-column:1}}
 .own{max-width:760px;margin:0 auto;padding:10px 16px 30px}
@@ -1381,6 +1382,18 @@ def view_counter(settings, minimum=1):
             f'if(n>={minimum}){{var d=n%10,h=n%100;v.querySelector("b").textContent=n.toLocaleString("hr-HR");v.lastChild.textContent=(d===1&&h!==11)?" čitanje":" čitanja";v.hidden=false}}}}).catch(function(){{}})}})()</script>')
 
 
+def card_counts(settings):
+    """Broj čitanja na karticama vlastitih članaka (elementi s data-gc="/clanak/slug/")."""
+    code = re.sub(r"[^a-z0-9-]", "", (settings.get("goatcounter") or "").lower())
+    if not code:
+        return ""
+    return ('<script>document.querySelectorAll("[data-gc]").forEach(function(e){'
+            f'fetch("https://{code}.goatcounter.com/counter/"+encodeURIComponent(e.dataset.gc)+".json")'
+            '.then(function(r){return r.ok?r.json():null}).then(function(d){if(!d)return;'
+            'var n=parseInt(String(d.count).replace(/\\D/g,""),10);if(!(n>0))return;var m=n%10,h=n%100;'
+            'e.textContent=(e.tagName==="I"?"":" · ")+n.toLocaleString("hr-HR")+((m===1&&h!==11)?" čitanje":" čitanja");e.hidden=false}).catch(function(){})})</script>')
+
+
 def write_posts(posts, site_url, settings, news=(), wordmark=""):
     """Stranica za svaki vlastiti članak (site/clanak/<slug>/) i smanjene fotografije (site/clanak/slike/)."""
     if not posts:
@@ -1440,16 +1453,16 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
             pn = '<nav class="pn" aria-label="Ostali članci">'
             if older:
                 pn += (f'<a class="pv" href="../{older["slug"]}/"><img src="{thumb(older)}" alt="" loading="lazy">'
-                       f'<span><small>← Prethodni članak</small><b>{esc(older["title"])}</b></span></a>')
+                       f'<span><small>← Prethodni članak</small><b>{esc(older["title"])}</b><i class="rc" data-gc="/clanak/{older["slug"]}/" hidden></i></span></a>')
             if newer:
                 pn += (f'<a class="nx" href="../{newer["slug"]}/"><img src="{thumb(newer)}" alt="" loading="lazy">'
-                       f'<span><small>Sljedeći članak →</small><b>{esc(newer["title"])}</b></span></a>')
+                       f'<span><small>Sljedeći članak →</small><b>{esc(newer["title"])}</b><i class="rc" data-gc="/clanak/{newer["slug"]}/" hidden></i></span></a>')
             pn += '</nav>'
         others = [q for q in ordered if q["slug"] != p["slug"] and q is not newer and q is not older][:3]
         own = ""
         if others:
             oc = "".join(f'<a class="nc" href="../{q["slug"]}/"><img src="{thumb(q)}" alt="" loading="lazy">'
-                         f'<span><small class="tag">{"Promo · " if q.get("promo") else ""}idassa.click</small>{esc(q["title"])}</span></a>' for q in others)
+                         f'<span><small class="tag">{"Promo · " if q.get("promo") else ""}idassa.click<span data-gc="/clanak/{q["slug"]}/" hidden></span></small>{esc(q["title"])}</span></a>' for q in others)
             own = (f'<section class="own"><h2><span></span>Još članaka s idassa.click</h2><div class="ng">{oc}</div>'
                    f'<a class="all" href="../">Svi članci →</a></section>')
         url = f"{site_url}clanak/{p['slug']}/"
@@ -1553,7 +1566,7 @@ document.getElementById("sh").addEventListener("click",()=>{{const d={{title:doc
 </script>
 </body></html>
 """
-        page = page.replace("</body></html>", cf_beacon(settings) + view_counter(settings) + "</body></html>", 1)
+        page = page.replace("</body></html>", cf_beacon(settings) + view_counter(settings) + card_counts(settings) + "</body></html>", 1)
         out = os.path.join(OUT_DIR, "clanak", p["slug"])
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
@@ -1566,7 +1579,7 @@ document.getElementById("sh").addEventListener("click",()=>{{const d={{title:doc
         cov = f'slike/{urllib.parse.quote(q["cover"])}' if q["cover"] else "../share.png"
         items += (f'<a class="ai" href="{q["slug"]}/"><img src="{cov}" alt="" loading="lazy"><div>'
                   f'<b>{"<em>PROMO</em>" if q.get("promo") else ""}{esc(q["title"])}</b><span>{esc(q["summary"])}</span>'
-                  f'<small>{w.day}. {w.month}. {w.year}.</small></div></a>')
+                  f'<small>{w.day}. {w.month}. {w.year}.<span data-gc="/clanak/{q["slug"]}/" hidden></span></small></div></a>')
     now = datetime.now(ZAGREB)
     arch = f"""<!doctype html>
 <html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -1580,7 +1593,7 @@ document.getElementById("sh").addEventListener("click",()=>{{const d={{title:doc
 <footer><div class="fin"><a href="../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><nav><a href="../">Naslovnica</a><a href="../zadar/">Zadar</a><a href="../zupanija/">Županija</a><a href="../otoci/">Otoci</a><a href="../sport/">Sport</a><a href="../dan/">Vijesti po danima</a></nav><small>© {now.year} idassa.click</small></div></footer>
 </body></html>
 """
-    arch = arch.replace("</body></html>", cf_beacon(settings) + "</body></html>", 1)
+    arch = arch.replace("</body></html>", cf_beacon(settings) + card_counts(settings) + "</body></html>", 1)
     with open(os.path.join(OUT_DIR, "clanak", "index.html"), "w", encoding="utf-8") as f:
         f.write(arch)
 
