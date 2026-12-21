@@ -68,6 +68,20 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/c630604a-2281-442c-a82e-7dc1ceeee0f3.jpg"
  },
  {
+  "title": "Badnjak je u Zadru mnogima veća fešta od dočeka Nove godine, evo što nas čeka ovaj tjedan",
+  "link": "https://ezadar.net.hr/dogadaji/3595856/badnjak-je-u-zadru-mnogima-veca-festa-od-doceka-nove-godine-evo-sto-nas-ceka-ovaj-tjedan/",
+  "date": "2026-12-21T16:00:00+00:00",
+  "summary": "I dok će se oko novogodišnjih planova još neko vrijeme lomiti koplja, za četvrtak, 24. prosinca, većina Zadrana vrlo dobro zna gdje će biti. Tradicionalni jutarnji đir Poluotokom odavno je",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/pxl_241126_163092978-e6a224252a84ad57746ce85f-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/pxl_241126_163092978-e6a224252a84ad57746ce85f-1052x696.jpg"
+ },
+ {
   "title": "Polaganje ribičkog ispita u siječnju 2027. godine – prijave u tijeku",
   "link": "https://bnm-portal.com/polaganje-ribickog-ispita-u-sijecnju-2027-godine-prijave-u-tijeku/",
   "date": "2026-12-21T15:47:19+00:00",
@@ -490,7 +504,7 @@
   "link": "https://www.jutarnji.hr/promo/soundtrack-blagdanskog-tjedna-kristijan-beluhan-minea-drago-diklic-i-veliki-novogodisnji-party-na-europskom-trgu-15776813",
   "date": "2026-12-21T13:31:00+00:00",
   "summary": "Badnjak uz Mineu, Štefanje uz Dragu Diklića, koncert za djecu Bojana Jambrošića u nedjelju, Sinatra Special uz Kristijana Beluhana uz orkestar na Staru godinu i novogodišnji party koji će spojiti Eddyja Ramicha, Felvera i LukuDelux. EU Advent i u blagdanskom tjednu donosi izbor i zabavu za sve gener...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797869752",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797870542",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -502,7 +516,7 @@
    0.5,
    83.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797869752"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797870542"
  },
  {
   "title": "Nakon deset godina u Njemačkoj iskusni kuhar želi se vratiti u Hrvatsku, posao bi tražio i u Zadru: ‘Kakva Hrvatska, ovo je rupa, a gazde su gamad’",
@@ -2274,26 +2288,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2025/03/20250321134930_143639.webp"
  },
  {
-  "title": "Zadarski tenisači zaključili sezonu, Vidaković ušao u povijest lige",
-  "link": "https://ezadar.net.hr/sport/3595793/zadarski-tenisaci-zakljucili-sezonu-vidakovic-usao-u-povijest-lige/",
-  "date": "2026-12-21T07:00:00+00:00",
-  "summary": "Uzbudljivim finalnim susretima na terenima Višnjika Tenis klub Zara zaključio je sezonu 2026. godine. Naslove pobjednika osvojili su Antonija Goja, Mate Džale i Domagoj Vidaković, a upravo je potonjem pošlo",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/thumbnail-1-14fa16b7e780e3af84bc2679-1052x696-2414b436686291d9dc7e872d.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   15.1,
-   38.1,
-   9.1,
-   85.5
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/thumbnail-1-14fa16b7e780e3af84bc2679-1052x696-2414b436686291d9dc7e872d.jpg"
- },
- {
   "title": "BOŽIĆ U SV. STOŠIJI / Dvanaest glazbenih sastava na tradicionalnom božićnom koncertu u zadarskoj katedrali, zapjevat će i publika!",
   "link": "https://www.znet.hr/2026/12/21/bozic-u-sv-stosiji-dvanaest-glazbenih-sastava-na-tradicionalnom-bozicnom-koncertu-u-zadarskoj-katedrali-zapjevat-ce-i-publika/",
   "date": "2026-12-21T07:00:00+00:00",
@@ -2313,6 +2307,26 @@
    26.9
   ],
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/PLAKAT-BOZICNI-KONCERT-27.-12.-2026-900x600.png"
+ },
+ {
+  "title": "Zadarski tenisači zaključili sezonu, Vidaković ušao u povijest lige",
+  "link": "https://ezadar.net.hr/sport/3595793/zadarski-tenisaci-zakljucili-sezonu-vidakovic-usao-u-povijest-lige/",
+  "date": "2026-12-21T07:00:00+00:00",
+  "summary": "Uzbudljivim finalnim susretima na terenima Višnjika Tenis klub Zara zaključio je sezonu 2026. godine. Naslove pobjednika osvojili su Antonija Goja, Mate Džale i Domagoj Vidaković, a upravo je potonjem pošlo",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/thumbnail-1-14fa16b7e780e3af84bc2679-1052x696-2414b436686291d9dc7e872d.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   15.1,
+   38.1,
+   9.1,
+   85.5
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/thumbnail-1-14fa16b7e780e3af84bc2679-1052x696-2414b436686291d9dc7e872d.jpg"
  },
  {
   "title": "Kava s čovjekom koji je zacrtao Kalelargu i s Djedom Mrazom: odgovori koji su donijeli darove 20. dana kalendara",
@@ -5118,27 +5132,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/DSC00854_resized.jpg"
- },
- {
-  "title": "BOŽIĆNI DOMJENAK Roko Jurlina: “KK Zadar je simbol zajedništva i ponosa grada kroz generacije”",
-  "link": "https://sport023.hr/2026/12/19/bozicni-domjenak-kk-zadar/",
-  "date": "2026-12-19T11:15:00+00:00",
-  "summary": "U blagdanskom ozračju VIP salona Dvorane Krešimir Ćosić okupila se velika obitelj Košarkaškog kluba Zadar. Na predbožićnom druženju zajedno su... Objava BOŽIĆNI DOMJENAK Roko Jurlina: “KK Zadar je simbol zajedništva i ponosa grada kroz generacije” pojavila se prvi puta na Sport023.",
-  "image": "https://sport023.hr/wp-content/uploads/2026/12/roko-jurlina-zeljko-zilavec-edi-nadarevic-12-26.jpg",
-  "source": "Sport023",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://sport023.hr/",
-  "face": [
-   9.9,
-   39.7,
-   26.4,
-   65.8
-  ],
-  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/roko-jurlina-zeljko-zilavec-edi-nadarevic-12-26.jpg"
  },
  {
   "title": "Otvoreni Dani meda Zadarske županije – promocija domaće proizvodnje i potpora lokalnim pčelarima",
