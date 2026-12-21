@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:15:55.294235+00:00",
+ "updated": "2026-12-21T20:31:17.467593+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -96,7 +98,7 @@
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 14,
+   "count": 13,
    "ok": true,
    "feed": null,
    "errors": []
