@@ -1256,6 +1256,26 @@ def load_posts():
 
 
 POST_CSS = """
+.crumb{max-width:760px;margin:0 auto;padding:14px 16px 0;font-size:13px;color:var(--muted)}.crumb a{color:var(--blue);text-decoration:none;font-weight:600}.crumb i{font-style:normal;margin:0 6px;opacity:.6}
+.hnav{display:flex;gap:8px;align-items:center}.hnav .arch{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:7px 10px}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 0}
+.pn a{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);min-width:0;transition:border-color .15s,transform .15s}
+.pn a:hover{border-color:var(--blue);transform:translateY(-2px)}
+.pn a.nx{flex-direction:row-reverse;text-align:right;grid-column:2}
+.pn img{width:72px;height:72px;border-radius:10px;object-fit:cover;flex:none;background:var(--line)}
+.pn small{display:block;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--blue);margin-bottom:3px}
+.pn b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:15px;line-height:1.35}
+@media (max-width:560px){.pn{grid-template-columns:1fr}.pn a.nx{grid-column:1}}
+.own{max-width:760px;margin:0 auto;padding:10px 16px 30px}
+.own h2,.arch-h{display:flex;align-items:center;gap:10px;font-size:14px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 14px}
+.own h2 span{width:9px;height:9px;border-radius:50%;background:var(--blue)}
+.nc small.tag{color:var(--blue)}
+.alist{max-width:760px;margin:0 auto;padding:24px 16px 40px}.alist h1{font-size:30px;margin:0 0 6px}.alist>p{color:var(--muted);margin:0 0 20px}
+.ai{display:flex;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--ink);margin-bottom:12px;transition:transform .15s}
+.ai:hover{transform:translateY(-2px)}.ai img{width:200px;aspect-ratio:3/2;object-fit:cover;flex:none;background:var(--line)}
+.ai div{padding:14px 16px 14px 0}.ai b{display:block;font-size:18px;line-height:1.3;margin-bottom:6px}.ai span{font-size:14px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.ai small{display:block;font-size:12px;color:var(--muted);margin-top:6px}
+.ai em{font-style:normal;background:#f5b301;color:#222;font-size:11px;font-weight:800;padding:2px 7px;border-radius:6px;margin-right:6px}
+@media (max-width:560px){.ai{flex-direction:column;gap:0}.ai img{width:100%}.ai div{padding:12px 14px}}
 :root{--bg:#f4f6f9;--card:#fff;--ink:#17202a;--muted:#5e6c78;--blue:#3466ad;--dot:#ee6636;--line:#e3e8ee}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1620;--card:#17212d;--ink:#e8edf2;--muted:#9aa8b5;--blue:#7aa7e6;--line:#26323f}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
@@ -1403,9 +1423,35 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
         copy_image(name)
         return "../slike/" + urllib.parse.quote(name)
 
+    ordered = sorted(posts, key=lambda q: q["date"], reverse=True)
+    idx = {q["slug"]: i for i, q in enumerate(ordered)}
+
+    def thumb(q):
+        return f'../slike/{urllib.parse.quote(q["cover"])}' if q["cover"] else "../../share.png"
+
     for p in posts:
         for n in [p["cover"], *p["gallery"]]:
             copy_image(n)
+        k = idx[p["slug"]]
+        newer = ordered[k - 1] if k > 0 else None
+        older = ordered[k + 1] if k + 1 < len(ordered) else None
+        pn = ""
+        if newer or older:
+            pn = '<nav class="pn" aria-label="Ostali članci">'
+            if older:
+                pn += (f'<a class="pv" href="../{older["slug"]}/"><img src="{thumb(older)}" alt="" loading="lazy">'
+                       f'<span><small>← Prethodni članak</small><b>{esc(older["title"])}</b></span></a>')
+            if newer:
+                pn += (f'<a class="nx" href="../{newer["slug"]}/"><img src="{thumb(newer)}" alt="" loading="lazy">'
+                       f'<span><small>Sljedeći članak →</small><b>{esc(newer["title"])}</b></span></a>')
+            pn += '</nav>'
+        others = [q for q in ordered if q["slug"] != p["slug"] and q is not newer and q is not older][:3]
+        own = ""
+        if others:
+            oc = "".join(f'<a class="nc" href="../{q["slug"]}/"><img src="{thumb(q)}" alt="" loading="lazy">'
+                         f'<span><small class="tag">{"Promo · " if q.get("promo") else ""}idassa.click</small>{esc(q["title"])}</span></a>' for q in others)
+            own = (f'<section class="own"><h2><span></span>Još članaka s idassa.click</h2><div class="ng">{oc}</div>'
+                   f'<a class="all" href="../">Svi članci →</a></section>')
         url = f"{site_url}clanak/{p['slug']}/"
         cover_url = f"{site_url}clanak/slike/{urllib.parse.quote(p['cover'])}" if p["cover"] else f"{site_url}share.png"
         when = datetime.fromisoformat(p["date"]).astimezone(ZAGREB)
@@ -1463,7 +1509,8 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
 <meta property="og:image" content="{esc(cover_url)}"><meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{ld}</script>
 <style>{POST_CSS}</style></head><body>
-<header><div class="bar"><a class="logo" href="../../" aria-label="idassa.click – naslovnica">{wordmark or 'idassa<span>.click</span>'}</a><a class="back" href="../../">← Sve vijesti</a></div><div class="prog"><i id="pr"></i></div></header>
+<header><div class="bar"><a class="logo" href="../../" aria-label="idassa.click – naslovnica">{wordmark or 'idassa<span>.click</span>'}</a><span class="hnav"><a class="arch" href="../">Članci</a><a class="back" href="../../">← Sve vijesti</a></span></div><div class="prog"><i id="pr"></i></div></header>
+<div class="crumb"><a href="../../">Naslovnica</a><i>›</i><a href="../">Članci</a></div>
 <main><article>
 <div class="kick">{'<span class="promo">Promo</span> ' if p.get('promo') else ''}idassa.click</div>
 {'<p class="promo-note">Promotivni sadržaj</p>' if p.get('promo') else ''}
@@ -1475,9 +1522,11 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
 {gallery}
 {cta}
 <div class="share"><span>Podijeli članak</span><button type="button" id="sh"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>Podijeli</button><a class="fb" href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a><a class="wa" href="https://wa.me/?text={urllib.parse.quote(p['title'] + ' ' + url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>WhatsApp</a></div>
+{pn}
 </article></main>
+{own}
 {more}
-<footer><div class="fin"><a href="../../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p><nav><a href="../../">Naslovnica</a><a href="../../zadar/">Zadar</a><a href="../../zupanija/">Županija</a><a href="../../otoci/">Otoci</a><a href="../../sport/">Sport</a><a href="../../dan/">Vijesti po danima</a>{f'<a href="mailto:{esc(settings["email"])}">Kontakt</a>' if settings.get("email") else ''}</nav><small>© {when.year} idassa.click</small></div></footer>
+<footer><div class="fin"><a href="../../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><p>Sve vijesti iz Zadra i Zadarske županije s internetskih portala i stranica, na jednom mjestu. Osvježavanje svakih 15 minuta.</p><nav><a href="../../">Naslovnica</a><a href="../../zadar/">Zadar</a><a href="../../zupanija/">Županija</a><a href="../../otoci/">Otoci</a><a href="../../sport/">Sport</a><a href="../../dan/">Vijesti po danima</a><a href="../">Članci</a>{f'<a href="mailto:{esc(settings["email"])}">Kontakt</a>' if settings.get("email") else ''}</nav><small>© {when.year} idassa.click</small></div></footer>
 <div id="lb" role="dialog" aria-label="Fotografije"><span class="cnt"></span><button type="button" class="x" aria-label="Zatvori">×</button><div class="track"></div><button type="button" class="nav prev" aria-label="Prethodna">‹</button><button type="button" class="nav next" aria-label="Sljedeća">›</button></div>
 <script>
 function slider(root,onMove){{const t=root.querySelector(".track"),n=t.children.length,pv=root.querySelector(".prev"),nx=root.querySelector(".next");let i=0;
@@ -1509,6 +1558,31 @@ document.getElementById("sh").addEventListener("click",()=>{{const d={{title:doc
         os.makedirs(out, exist_ok=True)
         with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
             f.write(page)
+
+    # Popis svih vlastitih članaka: /clanak/
+    items = ""
+    for q in ordered:
+        w = datetime.fromisoformat(q["date"]).astimezone(ZAGREB)
+        cov = f'slike/{urllib.parse.quote(q["cover"])}' if q["cover"] else "../share.png"
+        items += (f'<a class="ai" href="{q["slug"]}/"><img src="{cov}" alt="" loading="lazy"><div>'
+                  f'<b>{"<em>PROMO</em>" if q.get("promo") else ""}{esc(q["title"])}</b><span>{esc(q["summary"])}</span>'
+                  f'<small>{w.day}. {w.month}. {w.year}.</small></div></a>')
+    now = datetime.now(ZAGREB)
+    arch = f"""<!doctype html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Članci – idassa.click</title>
+<meta name="description" content="Svi članci, vodiči i najave koje objavljuje idassa.click: Zadar i Zadarska županija, događanja, korisne informacije i preporuke.">
+<link rel="canonical" href="{esc(site_url)}clanak/"><link rel="icon" href="../favicon.png">
+<style>{POST_CSS}</style></head><body>
+<header><div class="bar"><a class="logo" href="../" aria-label="idassa.click – naslovnica">{wordmark or 'idassa<span>.click</span>'}</a><a class="back" href="../">← Sve vijesti</a></div></header>
+<div class="crumb"><a href="../">Naslovnica</a><i>›</i>Članci</div>
+<main class="alist"><h1>Članci</h1><p>Vodiči, najave i tekstovi koje objavljuje idassa.click.</p>{items}</main>
+<footer><div class="fin"><a href="../" class="flogo" aria-label="idassa.click">{wordmark or 'idassa.click'}</a><nav><a href="../">Naslovnica</a><a href="../zadar/">Zadar</a><a href="../zupanija/">Županija</a><a href="../otoci/">Otoci</a><a href="../sport/">Sport</a><a href="../dan/">Vijesti po danima</a></nav><small>© {now.year} idassa.click</small></div></footer>
+</body></html>
+"""
+    arch = arch.replace("</body></html>", cf_beacon(settings) + "</body></html>", 1)
+    with open(os.path.join(OUT_DIR, "clanak", "index.html"), "w", encoding="utf-8") as f:
+        f.write(arch)
 
 
 def post_articles(posts, site_url):
@@ -1858,6 +1932,8 @@ def write_sitemap(site_url, now, posts=()):
     if days:
         body += f"<url><loc>{site_url}dan/</loc><lastmod>{now[:10]}</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>"
         pass
+    if posts:
+        body += f"<url><loc>{site_url}clanak/</loc><lastmod>{max(p['date'] for p in posts)[:10]}</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>"
     body += "".join(f"<url><loc>{site_url}clanak/{p['slug']}/</loc><lastmod>{(p.get('modified') or p['date'])[:10]}</lastmod>"
                     f"<changefreq>weekly</changefreq><priority>0.7</priority></url>" for p in posts)
     if days:
