@@ -60,6 +60,18 @@
    "gate": ""
   },
   {
+   "dir": "dolazak",
+   "flight": "OU6764",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-21T15:20:00",
+   "est": "2026-12-21T15:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
    "dir": "odlazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
@@ -146,7 +158,32 @@
    "unplanned": false
   }
  ],
- "water": null,
+ "water": [
+  {
+   "day": "2026-12-16",
+   "text": "Zbog izvođenja građevinskih radova tvrtke Hydro Line d.o.o., u četvrtak, 17. 12. 2026., u vremenu od 10:00 do 12:00 sati, opskrba vodom će biti privremeno obustavljena u mjestu Privlaka u ulici Put Gornjih Begonjića."
+  },
+  {
+   "day": "2026-12-15",
+   "text": "Radovi na javnom sustavu odvodnje u Ulici Matije Gupca pored \"Hey Park Zadar\".  Zbog radova promet će se odvijati u usporeno u prometnoj traci iz smjera Ulice Hrvatskog sabora. Radovi počinju 16.12.2026. u 10:00 h u trajanju od 1 dana."
+  },
+  {
+   "day": "2026-12-14",
+   "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u ulici Put Petrića - kućni brojevi 28 A, B, C i 30 A, B, C, D.  Ekipe Vodovoda nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom prijepodnevnih sati."
+  },
+  {
+   "day": "2026-12-14",
+   "text": "Zbog izmještanja i zamjene dijela vodoopskrbnog cjevovoda , dana 15.12.2026.,   u vremenu od 07:00 do 12:00 sati, doći će do prekida u isporuci vode u naselju Gračac   u sljedećim ulicama:   Nikole Tesle (od kbr 37)   Hrvatskog sokola   Trpimira Bakarića   Joze Ilijića   Zlatka Orkića   Hrvatskog proljeća   Hrvatske mladeži   Hrvatske bratske zajednice   Ilirskog preporoda   Cesarićeva   Kozarčeva   Mažuranićeva   Nazorova   Ujevićeva   Kakanjska   Plješivička   Papučka   Psunjska   Bilogorska"
+  },
+  {
+   "day": "2026-12-13",
+   "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:    • Put Petrića - kućni brojevi od 20 do 51  • Asje Petričić - kućni brojevi od 17 do 41  • Put Nina - kućni broj 73    Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom popodnevnih sati."
+  },
+  {
+   "day": "2026-12-09",
+   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., opskrba vodom je privremeno obustavljena u gradu Zadru u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe očekuje se u ranim poslijepodnevnim satima."
+  }
+ ],
  "reddit": null,
  "retro": [
   {
