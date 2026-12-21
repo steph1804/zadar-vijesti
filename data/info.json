@@ -60,16 +60,16 @@
    "gate": ""
   },
   {
-   "dir": "dolazak",
-   "flight": "OU6764",
+   "dir": "odlazak",
+   "flight": "OU674",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
-   "via": "",
+   "via": "Pula",
    "time": "2026-12-21T15:20:00",
-   "est": "2026-12-21T15:20:00",
+   "est": "2026-12-21T16:00:00",
    "act": "",
-   "status": "",
-   "gate": ""
+   "status": "Delay",
+   "gate": "05"
   },
   {
    "dir": "odlazak",
