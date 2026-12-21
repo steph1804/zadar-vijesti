@@ -39,6 +39,27 @@
   "face_img": "https://api.hrt.hr/media/28/0b/pxl-290821-34365064-20261221164029.webp"
  },
  {
+  "title": "Tradicionalni predbožićni susret župana Bilavera i nadbiskupa Zgrablića",
+  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4688-tradicionalni-predbozicni-susret-zupana-bilavera-i-nadbiskupa-zgrablica",
+  "date": "2026-12-21T16:18:45+00:00",
+  "summary": "U ozračju iščekivanja Božića, župan Josip Bilaver i njegov zamjenik Robertino Dujela sa suradnicima posjetili su Nadbiskupski dom, gdje su se susreli sa zadarskim nadbiskupom mons. Milanom Zgrablićem, generalnim vikarom mons. Antom Sorićem i nadbiskupovim tajnikom don Antonijem Oltranom.",
+  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/da122c930cf61b30de88e3df6ed3a7d7_M.jpg",
+  "source": "Zadarska županija",
+  "source_topic": "Županija",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.zadarska-zupanija.hr/",
+  "face": [
+   27.6,
+   41.1,
+   11.7,
+   89.3
+  ],
+  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/da122c930cf61b30de88e3df6ed3a7d7_M.jpg"
+ },
+ {
   "title": "Žustra sjednica zadarskog Vijeća: \"Ako je podignut optužni prijedlog, imamo problem\"",
   "link": "https://vijesti.hrt.hr/hrvatska/zustra-sjednica-zadarskog-vijeca-ako-je-podignut-optuzni-prijedlog-imamo-problem--13072591",
   "date": "2026-12-21T16:08:46+00:00",
@@ -543,7 +564,7 @@
   "link": "https://www.jutarnji.hr/promo/soundtrack-blagdanskog-tjedna-kristijan-beluhan-minea-drago-diklic-i-veliki-novogodisnji-party-na-europskom-trgu-15776813",
   "date": "2026-12-21T13:31:00+00:00",
   "summary": "Badnjak uz Mineu, Štefanje uz Dragu Diklića, koncert za djecu Bojana Jambrošića u nedjelju, Sinatra Special uz Kristijana Beluhana uz orkestar na Staru godinu i novogodišnji party koji će spojiti Eddyja Ramicha, Felvera i LukuDelux. EU Advent i u blagdanskom tjednu donosi izbor i zabavu za sve gener...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797871357",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797872022",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -555,7 +576,7 @@
    0.5,
    83.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797871357"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163205_1280.jpg?1797872022"
  },
  {
   "title": "Nakon deset godina u Njemačkoj iskusni kuhar želi se vratiti u Hrvatsku, posao bi tražio i u Zadru: ‘Kakva Hrvatska, ovo je rupa, a gazde su gamad’",
@@ -5129,42 +5150,6 @@
   "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/d738c73b-c176-449c-ace2-492316335355.png?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
  },
  {
-  "title": "Filip Župan na Kantridi osvojio srebro i pobijedio u B finalu, zadarski plivači redaju finala",
-  "link": "https://023.hr/2026/12/filip-zupan-na-kantridi-osvojio-srebro-i-pobijedio-u-b-finalu-zadarski-plivaci-redaju-finala/",
-  "date": "2026-12-19T11:45:31+00:00",
-  "summary": "Filip Župan, junior Plivačkog kluba Zadar, najzapaženiji je zadarski plivač nakon prva dva dana Prvenstva Hrvatske za seniore i dobne skupine na riječkoj Kantridi. U jutarnjim kvalifikacijama na 400 m slobodno osvojio je srebrnu medalju u svojoj kategoriji s vremenom 4:00,66.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261219130141_624628-scaled.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261219130141_624628-scaled.avif"
- },
- {
-  "title": "Otvoreni Dani meda Zadarske županije – promocija domaće proizvodnje i potpora lokalnim pčelarima",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4687-otvoreni-dani-meda-zadarske-zupanije-%E2%80%93-promocija-domace-proizvodnje-i-potpora-lokalnim-pcelarima",
-  "date": "2026-12-18T12:19:28+00:00",
-  "summary": "Medni doručak, degustacije domaćeg meda, stručna predavanja, susreti s lokalnim proizvođačima i bogata ponuda prirodnih proizvoda obilježavaju Dane meda Zadarske županije, dvodnevnu manifestaciju koja je danas otvorena na zadarskoj tržnici na Poluotoku.",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/dee200a7397e19047c39101e47bbfaa7_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": [
-   15.5,
-   49.2,
-   43.6,
-   55.9
-  ],
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/dee200a7397e19047c39101e47bbfaa7_M.jpg"
- },
- {
   "title": "ZAGREB – ZADAR BEZ PRESJEDANJA Putnici više neće morati mijenjati vlakove!",
   "link": "https://www.nacional.hr/zagreb-zadar-bez-presjedanja-putnici-vise-nece-morati-mijenjati-vlakove/",
   "date": "2026-12-18T09:17:49+00:00",
@@ -5213,48 +5198,6 @@
    47.2
   ],
   "face_img": "https://n1info.hr/media/images/2026/12/18/1797579426_PXL_050315_10142648.width-1200.jpg"
- },
- {
-  "title": "U Zadru uručena vatrogasna odlikovanja posadama protupožarnih zrakoplova",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4686-posadama-protupozarnih-zrakoplova-urucena-vatrogasna-odlikovanja-u-zadru",
-  "date": "2026-12-18T00:14:56+00:00",
-  "summary": "U Velikoj vijećnici Doma Zadarske županije glavni vatrogasni zapovjednik Slavko Tucaković uručio je odlikovanja Hrvatske vatrogasne zajednice posadama protupožarnih zrakoplova.",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/9570eca0ad67185b96b3f48b88b7b5bc_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": [
-   40.5,
-   48.1,
-   9.5,
-   86.9
-  ],
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/9570eca0ad67185b96b3f48b88b7b5bc_M.jpg"
- },
- {
-  "title": "Župan Bilaver u božićnom posjetu korisnicima zadarskih domova i Centra Mocire",
-  "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4685-zupan-bilaver-u-bozicnom-posjetu-korisnicima-zadarskih-domova-i-centra-mocire",
-  "date": "2026-12-17T16:09:29+00:00",
-  "summary": "Uoči Božića župan Josip Bilaver sa suradnicima posjetio je korisnike Doma za starije i nemoćne osobe Zadar, Doma za odrasle osobe Sveti Frane i Centra za pružanje usluga u zajednici Mocire. Tijekom posjeta razgovarao je s korisnicima i djelatnicima, uručio prigodne darove te im uputio blagdanske čestitke.",
-  "image": "https://www.zadarska-zupanija.hr/media/k2/items/cache/e37cb185c8f2dc5dd52ce2fc045570ec_M.jpg",
-  "source": "Zadarska županija",
-  "source_topic": "Županija",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.zadarska-zupanija.hr/",
-  "face": [
-   25.0,
-   59.3,
-   23.0,
-   99.8
-  ],
-  "face_img": "https://www.zadarska-zupanija.hr/media/k2/items/cache/e37cb185c8f2dc5dd52ce2fc045570ec_M.jpg"
  },
  {
   "title": "U Bugarskoj uhićen muškarac osumnjičen za krađu Morgensternovog helikoptera",
