@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:45:57.321901+00:00",
+ "updated": "2026-12-21T14:01:24.162796+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -235,7 +237,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://croatianaviation.com/feed/: The read operation timed out",
+    "https://croatianaviation.com/feed/: <urlopen error _ssl.c:994: The handshake operation timed out>",
     "https://croatianaviation.com/?s=zadar&feed=rss2: The read operation timed out"
    ]
   },

@@ -54,9 +54,9 @@
    "city": "Munich",
    "via": "",
    "time": "2026-12-21T15:10:00",
-   "est": "2026-12-21T15:10:00",
+   "est": "2026-12-21T16:30:00",
    "act": "",
-   "status": "",
+   "status": "Delay",
    "gate": ""
   },
   {
@@ -69,19 +69,7 @@
    "est": "2026-12-21T16:00:00",
    "act": "",
    "status": "Delay",
-   "gate": "05"
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-21T15:40:00",
-   "est": "2026-12-21T15:40:00",
-   "act": "",
-   "status": "",
-   "gate": ""
+   "gate": "07"
   },
   {
    "dir": "dolazak",
@@ -469,7 +457,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-21T13:03:58.077929+00:00",
+  "fetched": "2026-12-21T14:03:36.144903+00:00",
   "items": [
    {
     "id": "Utxp_8kgdSM",
