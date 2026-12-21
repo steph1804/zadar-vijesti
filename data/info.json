@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu 21.12.2026.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-21122026",
+   "date": "2026-12-20T10:48:00+00:00",
+   "summary": "Red plovidbe u ponedjeljak, 21.12.2026"
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest za Kožino",
@@ -89,7 +96,56 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "21.12.2026",
+   "place": "Zadar",
+   "street": "Josipa Jovića,Benedikta Mihaljevića,Put Kotlara",
+   "note": "",
+   "time": "08:30 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "21.12.2026",
+   "place": "Privlaka",
+   "street": "Put Sabunika",
+   "note": "Povremeni prekidi",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "21.12.2026",
+   "place": "Privlaka",
+   "street": "Put Mletka",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Zadar",
+   "street": "ALBERTA HALLERA, MILA CIPRE, FRANJE FANCEVA, FRANJE BARUNA TRENKA, GRGURA BUDISLAVIĆA",
+   "note": "",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Plata",
+   "note": "Povremeni prekidi",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Trsine",
+   "note": "Povremeni prekidi",
+   "time": "09:00 - 10:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-16",
