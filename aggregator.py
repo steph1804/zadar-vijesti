@@ -1255,7 +1255,11 @@ def load_posts():
     return posts
 
 
-POST_CSS = """
+POST_CSS = """.wach{display:flex;align-items:center;gap:12px;margin:18px 0 0;padding:14px 16px;border-radius:14px;text-decoration:none;color:inherit;background:color-mix(in srgb,#25d366 12%,var(--card,#fff));border:1px solid color-mix(in srgb,#25d366 35%,transparent)}
+.wach svg{width:30px;height:30px;flex:none;fill:none;stroke:#25d366;stroke-width:2}
+.wach span{flex:1;display:flex;flex-direction:column;gap:2px}.wach small{opacity:.75}
+.wach i{font-style:normal;background:#25d366;color:#fff;font-weight:700;border-radius:999px;padding:7px 14px;font-size:.88rem}
+
 .crumb{max-width:760px;margin:0 auto;padding:14px 16px 0;font-size:13px;color:var(--muted)}.crumb a{color:var(--blue);text-decoration:none;font-weight:600}.crumb i{font-style:normal;margin:0 6px;opacity:.6}
 .hnav{display:flex;gap:8px;align-items:center}.hnav .arch{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px;padding:7px 10px}
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 0}
@@ -1534,7 +1538,7 @@ def write_posts(posts, site_url, settings, news=(), wordmark=""):
 {body}
 {gallery}
 {cta}
-<div class="share"><span>Podijeli članak</span><button type="button" id="sh"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>Podijeli</button><a class="fb" href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a><a class="wa" href="https://wa.me/?text={urllib.parse.quote(p['title'] + ' ' + url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>WhatsApp</a></div>
+<div class="share"><span>Podijeli članak</span><button type="button" id="sh"><svg viewBox="0 0 24 24"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7M16 6l-4-4-4 4M12 2v13"/></svg>Podijeli</button><a class="fb" href="https://www.facebook.com/sharer/sharer.php?u={urllib.parse.quote(url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a><a class="wa" href="https://wa.me/?text={urllib.parse.quote(p['title'] + ' ' + url)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg>WhatsApp</a></div>{f'<a class="wach" href="{esc(settings["whatsapp_channel"])}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12z"/></svg><span><b>Vijesti iz Zadra na WhatsAppu</b><small>Prati naš kanal: najvažnije vijesti dana, besplatno</small></span><i>Prati</i></a>' if settings.get("whatsapp_channel") else ''}
 {pn}
 </article></main>
 {own}
