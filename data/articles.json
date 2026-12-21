@@ -12,6 +12,27 @@
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/95.jpg"
  },
  {
+  "title": "Batur i Ražov pred domaćom publikom: Zadrani predvode borilački spektakl FNC 38 na Višnjiku!",
+  "link": "https://sport023.hr/2026/12/21/batur-i-razov-pred-domacom-publikom-zadrani-predvode-borilacki-spektakl-fnc-38-na-visnjiku/",
+  "date": "2026-12-21T10:40:04+00:00",
+  "summary": "Zadarsku publiku na FNC-u 38 očekuje prava borilačka poslastica, a posebnu pozornost privući će nastupi domaćih boraca Martina Batura i... Objava Batur i Ražov pred domaćom publikom: Zadrani predvode borilački spektakl FNC 38 na Višnjiku! pojavila se prvi puta na Sport023.",
+  "image": "https://sport023.hr/wp-content/uploads/2026/12/plakat.jpeg",
+  "source": "Sport023",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sport023.hr/",
+  "face": [
+   0.0,
+   100.0,
+   5.5,
+   95.0
+  ],
+  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/plakat.jpeg"
+ },
+ {
   "title": "DVORANSKO PRVENSTVO BENKOVAC Kristian Šarić se javno ispričao NK Zemunik: “Prihvaćam svoj dio odgovornosti!”",
   "link": "https://www.antenazadar.hr/clanak/2026/12/dvoransko-prvenstvo-benkovac-kristian-saric-se-javno-ispricao-nk-zemunik-prihvacam-svoj-dio-odgovornosti/",
   "date": "2026-12-21T10:31:16+00:00",
@@ -952,14 +973,14 @@
   "link": "https://www.jutarnji.hr/vijesti/zagreb/srpkinja-58-diljem-hrvatske-naplacivala-400-eura-po-susretu-nisam-prostitutka-evo-koji-je-zapravo-moj-posao-15776656",
   "date": "2026-12-21T07:42:00+00:00",
   "summary": "Programerka iz Srbije N. V. (58) odabrala je Zagreb, Zadar i Split proteklog mjeseca kao lokacije u kojima će pružati seksualne usluge. Pa je za tu priliku objavila oglas sa cijenikom, znakovitih 400 eura po susretu.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40151634_1280.jpg?1797849682",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40151634_1280.jpg?1797849989",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40151634_1280.jpg?1797849682"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40151634_1280.jpg?1797849989"
  },
  {
   "title": "Zadarski košarkaši u kolicima vratili se u regionalnu ligu s dvije pobjede u Gradačcu",
@@ -5070,26 +5091,6 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/a179482de0cf13d1e7f4f2be9cd26089-view_article_new.jpg"
- },
- {
-  "title": "Gotovo trećina kontroliranog meda nije zadovoljila standarde, u Zadru upozorili na sve veći problem patvorina",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/gotovo-trecina-kontroliranog-meda-nije-zadovoljila-standarde-u-zadru-upozorili-na-sve-veci-problem-patvorina/",
-  "date": "2026-12-18T21:00:07+00:00",
-  "summary": "Na zadarskoj tržnici na Poluotoku otvoreni su Dani meda Zadarske županije, dvodnevna manifestacija posvećena promociji domaćih pčelara i njihovih proizvoda.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/3A0A8488-1.webp",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   20.1,
-   42.3,
-   20.1,
-   79.5
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/3A0A8488-1.webp"
  },
  {
   "title": "Otvoreni Dani meda Zadarske županije – promocija domaće proizvodnje i potpora lokalnim pčelarima",
