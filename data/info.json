@@ -7,7 +7,33 @@
    "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  },
+  {
+   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
+   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
+   "date": "2026-12-08T07:30:10+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
+   "date": "2026-12-04T08:29:43+00:00"
+  },
+  {
+   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
+   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
+   "date": "2026-11-27T09:32:49+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
+   "date": "2026-11-27T09:00:38+00:00"
+  }
+ ],
  "flights": [
   {
    "dir": "dolazak",
@@ -459,7 +485,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-21T23:03:48.100348+00:00",
+  "fetched": "2026-12-22T00:01:48.380113+00:00",
   "items": [
    {
     "id": "P7dHRQDnwTo",
@@ -468,6 +494,14 @@
     "date": "2026-12-20T22:00:45+00:00",
     "link": "https://www.youtube.com/watch?v=P7dHRQDnwTo",
     "image": "https://i.ytimg.com/vi/P7dHRQDnwTo/mqdefault.jpg"
+   },
+   {
+    "id": "EWewK9MYNRQ",
+    "title": "Ragazzi & Miach | Advent u Zadru 2026",
+    "channel": "Zadar City Tourist Board",
+    "date": "2026-12-19T22:34:41+00:00",
+    "link": "https://www.youtube.com/watch?v=EWewK9MYNRQ",
+    "image": "https://i.ytimg.com/vi/EWewK9MYNRQ/mqdefault.jpg"
    },
    {
     "id": "Utxp_8kgdSM",
@@ -572,14 +606,6 @@
     "date": "2026-12-11T10:23:51+00:00",
     "link": "https://www.youtube.com/watch?v=1S_lKVlDvzw",
     "image": "https://i.ytimg.com/vi/1S_lKVlDvzw/mqdefault.jpg"
-   },
-   {
-    "id": "-DIRN4pJ_58",
-    "title": "80  Obljetnica oslobođenja Zadra ispravak 2",
-    "channel": "Antifasisti Grada Zadra",
-    "date": "2026-12-10T15:58:33+00:00",
-    "link": "https://www.youtube.com/watch?v=-DIRN4pJ_58",
-    "image": "https://i.ytimg.com/vi/-DIRN4pJ_58/mqdefault.jpg"
    }
   ]
  }
