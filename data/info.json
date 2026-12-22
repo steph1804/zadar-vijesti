@@ -7,7 +7,33 @@
    "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  },
+  {
+   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
+   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
+   "date": "2026-12-08T07:30:10+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
+   "date": "2026-12-04T08:29:43+00:00"
+  },
+  {
+   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
+   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
+   "date": "2026-11-27T09:32:49+00:00"
+  },
+  {
+   "title": "Obavijest za gradske autobusne linije",
+   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
+   "date": "2026-11-27T09:00:38+00:00"
+  }
+ ],
  "flights": [
   {
    "dir": "dolazak",
@@ -58,7 +84,104 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "22.12.2026",
+   "place": "Molat, Brgulje, Zapuntel, Ist (istočni dio mjesta)",
+   "street": "",
+   "note": "kvar na dalekovodu",
+   "time": "02:10 - 11:00",
+   "unplanned": true
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Plata",
+   "note": "Povremeni prekidi",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Zadar",
+   "street": "ALBERTA HALLERA, MILA CIPRE, FRANJE FANCEVA, FRANJE BARUNA TRENKA, GRGURA BUDISLAVIĆA",
+   "note": "",
+   "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Trsine",
+   "note": "Povremeni prekidi",
+   "time": "09:00 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Srpljica 7",
+   "note": "Povremeni prekidi",
+   "time": "08:00 - 09:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Lozice 4",
+   "note": "Povremeni prekidi",
+   "time": "09:30 - 11:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Straža 29",
+   "note": "Povremeni prekidi",
+   "time": "11:00 - 12:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Krneza",
+   "street": "Predio oko škole, Čolaci",
+   "note": "",
+   "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Zadar",
+   "street": "HANIBALA LUCIĆA, ISTOČNI DIO ULICE LJUDEVITA GAJA,PAŠKI PRILAZ,BRIBIRSKI PRILAZ, KORNATSKI PRILAZ",
+   "note": "",
+   "time": "08:00 - 12:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Donje Raštane",
+   "street": "centar mjesta",
+   "note": "",
+   "time": "08:30 - 13:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Iž Veli",
+   "street": "Iž Veli od hotela prema Dragama",
+   "note": "",
+   "time": "09:00 - 14:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Prezida 17",
+   "note": "Povremeni prekidi",
+   "time": "12:30 - 14:00",
+   "unplanned": false
+  }
+ ],
  "water": [
   {
    "day": "2026-12-16",
