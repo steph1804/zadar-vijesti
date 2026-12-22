@@ -1,5 +1,65 @@
 [
  {
+  "title": "Prijevare : Oprez pri kupnji putem interneta !",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prijevare-oprez-pri-kupnji-putem-interneta-19026/19026",
+  "date": "2026-12-22T13:01:30.773154+00:00",
+  "summary": "Kupnja putem interneta nije uvijek i najpovoljnija - kako bi spriječili mogućnosti zlouporabe internetskog poslovanja i različite prijevare, građane opetovano pozivamo na oprez",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/internet%20prijevare.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/internet%20prijevare.jpg"
+ },
+ {
+  "title": "Požar kuće na biogradskom području",
+  "link": "https://zadarska-policija.gov.hr/vijesti/pozar-kuce-na-biogradskom-podrucju/19030",
+  "date": "2026-12-22T13:01:30.773154+00:00",
+  "summary": "Obavljenim očevidom u suradnji s inspektorom za zaštitu od požara utvrđeno je da je požar izbio uslijed tehničkog kvara",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg"
+ },
+ {
+  "title": "Tomislav Primorac iz SplickeScene stiže u Centar za mlade Zadar",
+  "link": "https://ezadar.net.hr/dogadaji/3595934/tomislav-primorac-iz-splickescene-stize-u-centar-za-mlade-zadar/",
+  "date": "2026-12-22T12:48:00+00:00",
+  "summary": "Početak školskih praznika u Zadru bit će u znaku smijeha. Dan uoči Badnjaka u Centar za mlade Zadar stiže Tomislav Primorac, član poznatog komičarskog kolektiva SplickaScena. Stand-up nastup održat će",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/953a310088453ffcc14095b9fad5f2af-view_article_new.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   15.5,
+   38.8,
+   48.4,
+   54.7
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/953a310088453ffcc14095b9fad5f2af-view_article_new.jpg"
+ },
+ {
+  "title": "Nije ni položio vozački ispit, a već mu prijeti zabrana vožnje: Maloljetnika u Biogradu zaustavila policija, predlaže kaznu od 1.450 eura",
+  "link": "https://zadarskilist.novilist.hr/crna-kronika/nije-ni-polozio-vozacki-ispit-a-vec-mu-prijeti-zabrana-voznje-maloljetnika-u-biogradu-zaustavila-policija-predlaze-kaznu-od-1-450-eura/",
+  "date": "2026-12-22T12:45:47+00:00",
+  "summary": "Sinoć, 21. prosinca u 22.45 sati u Biogradu policijski službenici zaustavili su i kontrolirali automobil zadarskih registarskih oznaka kojim je upravljao maloljetni hrvatski državljanin.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/3568516-1.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/11/3568516-1.jpg"
+ },
+ {
   "title": "Zadar ide po četvrtfinale Kupa, Modrić: Čeka nas utakmica polusezone",
   "link": "https://ezadar.net.hr/sport/3595932/zadar-ide-po-cetvrtfinale-kupa-modric-ceka-nas-utakmica-polusezone/",
   "date": "2026-12-22T12:38:09+00:00",
@@ -120,7 +180,7 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/cats-12-1024x684-1.jpg"
  },
  {
-  "title": "U Zadar stiže kruzer s erotskim zabavama. Glavnu riječ imaju žene; ovo su najvažnija pravila. Dobrodošli su i svingeri?",
+  "title": "U Zadar stiže kruzer s erotskim zabavama. Glavnu riječ imaju žene; vrijede posebni uvjeti. Dobrodošli su i svingeri?",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/u-zadar-stize-kruzer-s-erotskim-zabavama-glavnu-rijec-imaju-zene-ovo-su-glavna-pravila-dobrodosli-su-i-svingeri-1597010",
   "date": "2026-12-22T12:10:00+00:00",
   "summary": "Zadar će biti prva destinacija na krstarenju koje organizira londonski klub Killing Kittens. Za sedmodnevno putovanje od Venecije do Rima klub je zakupio cijeli kruzer s ukupno 342 kabine. Prema rasporedu Lučke uprave Zadar, brod \"Azamara Onward\" trebao bi u nedjelju 11. srpnja 2027., u 8 sati, uplo...",
@@ -5076,78 +5136,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261220135624_111252-scaled.avif"
- },
- {
-  "title": "Što se krije ispod Dikla? Alarm oko otpada u Zadru podiže tenzije pred sjednicu Gradskog vijeća",
-  "link": "https://www.morski.hr/sto-se-krije-ispod-dikla-alarm-oko-otpada-u-zadru-podize-tenzije-pred-sjednicu-gradskog-vijeca/",
-  "date": "2026-12-20T12:42:35+00:00",
-  "summary": "Prizori gomilanja otpada u krugu Opće bolnice Zadar – uz upozorenja na šprice, igle, lijekove, katetere i drugi medicinski materijal – ponovno su otvorili staru, ali nikad do kraja zatvorenu zadarsku ranu: pitanje što je sve godinama završavalo na odlagalištu Diklo i",
-  "image": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/Snimka-zaslona-2026-12-20-134151.jpg",
-  "source": "Morski.hr",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.morski.hr/",
-  "face": null,
-  "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/Snimka-zaslona-2026-12-20-134151.jpg"
- },
- {
-  "title": "Provalio u garažu u Zadru i odnio alat i tehničku opremu vrijednu više od tisuću eura",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/provalio-u-garazu-u-zadru-i-odnio-alat-i-tehnicku-opremu-vrijednu-vise-od-tisucu-eura/",
-  "date": "2026-12-20T12:30:38+00:00",
-  "summary": "Nepoznati počinitelj otuđio je alat i tehničku opremu iz garaže 35-godišnjeg vlasnika na zadarskim Jazinama. Krađa se dogodila u razdoblju od 16. do 19. prosinca, a materijalna šteta procijenjena je na više od tisuću eura.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12459029.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12459029.jpg"
- },
- {
-  "title": "TENISKA LIGA REKREATIVACA Pobjednici Antonija Goja, Domagoj Vidaković i Mate Džale!",
-  "link": "https://sport023.hr/2026/12/20/teniska-liga-rekreativaca-pobjednici-antonija-goja-domagoj-vidakovic-i-mate-dzale/",
-  "date": "2026-12-20T12:24:29+00:00",
-  "summary": "Teniska liga rekreativaca Zadarske županije zaključila je sezonu 2026. na terenima ŠC-a Višnjik, a završnica je ponudila upravo ono zbog... Objava TENISKA LIGA REKREATIVACA Pobjednici Antonija Goja, Domagoj Vidaković i Mate Džale! pojavila se prvi puta na Sport023.",
-  "image": "https://sport023.hr/wp-content/uploads/2026/12/teniska-liga.jpg",
-  "source": "Sport023",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://sport023.hr/",
-  "face": [
-   19.1,
-   39.4,
-   9.1,
-   85.3
-  ],
-  "face_img": "https://sport023.hr/wp-content/uploads/2026/12/teniska-liga.jpg"
- },
- {
-  "title": "Vir prvi put organizirao Advent Run i okupio 126 trkača svih generacija",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/vir-prvi-put-organizirao-advent-run-i-okupio-126-trkaca-svih-generacija/",
-  "date": "2026-12-20T12:00:04+00:00",
-  "summary": "Vir je ove godine dobio novu sportsku adventsku manifestaciju koja je već na prvom izdanju ispunila očekivanja. Na prvom Advent Runu Vir 2026. sudjelovalo je 126 trkačica i trkača svih generacija, od najmlađih sudionika koji imaju tek tri godine do iskusnih rekreativaca u sedmom desetljeću života.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_001-5.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   27.0,
-   55.6,
-   6.7,
-   93.0
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_001-5.jpg"
  },
  {
   "title": "Taktika je bila dobra. Propustio zubace i dočekao gofa",
