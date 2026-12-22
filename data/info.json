@@ -119,6 +119,14 @@
   },
   {
    "day": "23.12.2026",
+   "place": "Zaton",
+   "street": "",
+   "note": "Hrvatskog proljeća(potrošači oko Crkve)",
+   "time": "08:00 - 12:00",
+   "unplanned": true
+  },
+  {
+   "day": "23.12.2026",
    "place": "Vir",
    "street": "Srpljica 7",
    "note": "Povremeni prekidi",
@@ -135,18 +143,18 @@
   },
   {
    "day": "23.12.2026",
-   "place": "Vir",
-   "street": "Straža 29",
-   "note": "Povremeni prekidi",
-   "time": "11:00 - 12:30",
-   "unplanned": false
-  },
-  {
-   "day": "23.12.2026",
    "place": "Krneza",
    "street": "Predio oko škole, Čolaci",
    "note": "",
    "time": "08:00 - 12:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Prezida 17",
+   "note": "Povremeni prekidi",
+   "time": "12:30 - 14:00",
    "unplanned": false
   },
   {
@@ -175,10 +183,18 @@
   },
   {
    "day": "23.12.2026",
+   "place": "Zadar",
+   "street": "dio Franje Fanceva i Marijane Radev",
+   "note": "",
+   "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
    "place": "Vir",
-   "street": "Prezida 17",
+   "street": "Straža 29",
    "note": "Povremeni prekidi",
-   "time": "12:30 - 14:00",
+   "time": "11:00 - 12:30",
    "unplanned": false
   }
  ],
