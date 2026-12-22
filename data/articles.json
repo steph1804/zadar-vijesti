@@ -77,7 +77,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/modric-najavio-utakmicu-polusezone-ne-bjezimo-od-toga-da-smo-favoriti-15777275",
   "date": "2026-12-22T19:51:32+00:00",
   "summary": "Dubrava i Zadar odmjerit će snage u osmini finala Kupa Krešimira Ćosića. Utakmica je na rasporedu u srijedu s početkom u 19.30. Nakon bajkovitih mjesec dana i osam pobjeda u nizu košarkaši Zadra ponovno igraju „toplo-hladno”.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/22/f_40162378_1280.jpg?1797974443",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/22/f_40162378_1280.jpg?1797975882",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -91,7 +91,7 @@
    22.4,
    87.8
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/22/f_40162378_1280.jpg?1797974443"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/22/f_40162378_1280.jpg?1797975882"
  },
  {
   "title": "Obilježena 33. obljetnica pogibije šestorice pripadnika 112. brigade",
@@ -1536,25 +1536,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11922013.jpg"
  },
  {
-  "title": "Uručeni ugovori za 26 višestambenih zgrada: gotovo 1,8 milijuna eura za niže troškove kredita za energetsku obnovu",
-  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/uruceni-ugovori-za-26-visestambenih-zgrada-gotovo-18-milijuna-eura-za-nize-troskove-kredita-za-energetsku-obnovu-10249.html",
-  "date": "2026-12-22T08:35:00+00:00",
-  "summary": "Grad Zadar pet će godina podmirivati 80 posto godišnje kamate na dio kredita kojim suvlasnici financiraju svoj udio u obnovi.",
-  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36607/SIZ_2043.jpg",
-  "source": "Grad Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.grad-zadar.hr/",
-  "face": [
-   37.9,
-   61.4,
-   11.0,
-   93.2
-  ],
-  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36607/SIZ_2043.jpg"
- },
- {
   "title": "KAVA SA ŽUPANOM / Bilaver najavio kada ćemo vlakom iz Zadra do Zagreba bez presjedanja i otkrio gdje se sve grade domovi za starije",
   "link": "https://www.znet.hr/2026/12/22/kava-sa-zupanom-bilaver-najavio-kada-cemo-vlakom-iz-zadra-do-zagreba-bez-presjedanja-i-otkrio-gdje-se-sve-grade-domovi-za-starije/",
   "date": "2026-12-22T08:35:00+00:00",
@@ -1574,6 +1555,25 @@
    78.9
   ],
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/552d4d160dd642f08008c32d33365558_XL-1000x600.webp"
+ },
+ {
+  "title": "Uručeni ugovori za 26 višestambenih zgrada: gotovo 1,8 milijuna eura za niže troškove kredita za energetsku obnovu",
+  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/uruceni-ugovori-za-26-visestambenih-zgrada-gotovo-18-milijuna-eura-za-nize-troskove-kredita-za-energetsku-obnovu-10249.html",
+  "date": "2026-12-22T08:35:00+00:00",
+  "summary": "Grad Zadar pet će godina podmirivati 80 posto godišnje kamate na dio kredita kojim suvlasnici financiraju svoj udio u obnovi.",
+  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36607/SIZ_2043.jpg",
+  "source": "Grad Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.grad-zadar.hr/",
+  "face": [
+   37.9,
+   61.4,
+   11.0,
+   93.2
+  ],
+  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36607/SIZ_2043.jpg"
  },
  {
   "title": "Isključen iz prometa i kažnjen maloljetnik koji je u Biogradu vozio prije položenog vozačkog ispita",
