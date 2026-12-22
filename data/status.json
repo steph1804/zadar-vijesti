@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:46:00.354853+00:00",
+ "updated": "2026-12-22T04:01:46.245319+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,10 +24,12 @@
   },
   {
    "name": "Znet",
-   "count": 9,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.znet.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "eZadar",
@@ -38,10 +40,12 @@
   },
   {
    "name": "BNM portal",
-   "count": 2,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://bnm-portal.com/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "023 portal",
@@ -52,33 +56,37 @@
   },
   {
    "name": "Sport023",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "KK Zadar",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "SC Višnjik",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
-  },
-  {
-   "name": "Naši školji",
    "count": 0,
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+    "https://sport023.hr/feed/: mismatched tag: line 93, column 2"
    ]
+  },
+  {
+   "name": "KK Zadar",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://kkzadar.hr/feed/: <urlopen error timed out>"
+   ]
+  },
+  {
+   "name": "SC Višnjik",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://visnjik.hr/feed/: <urlopen error timed out>"
+   ]
+  },
+  {
+   "name": "Naši školji",
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -93,7 +101,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: mismatched tag: line 93, column 2"
    ]
   },
   {
@@ -121,17 +129,21 @@
   },
   {
    "name": "Opća bolnica Zadar",
-   "count": 4,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.bolnica-zadar.hr/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "Liburnija Zadar",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://liburnija-zadar.hr/category/novosti/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Policija Zadar",
@@ -233,10 +245,13 @@
   },
   {
    "name": "Croatian Aviation",
-   "count": 5,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://croatianaviation.com/feed/: <urlopen error timed out>",
+    "https://croatianaviation.com/?s=zadar&feed=rss2: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Dalmacija Danas",
@@ -278,7 +293,9 @@
    "count": 0,
    "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://hrvatska-danas.com/feed/: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "HRTurizam",
