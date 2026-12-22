@@ -90,7 +90,7 @@
    "place": "Molat, Brgulje, Zapuntel, Ist (istočni dio mjesta)",
    "street": "",
    "note": "kvar na dalekovodu",
-   "time": "02:10 - 12:00",
+   "time": "02:10 - 11:00",
    "unplanned": true
   },
   {
@@ -103,18 +103,18 @@
   },
   {
    "day": "22.12.2026",
-   "place": "Kožino",
-   "street": "Put Trsine",
-   "note": "Povremeni prekidi",
-   "time": "09:00 - 10:00",
-   "unplanned": false
-  },
-  {
-   "day": "22.12.2026",
    "place": "Zadar",
    "street": "ALBERTA HALLERA, MILA CIPRE, FRANJE FANCEVA, FRANJE BARUNA TRENKA, GRGURA BUDISLAVIĆA",
    "note": "",
    "time": "08:30 - 10:00",
+   "unplanned": false
+  },
+  {
+   "day": "22.12.2026",
+   "place": "Kožino",
+   "street": "Put Trsine",
+   "note": "Povremeni prekidi",
+   "time": "09:00 - 10:00",
    "unplanned": false
   },
   {
