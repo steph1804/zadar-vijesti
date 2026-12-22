@@ -1,6 +1,6 @@
 import json, re, urllib.request
 UA = "Mozilla/5.0 (compatible; LokalniAgregator/1.0; +https://idassa.click)"
-urls = ['https://domacin.digital/', 'https://www.domacin.digital/']
+urls = ['https://www.057info.hr/', 'https://www.057info.hr/rss', 'https://www.057info.hr/feed/', 'https://www.057info.hr/robots.txt', 'https://057info.hr/']
 out = {}
 for u in urls:
     try:
