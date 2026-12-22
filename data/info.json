@@ -7,33 +7,7 @@
    "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
- "buses": [
-  {
-   "title": "Obavijest za Kožino",
-   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
-   "date": "2026-12-09T07:16:12+00:00"
-  },
-  {
-   "title": "Obavijest za autobusne linije Puntamika,Diklo i Petrići",
-   "link": "https://liburnija-zadar.hr/obavijest-za-autobusne-linije-puntamikadiklo-i-petrici/",
-   "date": "2026-12-08T07:30:10+00:00"
-  },
-  {
-   "title": "Obavijest za gradske autobusne linije Puntamika i Diklo",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije-puntamika-i-diklo/",
-   "date": "2026-12-04T08:29:43+00:00"
-  },
-  {
-   "title": "Grad Zadar uvodi dvije noćne autobusne linije tijekom Adventa – Linije 12 i 13 te voze kući!",
-   "link": "https://liburnija-zadar.hr/grad-zadar-uvodi-dvije-nocne-autobusne-linije-tijekom-adventa-linije-12-i-13-te-voze-kuci/",
-   "date": "2026-11-27T09:32:49+00:00"
-  },
-  {
-   "title": "Obavijest za gradske autobusne linije",
-   "link": "https://liburnija-zadar.hr/obavijest-za-gradske-autobusne-linije/",
-   "date": "2026-11-27T09:00:38+00:00"
-  }
- ],
+ "buses": null,
  "flights": [
   {
    "dir": "dolazak",
@@ -128,14 +102,6 @@
   {
    "day": "23.12.2026",
    "place": "Vir",
-   "street": "Srpljica 7",
-   "note": "Povremeni prekidi",
-   "time": "08:00 - 09:30",
-   "unplanned": false
-  },
-  {
-   "day": "23.12.2026",
-   "place": "Vir",
    "street": "Lozice 4",
    "note": "Povremeni prekidi",
    "time": "09:30 - 11:00",
@@ -143,18 +109,18 @@
   },
   {
    "day": "23.12.2026",
-   "place": "Krneza",
-   "street": "Predio oko škole, Čolaci",
-   "note": "",
-   "time": "08:00 - 12:00",
+   "place": "Vir",
+   "street": "Straža 29",
+   "note": "Povremeni prekidi",
+   "time": "11:00 - 12:30",
    "unplanned": false
   },
   {
    "day": "23.12.2026",
-   "place": "Vir",
-   "street": "Prezida 17",
-   "note": "Povremeni prekidi",
-   "time": "12:30 - 14:00",
+   "place": "Zadar",
+   "street": "dio Franje Fanceva, Put Gaja i Marijane Radev",
+   "note": "",
+   "time": "10:00 - 13:00",
    "unplanned": false
   },
   {
@@ -183,18 +149,26 @@
   },
   {
    "day": "23.12.2026",
-   "place": "Zadar",
-   "street": "dio Franje Fanceva i Marijane Radev",
+   "place": "Krneza",
+   "street": "Predio oko škole, Čolaci",
    "note": "",
-   "time": "10:00 - 13:00",
+   "time": "08:00 - 12:00",
    "unplanned": false
   },
   {
    "day": "23.12.2026",
    "place": "Vir",
-   "street": "Straža 29",
+   "street": "Srpljica 7",
    "note": "Povremeni prekidi",
-   "time": "11:00 - 12:30",
+   "time": "08:00 - 09:30",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Prezida 17",
+   "note": "Povremeni prekidi",
+   "time": "12:30 - 14:00",
    "unplanned": false
   }
  ],
@@ -509,7 +483,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-22T10:03:40.815033+00:00",
+  "fetched": "2026-12-22T11:02:33.033582+00:00",
   "items": [
    {
     "id": "P7dHRQDnwTo",
