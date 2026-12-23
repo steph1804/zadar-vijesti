@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T13:31:33.362939+00:00",
+ "updated": "2026-12-23T13:45:13.577176+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
-   "count": 10,
+   "count": 9,
    "ok": true,
    "feed": null,
    "errors": []
@@ -45,7 +45,7 @@
   },
   {
    "name": "023 portal",
-   "count": 7,
+   "count": 6,
    "ok": true,
    "feed": null,
    "errors": []
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -89,10 +87,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -205,8 +205,10 @@
    "name": "Novi list",
    "count": 0,
    "ok": false,
-   "feed": null,
-   "errors": []
+   "feed": "https://www.novilist.hr/feed/",
+   "errors": [
+    "https://www.novilist.hr/feed/: The read operation timed out"
+   ]
   },
   {
    "name": "HRT",
