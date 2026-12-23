@@ -16,7 +16,7 @@ Advent u Zadru počeo je 24. studenoga i traje do **2. siječnja 2027.** Organiz
 
 - **Trg Petra Zoranića:** glavna pozornica i najveći koncerti, uglavnom petkom i subotom navečer.
 - **Gradska tržnica:** "Božićni gramofon", večeri rocka, alternative i DJ programa za one koji traže nešto drugačije od zabavne glazbe.
-- **Forum:** novost ove godine. Obiteljska zona s dječjim sadržajima i koncertima. Klizališta ove godine nema, iako je bilo najavljeno.
+- **Forum:** novost ove godine. Obiteljska zona s dječjim sadržajima i koncertima. Od 17. prosinca ondje radi i klizalište od 600 m², otvoreno do 17. siječnja.
 - **Atrij palače Cedulin:** mirniji kutak s jaslicama u prirodnoj veličini, dobar za šetnju s djecom.
 - **Panoramski kotač:** osvijetljeni kotač s kabinama, s kojeg se navečer vidi Poluotok i luka.
 
