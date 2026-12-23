@@ -176,7 +176,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/raspucani-mirceta-s-nekoliko-vezanih-poteza-prelomio-utakmicu-i-odveo-zadar-na-zavrsnicu-kupa-15777625",
   "date": "2026-12-23T20:15:32+00:00",
   "summary": "DUBRAVA – ZADAR 69:95 (14:17, 21:22, 18:31, 16:25) ZAGREB – SD Dubrava. Gledatelja: 250. Suci: Miletić, Stanković, Matek.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798065936",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798066159",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -190,7 +190,7 @@
    38.5,
    79.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798065936"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798066159"
  },
  {
   "title": "Zadar u nastavku slomio otpor Dubrave i otišao prema završnici",
@@ -998,18 +998,6 @@
   "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/dep-4.jpg"
  },
  {
-  "title": "Vozačica počinila više prometnih prekršaja, dovedena na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozacica-pocinila-vise-prometnih-prekrsaja-dovedena-na-sud/19034",
-  "date": "2026-12-23T12:45:58.748047+00:00",
-  "summary": "Automobilom je upravljala u vidno alkoholiziranom stanju, prije stjecanja prava na upravljanje",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
- },
- {
   "title": "VIRSKO GROBLJE DOBIVA NOVO RUHO Pet devet metara visokih pinija osigurat će hladovinu tijekom ljetnih vrućina",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/virsko-groblje-dobiva-novo-ruho-pet-devet-metara-visokih-pinija-osigurat-ce-hladovinu-tijekom-ljetnih-vrucina/",
   "date": "2026-12-23T12:45:55+00:00",
@@ -1304,6 +1292,58 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261217195815_695894.avif"
  },
  {
+  "title": "Vozačica počinila više prometnih prekršaja, dovedena na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozacica-pocinila-vise-prometnih-prekrsaja-dovedena-na-sud/19034",
+  "date": "2026-12-23T11:00:00+00:00",
+  "summary": "Automobilom je upravljala u vidno alkoholiziranom stanju, prije stjecanja prava na upravljanje",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija25.jpg"
+ },
+ {
+  "title": "Zadar: Na Bilom Brigu i Smiljevcu četvero djece mlađe od 14 godina zatečeno u korištenju pirotehnike",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-na-bilom-brigu-i-smiljevcu-cetvero-djece-mladje-od-14-godina-zateceno-u-koristenju-pirotehnike/19033",
+  "date": "2026-12-23T11:00:00+00:00",
+  "summary": "U nazočnosti roditelja policija je oduzela ukupno 64 komada raznih opasnih pirotehničkih sredstava",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PIROTEHNIKA%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PIROTEHNIKA%201.jpg"
+ },
+ {
+  "title": "Pod utjecajem alkohola izazvao prometnu nesreću, doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/pod-utjecajem-alkohola-izazvao-prometnu-nesrecu-doveden-na-sud/19032",
+  "date": "2026-12-23T11:00:00+00:00",
+  "summary": "U prometnoj nesreći nije bilo ozlijeđenih osoba",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA11.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA11.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 23. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19031/19031",
+  "date": "2026-12-23T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis.jpg"
+ },
+ {
   "title": "Nova regulacija korištenja sjevernog parkirališta ŠC-a Višnjik",
   "link": "https://visnjik.hr/novosti/nova-regulacija-koristenja-sjevernog-parkiralista-sc-a-visnjik-23-12-2026/",
   "date": "2026-12-23T10:49:08+00:00",
@@ -1437,20 +1477,6 @@
   "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": null,
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33027168.jpg"
- },
- {
-  "title": "Zadar: Na Bilom Brigu i Smiljevcu četvero djece mlađe od 14 godina zatečeno u korištenju pirotehnike",
-  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-na-bilom-brigu-i-smiljevcu-cetvero-djece-mladje-od-14-godina-zateceno-u-koristenju-pirotehnike/19033",
-  "date": "2026-12-23T10:31:19.096551+00:00",
-  "summary": "U nazočnosti roditelja policija je oduzela ukupno 64 komada raznih opasnih pirotehničkih sredstava",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PIROTEHNIKA%201.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PIROTEHNIKA%201.jpg"
  },
  {
   "title": "Gradonačelnik Erlić ispratio osmero djelatnika gradske uprave u mirovinu",
@@ -1693,18 +1719,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/02/20260203114843_985793.webp"
  },
  {
-  "title": "Pod utjecajem alkohola izazvao prometnu nesreću, doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/pod-utjecajem-alkohola-izazvao-prometnu-nesrecu-doveden-na-sud/19032",
-  "date": "2026-12-23T09:15:56.376991+00:00",
-  "summary": "U prometnoj nesreći nije bilo ozlijeđenih osoba",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA11.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA11.jpg"
- },
- {
   "title": "Radno vrijeme trgovina za Badnjak i blagdane: u Zadru se na Badnjak najranije zatvara u 14 sati",
   "link": "https://023.hr/2026/12/radno-vrijeme-trgovina-za-badnjak-i-blagdane-u-zadru-se-na-badnjak-najranije-zatvara-u-14-sati/",
   "date": "2026-12-23T09:07:49+00:00",
@@ -1732,20 +1746,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/prijave01-e1798013462897.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 23. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19031/19031",
-  "date": "2026-12-23T09:01:30.064761+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis.jpg"
  },
  {
   "title": "Dokle se stiglo s gradnjom škola u Zadarskoj županiji? Za tri su poznati rokovi, dva se natječaja ponavljaju",

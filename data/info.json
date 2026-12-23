@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-23T15:50:00",
-   "est": "2026-12-23T15:50:00",
-   "act": "",
-   "status": "",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-23T16:20:00",
-   "est": "2026-12-23T16:20:00",
-   "act": "",
-   "status": "",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU674",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -396,7 +372,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-23T22:01:53.577504+00:00",
+  "fetched": "2026-12-23T23:03:44.322494+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
