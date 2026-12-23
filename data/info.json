@@ -87,19 +87,19 @@
  "power": [
   {
    "day": "23.12.2026",
+   "place": "Zadar",
+   "street": "",
+   "note": "Josipa Jovića, Benedikta Mihaljevića, Put Kotlara",
+   "time": "08:30 - 11:00",
+   "unplanned": true
+  },
+  {
+   "day": "23.12.2026",
    "place": "Zaton",
    "street": "",
    "note": "Hrvatskog proljeća(potrošači oko Crkve)",
    "time": "08:00 - 12:00",
    "unplanned": true
-  },
-  {
-   "day": "23.12.2026",
-   "place": "Vir",
-   "street": "Lozice 4",
-   "note": "Povremeni prekidi",
-   "time": "09:30 - 11:00",
-   "unplanned": false
   },
   {
    "day": "23.12.2026",
@@ -155,6 +155,14 @@
    "street": "južni dio predjela Mazije",
    "note": "",
    "time": "10:00 - 13:00",
+   "unplanned": false
+  },
+  {
+   "day": "23.12.2026",
+   "place": "Vir",
+   "street": "Lozice 4",
+   "note": "Povremeni prekidi",
+   "time": "09:30 - 11:00",
    "unplanned": false
   },
   {
