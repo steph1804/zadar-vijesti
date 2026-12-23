@@ -537,17 +537,6 @@
 "also": []
 },
 {
-"title": "Požar kuće na biogradskom području",
-"link": "https://zadarska-policija.gov.hr/vijesti/pozar-kuce-na-biogradskom-podrucju/19030",
-"source": "Policija Zadar",
-"date": "2026-12-22T13:01:30.773154+00:00",
-"summary": "Obavljenim očevidom u suradnji s inspektorom za zaštitu od požara utvrđeno je da je požar izbio uslijed tehničkog kvara",
-"topics": [
-"Županija"
-],
-"also": []
-},
-{
 "title": "Prijevare : Oprez pri kupnji putem interneta !",
 "link": "https://zadarska-policija.gov.hr/vijesti/prijevare-oprez-pri-kupnji-putem-interneta-19026/19026",
 "source": "Policija Zadar",
@@ -795,6 +784,17 @@
 "also": []
 },
 {
+"title": "Požar kuće na biogradskom području",
+"link": "https://zadarska-policija.gov.hr/vijesti/pozar-kuce-na-biogradskom-podrucju/19030",
+"source": "Policija Zadar",
+"date": "2026-12-22T11:00:00+00:00",
+"summary": "Obavljenim očevidom u suradnji s inspektorom za zaštitu od požara utvrđeno je da je požar izbio uslijed tehničkog kvara",
+"topics": [
+"Županija"
+],
+"also": []
+},
+{
 "title": "Nakon rasprodanog Lisinskog, Ivana i Marija Husar stižu u Zadar",
 "link": "https://ezadar.net.hr/dogadaji/3595924/nakon-rasprodanog-lisinskog-ivana-i-marija-husar-stizu-u-zadar/",
 "source": "eZadar",
@@ -1021,8 +1021,7 @@
 "also": [
 "Antena Zadar",
 "Zadarski list",
-"eZadar",
-"Grad Zadar"
+"eZadar"
 ]
 },
 {
