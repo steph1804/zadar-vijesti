@@ -184,6 +184,10 @@
  ],
  "water": [
   {
+   "day": "2026-12-23",
+   "text": "Obavještavamo potrošače da je uslijed obilnijih oborina došlo do zamućenja vode u dijelovima vodoopskrbnog sustava koji se opskrbljuju vodom s crpilišta Dolac u Muškovcima.   Zbog povećane mutnoće preporučuje se preventivno prokuhavanje vode za piće, osobito za bolesne i osjetljive osobe, malu djecu te osobe starije životne dobi.   Svi ostali pokazatelji zdravstvene ispravnosti vode za ljudsku potrošnju, osim mutnoće, u skladu su s važećim zakonskim propisima.   Kakvoća vode kontinuirano se prati u laboratorijima Vodovoda d.o.o. Zadar i Zavoda za javno zdravstvo Zadar."
+  },
+  {
    "day": "2026-12-16",
    "text": "Zbog izvođenja građevinskih radova tvrtke Hydro Line d.o.o., u četvrtak, 17. 12. 2026., u vremenu od 10:00 do 12:00 sati, opskrba vodom će biti privremeno obustavljena u mjestu Privlaka u ulici Put Gornjih Begonjića."
   },
@@ -202,10 +206,6 @@
   {
    "day": "2026-12-13",
    "text": "Zbog hitne intervencije na vodoopskrbnom sustavu, opskrba vodom trenutno je obustavljena u gradu Zadru u sljedećim ulicama:    • Put Petrića - kućni brojevi od 20 do 51  • Asje Petričić - kućni brojevi od 17 do 41  • Put Nina - kućni broj 73    Ekipe Vodovoda d.o.o. Zadar nalaze se na terenu i rade na otklanjanju problema.  Normalizaciju vodoopskrbe očekujemo tijekom popodnevnih sati."
-  },
-  {
-   "day": "2026-12-09",
-   "text": "Zbog oštećenja cijevi nastalog prilikom izvođenja građevinskih radova tvrtke Vodoinstalacija d.o.o., opskrba vodom je privremeno obustavljena u gradu Zadru u sljedećim ulicama:  • Ivana Gundulića, kućni brojevi od 1 A do 4 H  • Put Petrića, kućni broj 4 A  • Ivana Lukačića, kućni broj 46  • Luke Sorkočevića, kućni brojevi 13, 15  Normalizacija vodoopskrbe očekuje se u ranim poslijepodnevnim satima."
   }
  ],
  "reddit": null,
@@ -493,7 +493,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-23T12:03:49.712777+00:00",
+  "fetched": "2026-12-23T13:03:44.738039+00:00",
   "items": [
    {
     "id": "coxXvn3nUR4",
