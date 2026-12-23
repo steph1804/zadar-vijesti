@@ -63,8 +63,7 @@
 "Zadar"
 ],
 "also": [
-"023 portal",
-"eZadar"
+"023 portal"
 ]
 },
 {
@@ -1046,8 +1045,7 @@
 "Zadar"
 ],
 "also": [
-"Policija Zadar",
-"HRT Radio Zadar"
+"Policija Zadar"
 ]
 },
 {
@@ -1121,12 +1119,8 @@
 "source": "Policija Zadar",
 "date": "2026-12-21T11:00:00+00:00",
 "summary": "Policija ponovno upozorava da pravi liječnici ne pozivaju osobe na telefon i ne traže od njih novac u gotovini i vrijedne stvari kako bi liječili njihove bližnje",
-"topics": [
-"Zadar"
-],
-"also": [
-"HRT Radio Zadar"
-]
+"topics": [],
+"also": []
 },
 {
 "title": "Sažetak dnevnih događanja PU zadarske, 21. 12.",
