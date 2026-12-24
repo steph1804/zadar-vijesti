@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:01:51.526470+00:00",
+ "updated": "2026-12-24T11:16:03.249895+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -38,53 +38,47 @@
   },
   {
    "name": "BNM portal",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://bnm-portal.com/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
-   "name": "023 portal",
    "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
   },
   {
-   "name": "Sport023",
-   "count": 0,
-   "ok": false,
+   "name": "023 portal",
+   "count": 8,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://sport023.hr/feed/: mismatched tag: line 93, column 2"
-   ]
+   "errors": []
+  },
+  {
+   "name": "Sport023",
+   "count": 8,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "KK Zadar",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://kkzadar.hr/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
-   "name": "SC Višnjik",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://visnjik.hr/feed/: mismatched tag: line 93, column 2"
-   ]
-  },
-  {
-   "name": "Naši školji",
    "count": 10,
    "ok": true,
    "feed": null,
    "errors": []
+  },
+  {
+   "name": "SC Višnjik",
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
+  },
+  {
+   "name": "Naši školji",
+   "count": 0,
+   "ok": false,
+   "feed": null,
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -99,7 +93,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: mismatched tag: line 93, column 2"
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
    ]
   },
   {
@@ -131,7 +125,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://www.bolnica-zadar.hr/feed/: mismatched tag: line 93, column 2"
+    "https://www.bolnica-zadar.hr/feed/: no element found: line 184, column 3"
    ]
   },
   {
@@ -286,9 +280,7 @@
    "count": 0,
    "ok": false,
    "feed": null,
-   "errors": [
-    "https://hrvatska-danas.com/feed/: mismatched tag: line 93, column 2"
-   ]
+   "errors": []
   },
   {
    "name": "HRTurizam",
