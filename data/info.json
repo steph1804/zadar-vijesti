@@ -34,32 +34,7 @@
    "date": "2026-11-27T09:32:49+00:00"
   }
  ],
- "flights": [
-  {
-   "dir": "dolazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-24T14:55:00",
-   "est": "2026-12-24T15:00:00",
-   "act": "2026-12-24T15:00:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-24T15:20:00",
-   "est": "2026-12-24T15:29:00",
-   "act": "2026-12-24T15:20:00",
-   "status": "Departed",
-   "gate": "05"
-  }
- ],
+ "flights": [],
  "power": [],
  "water": [
   {
@@ -372,7 +347,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-24T22:03:52.005749+00:00",
+  "fetched": "2026-12-24T23:03:43.922985+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",

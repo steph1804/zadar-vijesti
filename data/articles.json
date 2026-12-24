@@ -799,6 +799,47 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/12/petarde.jpeg"
  },
  {
+  "title": "Mir i dobro: U Zadru i u Sv. Filipu i Jakovu oduzeta pirotehnička sredstva",
+  "link": "https://zadarska-policija.gov.hr/vijesti/mir-i-dobro-u-zadru-i-u-sv-filipu-i-jakovu-oduzeta-pirotehnicka-sredstva/19037",
+  "date": "2026-12-24T11:00:00+00:00",
+  "summary": "Policija je prekršajno sankcionirala dva roditelja i jednog maloljetnika",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg"
+ },
+ {
+  "title": "Vozačici izmjereno 1,85 promila, dovedena na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/vozacici-izmjereno-1-85-promila-dovedena-na-sud/19036",
+  "date": "2026-12-24T11:00:00+00:00",
+  "summary": "Vozačica je uhićena i smještena u prostorije policije do prestanka djelovanja opojnog sredstva",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/alkotest.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/alkotest.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 24. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19035/19035",
+  "date": "2026-12-24T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2032.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2032.jpg"
+ },
+ {
   "title": "Čestit Božić i sretna Nova 2027. godina!",
   "link": "https://liburnija-zadar.hr/cestit-bozic-i-sretna-nova-2027-godina/",
   "date": "2026-12-24T10:55:37+00:00",
@@ -910,21 +951,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261224110604_935905.avif"
  },
  {
-  "title": "Mir i dobro: U Zadru i u Sv. Filipu i Jakovu oduzeta pirotehnička sredstva",
-  "link": "https://zadarska-policija.gov.hr/vijesti/mir-i-dobro-u-zadru-i-u-sv-filipu-i-jakovu-oduzeta-pirotehnicka-sredstva/19037",
-  "date": "2026-12-24T10:01:49.141980+00:00",
-  "summary": "Policija je prekršajno sankcionirala dva roditelja i jednog maloljetnika",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg"
- },
- {
   "title": "Vozila Zadrom s 1,85 promila i bez pojasa, policija za 44-godišnjakinju traži 60 dana zatvora",
   "link": "https://023.hr/2026/12/vozila-zadrom-s-185-promila-i-bez-pojasa-policija-za-44-godisnjakinju-trazi-60-dana-zatvora/",
   "date": "2026-12-24T09:56:34+00:00",
@@ -978,18 +1004,6 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/33062003.jpg"
  },
  {
-  "title": "Vozačici izmjereno 1,85 promila, dovedena na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/vozacici-izmjereno-1-85-promila-dovedena-na-sud/19036",
-  "date": "2026-12-24T09:31:23.322245+00:00",
-  "summary": "Vozačica je uhićena i smještena u prostorije policije do prestanka djelovanja opojnog sredstva",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/alkotest.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/alkotest.jpg"
- },
- {
   "title": "U 13 zadarskih zgrada stižu dizala, obnavljaju se i dva pročelja u staroj jezgri",
   "link": "https://ezadar.net.hr/info/3596084/u-13-zadarskih-zgrada-stizu-dizala-obnavljaju-se-i-dva-procelja-u-staroj-jezgri/",
   "date": "2026-12-24T09:30:00+00:00",
@@ -1035,20 +1049,6 @@
   "source_url": "https://radio.hrt.hr/radio-zadar",
   "face": null,
   "face_img": "https://api.hrt.hr/media/f2/90/policija25-20261224092327.webp"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 24. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19035/19035",
-  "date": "2026-12-24T09:16:02.853096+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2032.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/policija%2032.jpg"
  },
  {
   "title": "ADVENT U ZADRU NE POSUSTAJE Stižu Miroslav Škoro, Belfast Food i BluVinil, donosimo raspored događanja do Silvestrova",
