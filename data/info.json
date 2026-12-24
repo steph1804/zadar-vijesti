@@ -55,8 +55,8 @@
    "via": "Pula",
    "time": "2026-12-24T15:20:00",
    "est": "2026-12-24T15:29:00",
-   "act": "",
-   "status": "Boarding",
+   "act": "2026-12-24T15:20:00",
+   "status": "Departed",
    "gate": "05"
   }
  ],

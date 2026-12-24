@@ -25,7 +25,8 @@
 "Sport"
 ],
 "also": [
-"Antena Zadar"
+"Antena Zadar",
+"KK Zadar"
 ]
 },
 {
@@ -132,6 +133,20 @@
 "eZadar",
 "023 portal",
 "Sportske novosti"
+]
+},
+{
+"title": "Andro Mirčeta odigrao utakmicu sezone i donio Zadru četvrtfinale Kupa",
+"link": "https://ezadar.net.hr/sport/3596067/andro-mirceta-odigrao-utakmicu-sezone-i-donio-zadru-cetvrtfinale-kupa/",
+"source": "eZadar",
+"date": "2026-12-23T20:14:02+00:00",
+"summary": "U osmini finala Kupa Krešimira Ćosića Zadar je na gostovanju porazio Dubravu rezultatom 69:95",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"Zadarski list"
 ]
 },
 {
@@ -383,7 +398,7 @@
 ],
 "also": [
 "023 portal",
-"Zadarski list"
+"eZadar"
 ]
 },
 {
