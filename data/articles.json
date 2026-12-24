@@ -1,5 +1,54 @@
 [
  {
+  "title": "Mir i dobro: U Zadru i u Sv. Filipu i Jakovu oduzeta pirotehnička sredstva",
+  "link": "https://zadarska-policija.gov.hr/vijesti/mir-i-dobro-u-zadru-i-u-sv-filipu-i-jakovu-oduzeta-pirotehnicka-sredstva/19037",
+  "date": "2026-12-24T10:01:49.141980+00:00",
+  "summary": "Policija je prekršajno sankcionirala dva roditelja i jednog maloljetnika",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%2023.jpg"
+ },
+ {
+  "title": "Vozila Zadrom s 1,85 promila i bez pojasa, policija za 44-godišnjakinju traži 60 dana zatvora",
+  "link": "https://023.hr/2026/12/vozila-zadrom-s-185-promila-i-bez-pojasa-policija-za-44-godisnjakinju-trazi-60-dana-zatvora/",
+  "date": "2026-12-24T09:56:34+00:00",
+  "summary": "Policija je u srijedu, 23. prosinca, u 1:55 u Ulici 159. brigade HV u Zadru zaustavila automobil zadarskih registracija kojim je upravljala 44-godišnja žena. Alkotest je pokazao 1,85 g/kg alkohola u organizmu, a vozačica nije koristila ni sigurnosni pojas.",
+  "image": "https://023.hr/wp-content/uploads/2024/11/20241108115046_824807-jpg.webp",
+  "source": "023 portal",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://023.hr/",
+  "face": null,
+  "face_img": "https://023.hr/wp-content/uploads/2024/11/20241108115046_824807-jpg.webp"
+ },
+ {
+  "title": "POTPISANI SPORAZUMI Sufinanciranje uređenja pročelja i ugradnje dizala u postojeće zgrade",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/potpisani-sporazumi-sufinanciranje-uredenja-procelja-i-ugradnje-dizala-u-postojece-zgrade/",
+  "date": "2026-12-24T09:51:07+00:00",
+  "summary": "Grad Zadar uključio se u Programe ugradnje dizala i uređaja za olakšan pristup za slabo pokretne osobe odnosno uređenja pročelja za postojeće zgrade koje je donijela Vlada RH te su danas s Ministarstvom prostornoga uređenja, graditeljstva i državne imovine potpisani Sporazumi o zajedničkom sufinanciranju.",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/novoSIZ_3225.jpeg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": [
+   23.2,
+   50.3,
+   8.7,
+   92.3
+  ],
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/novoSIZ_3225.jpeg"
+ },
+ {
   "title": "Zadar sufinancira ugradnju dizala u 13 zgrada i obnovu pročelja u povijesnoj jezgri",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/zadar-sufinancira-ugradnju-dizala-u-13-zgrada-i-obnovu-procelja-u-povijesnoj-jezgri-1597311",
   "date": "2026-12-24T09:43:39+00:00",
@@ -29,6 +78,25 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/alkotest.jpg"
+ },
+ {
+  "title": "U 13 zadarskih zgrada stižu dizala, obnavljaju se i dva pročelja u staroj jezgri",
+  "link": "https://ezadar.net.hr/info/3596084/u-13-zadarskih-zgrada-stizu-dizala-obnavljaju-se-i-dva-procelja-u-staroj-jezgri/",
+  "date": "2026-12-24T09:30:00+00:00",
+  "summary": "Dvije zgrade u centru Zadra idu u obnovu, a na 13 lokacija planirana su dizala. Grad Zadar uključio se u Programe ugradnje dizala i uređaja za olakšan pristup za slabo",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/siz_32031-1cbd37eadbdb360b05e7589d.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   23.1,
+   43.6,
+   18.4,
+   79.8
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/siz_32031-1cbd37eadbdb360b05e7589d.jpg"
  },
  {
   "title": "Novac za dizala i lakši pristup u 13 zadarskih zgrada, još dvije uređuju pročelja: evo adresa",
@@ -859,7 +927,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/raspucani-mirceta-s-nekoliko-vezanih-poteza-prelomio-utakmicu-i-odveo-zadar-na-zavrsnicu-kupa-15777625",
   "date": "2026-12-23T20:15:32+00:00",
   "summary": "DUBRAVA – ZADAR 69:95 (14:17, 21:22, 18:31, 16:25) ZAGREB – SD Dubrava. Gledatelja: 250. Suci: Miletić, Stanković, Matek.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798104984",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798106265",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -873,7 +941,7 @@
    38.5,
    79.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798104984"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798106265"
  },
  {
   "title": "Zadar u nastavku slomio otpor Dubrave i otišao prema završnici",
@@ -4981,78 +5049,6 @@
    91.5
   ],
   "face_img": "https://www.znet.hr/wp-content/uploads/2026/12/20251227-P3776394-1000x600.jpg"
- },
- {
-  "title": "Rekordan Zadar Christmas Run: prijavljeno više od 660 trkača iz 14 zemalja",
-  "link": "https://023.hr/2026/12/rekordan-zadar-christmas-run-prijavljeno-vise-od-660-trkaca-iz-14-zemalja/",
-  "date": "2026-12-22T07:22:07+00:00",
-  "summary": "Na startu ovogodišnjeg Zadar Christmas Runa bit će više od 660 trkača iz 14 zemalja, najviše otkako se utrka održava. Organizatori su broj sudionika ograničili na 700 pa je do popunjenja ostalo manje od 40 mjesta. Trči se u nedjelju, 27. prosinca.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261222082051_282247-scaled.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261222082051_282247-scaled.avif"
- },
- {
-  "title": "CHRISTMAS RUN Najljepši blagdanski krug uz more",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/christmas-run-najljepsi-blagdanski-krug-uz-more/",
-  "date": "2026-12-22T07:21:32+00:00",
-  "summary": "Krajem prosinca Zadar ponovno dobiva posebnu energiju. Vrijeme je za novo izdanje utrke Zadar Christmas Run-a. U nedjelju, 27. prosinca 2026., točno u 15:30 sati, s Puntamike kreće vesela kolona trkača na stazu dugu pet kilometara koja vodi ravno do srca grada.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/20251227-P3777017-scaled.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   5.5,
-   31.6,
-   0.0,
-   44.6
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/20251227-P3777017-scaled.jpg"
- },
- {
-  "title": "Održani Advent Run Vir i 24. Božićna utrka “Pero Mazija”, ovo su pobjednici",
-  "link": "https://023.hr/2026/12/odrzani-advent-run-vir-i-24-bozicna-utrka-pero-mazija-ovo-su-pobjednici/",
-  "date": "2026-12-22T07:19:09+00:00",
-  "summary": "Proteklog vikenda brojni zaljubljenici u trčanje i rekreativci došli su na svoje zahvaljujući dvjema božićnim utrkama u organizaciji Atletskog kluba Alojzije Stepinac Zadar. Subota je bila rezervirana za Advent Run Vir 2026, dok je u nedjelju održana tradicionalna 24.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261222081745_025029.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261222081745_025029.avif"
- },
- {
-  "title": "Na Viru božićnice ne dobivaju samo umirovljenici, evo kome je sve osigurano po 300 eura",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/na-viru-bozicnice-ne-dobivaju-samo-umirovljenici-evo-kojim-je-sve-kategorijama-gradana-osigurano-po-300-eura/",
-  "date": "2026-12-22T07:15:54+00:00",
-  "summary": "Najugroženijim socijalnim kategorijama stanovništva – umirovljenicima, nezaposlenima, osobama starijima od 65 godina, korisnicima Hrvatskog zavoda za socijalni rad i zaposlenicima na neprekidnom bolovanju dužem od 15 mjeseci – jučer su uručena rješenja o isplati općinske materijalne potpore povodom blagdana Božića.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_005-1-1.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   11.6,
-   54.7,
-   19.8,
-   76.9
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_005-1-1.jpg"
  },
  {
   "title": "Soundtrack blagdanskog tjedna: Kristijan Beluhan, Minea, Drago Diklić i veliki novogodišnji party na Europskom trgu",
