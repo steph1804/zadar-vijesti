@@ -1,4 +1,8 @@
+# START YOAST BLOCK
+# ---------------------------
 User-agent: *
-Allow: /
+Disallow:
 
-Sitemap: https://idassa.click/sitemap.xml
+Sitemap: https://www.zadarskanadbiskupija.hr/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK
