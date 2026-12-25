@@ -743,6 +743,9 @@ def finish_items(src, items, errors):
     items = [i for i in items if i["title"] and i["link"] and not is_media(i["link"])
              and not is_blocked(i["link"])][:MAX_PER_SOURCE]
     for i in items:
+        if src.get("title_strip"):
+            # npr. Nadbiskupija: svaki naslov počinje sa "ZADAR: "
+            i["title"] = re.sub(src["title_strip"], "", i["title"])
         # NASLOVI VELIKIM SLOVIMA (npr. Bolnica) prebacuju se u obična: prvo slovo veliko, ostalo malo
         letters = [c for c in i["title"] if c.isalpha()]
         if len(letters) > 8 and sum(c.isupper() for c in letters) > 0.8 * len(letters):

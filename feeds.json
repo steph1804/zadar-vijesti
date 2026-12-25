@@ -190,6 +190,15 @@
     "note": "Samo rubrika Vijesti (novosti i obavijesti za pacijente), bez natječaja, odluka i javne nabave"
   },
   {
+    "name": "Zadarska nadbiskupija",
+    "site": "https://www.zadarskanadbiskupija.hr/",
+    "feeds": [
+      "https://www.zadarskanadbiskupija.hr/feed/"
+    ],
+    "title_strip": "^ZADAR:\\s*",
+    "note": "Samo članci koji spominju Zadar ili mjesto iz županije; iz naslova se miče predmetak \"ZADAR:\""
+  },
+  {
     "name": "Liburnija Zadar",
     "site": "https://liburnija-zadar.hr/novosti/",
     "feeds": [

@@ -39,6 +39,8 @@ Sveučilište u Zadru (unizd.hr) nema RSS: novosti se čitaju s popisa (`"parser
 `"exclude_title"` izbacuje natječaje, javne pozive, rezultate i slične službene obavijesti.
 Opća bolnica Zadar: iz feeda samo rubrika Vijesti (`"only_categories": true`), bez natječaja i javne nabave.
 
+Zadarska nadbiskupija: `"title_strip"` miče predmetak "ZADAR:" s početka naslova.
+
 ## Strogi filtar mjesta
 
 Svaki članak mora spominjati Zadar ili mjesto iz Zadarske županije (naslov, tekst iz feeda,
