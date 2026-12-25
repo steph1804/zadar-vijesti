@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:45:56.396386+00:00",
+ "updated": "2026-12-25T07:01:28.781675+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -170,8 +170,8 @@
   },
   {
    "name": "Večernji list",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
