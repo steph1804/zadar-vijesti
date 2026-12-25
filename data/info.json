@@ -347,7 +347,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-25T01:01:43.353156+00:00",
+  "fetched": "2026-12-25T02:01:51.386097+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
@@ -380,6 +380,14 @@
     "date": "2026-12-19T22:34:41+00:00",
     "link": "https://www.youtube.com/watch?v=EWewK9MYNRQ",
     "image": "https://i.ytimg.com/vi/EWewK9MYNRQ/mqdefault.jpg"
+   },
+   {
+    "id": "0YJmiaXvFO0",
+    "title": "Pips, Chips & Videoclips | Advent u Zadru 2026",
+    "channel": "Zadar City Tourist Board",
+    "date": "2026-12-19T22:35:09+00:00",
+    "link": "https://www.youtube.com/watch?v=0YJmiaXvFO0",
+    "image": "https://i.ytimg.com/vi/0YJmiaXvFO0/mqdefault.jpg"
    },
    {
     "id": "Utxp_8kgdSM",
@@ -460,14 +468,6 @@
     "date": "2026-12-13T11:43:10+00:00",
     "link": "https://www.youtube.com/watch?v=fw8l2XX3xHE",
     "image": "https://i.ytimg.com/vi/fw8l2XX3xHE/mqdefault.jpg"
-   },
-   {
-    "id": "aPJe1DwO5_8",
-    "title": "Prosvjed mladih na Narodnom trgu u Zadru #Zadar #Shorts",
-    "channel": "Kalelarga info Zadar",
-    "date": "2026-12-13T02:51:20+00:00",
-    "link": "https://www.youtube.com/watch?v=aPJe1DwO5_8",
-    "image": "https://i.ytimg.com/vi/aPJe1DwO5_8/mqdefault.jpg"
    }
   ]
  }
