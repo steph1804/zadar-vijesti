@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:15:54.135338+00:00",
+ "updated": "2026-12-25T15:17:35.378977+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -83,10 +83,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -135,6 +137,13 @@
    "errors": [
     "https://www.bolnica-zadar.hr/feed/: mismatched tag: line 93, column 2"
    ]
+  },
+  {
+   "name": "Zadarska nadbiskupija",
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
