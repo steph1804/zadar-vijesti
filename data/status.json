@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:06:11.013405+00:00",
+ "updated": "2026-12-25T12:16:10.425546+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -168,12 +168,10 @@
   },
   {
    "name": "Index.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.index.hr/rss/vijesti: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "Jutarnji list",
