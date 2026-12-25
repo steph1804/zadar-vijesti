@@ -347,7 +347,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-25T12:05:26.529261+00:00",
+  "fetched": "2026-12-25T13:03:45.416406+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
@@ -396,6 +396,14 @@
     "date": "2026-12-19T21:59:31+00:00",
     "link": "https://www.youtube.com/watch?v=Qsa_W4f4o1w",
     "image": "https://i.ytimg.com/vi/Qsa_W4f4o1w/mqdefault.jpg"
+   },
+   {
+    "id": "P4MWnmoutwo",
+    "title": "Sveti Donat: crkva stara 1.200 godina usred Zadra | #Zadar #Shorts",
+    "channel": "Kalelarga info Zadar",
+    "date": "2026-12-19T15:24:19+00:00",
+    "link": "https://www.youtube.com/watch?v=P4MWnmoutwo",
+    "image": "https://i.ytimg.com/vi/P4MWnmoutwo/mqdefault.jpg"
    },
    {
     "id": "Utxp_8kgdSM",
@@ -460,14 +468,6 @@
     "date": "2026-12-13T19:36:34+00:00",
     "link": "https://www.youtube.com/watch?v=4wIX19rBb58",
     "image": "https://i.ytimg.com/vi/4wIX19rBb58/mqdefault.jpg"
-   },
-   {
-    "id": "sOkJG0DDhlU",
-    "title": "KRONIKE ZADARSKE ŽUPANIJE 101 - 12.12.2026.",
-    "channel": "Diadora TV",
-    "date": "2026-12-13T17:00:09+00:00",
-    "link": "https://www.youtube.com/watch?v=sOkJG0DDhlU",
-    "image": "https://i.ytimg.com/vi/sOkJG0DDhlU/mqdefault.jpg"
    }
   ]
  }
