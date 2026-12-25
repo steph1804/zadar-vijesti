@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:01:34.009743+00:00",
+ "updated": "2026-12-25T02:15:59.202354+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -87,10 +89,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -152,10 +156,12 @@
   },
   {
    "name": "Index.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.index.hr/rss/vijesti: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "Jutarnji list",
@@ -229,10 +235,13 @@
   },
   {
    "name": "Croatian Aviation",
-   "count": 4,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://croatianaviation.com/feed/: <urlopen error _ssl.c:994: The handshake operation timed out>",
+    "https://croatianaviation.com/?s=zadar&feed=rss2: <urlopen error _ssl.c:994: The handshake operation timed out>"
+   ]
   },
   {
    "name": "Dalmacija Danas",
