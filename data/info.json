@@ -34,7 +34,44 @@
    "date": "2026-11-27T09:32:49+00:00"
   }
  ],
- "flights": [],
+ "flights": [
+  {
+   "dir": "dolazak",
+   "flight": "OU634",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-27T15:50:00",
+   "est": "2026-12-27T15:50:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU634",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-27T16:20:00",
+   "est": "2026-12-27T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-27T23:00:00",
+   "est": "2026-12-27T23:00:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  }
+ ],
  "power": [],
  "water": [
   {
@@ -347,7 +384,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-25T22:02:10.506921+00:00",
+  "fetched": "2026-12-25T23:03:41.487833+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
