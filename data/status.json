@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:31:35.859299+00:00",
+ "updated": "2026-12-25T21:46:10.740343+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -24,12 +24,10 @@
   },
   {
    "name": "Znet",
-   "count": 0,
-   "ok": false,
+   "count": 4,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.znet.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "eZadar",
@@ -69,7 +67,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://kkzadar.hr/feed/: <urlopen error timed out>"
+    "https://kkzadar.hr/feed/: mismatched tag: line 93, column 2"
    ]
   },
   {
@@ -78,7 +76,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://visnjik.hr/feed/: <urlopen error timed out>"
+    "https://visnjik.hr/feed/: mismatched tag: line 93, column 2"
    ]
   },
   {
@@ -145,12 +143,10 @@
   },
   {
    "name": "Liburnija Zadar",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://liburnija-zadar.hr/category/novosti/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Policija Zadar",
