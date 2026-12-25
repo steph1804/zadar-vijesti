@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T03:31:18.857615+00:00",
+ "updated": "2026-12-25T03:45:57.918688+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,10 +73,12 @@
   },
   {
    "name": "Naši školji",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Grad Zadar",
@@ -87,12 +89,10 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
@@ -240,13 +240,10 @@
   },
   {
    "name": "Dalmacija Danas",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.dalmacijadanas.hr/feed/: <urlopen error [Errno -3] Temporary failure in name resolution>",
-    "https://www.dalmacijadanas.hr/?s=zadar&feed=rss2: <urlopen error [Errno -3] Temporary failure in name resolution>"
-   ]
+   "errors": []
   },
   {
    "name": "Poslovni dnevnik",
