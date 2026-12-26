@@ -1,5 +1,62 @@
 [
  {
+  "title": "HOROR NA BADNJAK Poznanika navodno ubo bengalkom u vrat, bori se za život! Osumnjičeni završio u istražnom zatvoru",
+  "link": "https://www.nacional.hr/horor-na-badnjak-poznanika-navodno-ubo-bengalkom-u-vrat-bori-se-za-zivot-osumnjiceni-zavrsio-u-istraznom-zatvoru/",
+  "date": "2026-12-26T11:58:19+00:00",
+  "summary": "Četrdesetjednogodišnji muškarac osumnjičen je za pokušaj ubojstva poznanika kojeg je, prema sumnjama istražitelja, na Badnjak u podstanarskom stanu na zadarskom Boriku bengalkom ubo u vrat.",
+  "image": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_081226_163907051.jpg",
+  "source": "Nacional",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.nacional.hr/",
+  "face": null,
+  "face_img": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_081226_163907051.jpg"
+ },
+ {
+  "title": "Krvavi Badnjak na Boriku! Muškarac (41) osumnjičen da je poznanika bengalkom ubo u vrat, ozlijeđeni je u životnoj opasnosti",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/krvavi-badnjak-na-boriku-muskarac-41-osumnjicen-da-je-poznanika-bengalkom-ubo-u-vrat-ozlijedeni-je-u-zivotnoj-opasnosti/",
+  "date": "2026-12-26T11:57:49+00:00",
+  "summary": "Na Badnju večer u podstanarskom stanu na zadarskom Boriku dogodio se težak incident koji se istražuje kao pokušaj ubojstva. Muškarac u dobi od 41 godine osumnjičen je da je tijekom sukoba bengalkom ubo poznanika u vrat.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12495614.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12495614.jpg"
+ },
+ {
+  "title": "Muškarac osumnjičen za pokušaj ubojstva na Boriku, određen mu istražni zatvor",
+  "link": "https://ezadar.net.hr/crna-kronika/3596257/muskarac-osumnjicen-za-pokusaj-ubojstva-na-boriku-odreden-mu-istrazni-zatvor/",
+  "date": "2026-12-26T11:54:48+00:00",
+  "summary": "Nakon sukoba u podstanarskom stanu 24. prosinca jedan je muškarac zadobio teške ozljede i nalazi se u životnoj opasnosti. Osumnjičeni 41-godišnjak poriče napad, a okolnosti događaja još se istražuju. Na",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/pxl_211126_162905362-07d293f2aa1d4db330d6a81f-1052x696-187f9a9f472f93e7f705c2c2.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/pxl_211126_162905362-07d293f2aa1d4db330d6a81f-1052x696-187f9a9f472f93e7f705c2c2.jpg"
+ },
+ {
+  "title": "Krvavi Badnjak u Zadru: Muškarca sumnjiče da je poznanika ubo bengalkom u vrat",
+  "link": "https://n1info.hr/crna-kronika/krvavi-badnjak-u-zadru-muskarca-sumnjice-da-je-poznanika-ubo-bengalkom-u-vrat/",
+  "date": "2026-12-26T11:50:59+00:00",
+  "summary": "Zadarski sud odredio je istražni zatvor 41-godišnjaku osumnjičenom za pokušaj ubojstva poznanika na Badnju večer u zadarskom naselju Borik. Teško ozli",
+  "image": "https://n1info.hr/media/images/2026/12/26/1798285680_PXL_231025_140631641.width-1200.jpg",
+  "source": "N1",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://n1info.hr/",
+  "face": null,
+  "face_img": "https://n1info.hr/media/images/2026/12/26/1798285680_PXL_231025_140631641.width-1200.jpg"
+ },
+ {
   "title": "Zadar Christmas Run sutra je potpuno popunjen! Na startu se očekuje rekordnih 700 trkača iz brojnih zemalja",
   "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar-christmas-run-sutra-je-potpuno-popunjen-na-startu-se-ocekuje-rekordnih-700-trkaca-iz-brojnih-zemalja/",
   "date": "2026-12-26T11:45:09+00:00",
@@ -58,14 +115,14 @@
   "link": "https://radio.hrt.hr/radio-zadar/vijesti/osumnjiceniku-za-pokusaj-ubojstva-na-badnjak-odreden-istrazni-zatvor-13080390",
   "date": "2026-12-26T11:16:15+00:00",
   "summary": "Sudac istrage Županijskog suda u Zadru odredio je istražni zatvor hrvatskom državljaninu (41) zbog osnovane sumnje da je počinio kazneno djelo ubojstva u pokušaju, potvrdila je glasnogovornica suda Dijana Grancarić.",
-  "image": "https://api.hrt.hr/media/65/93/740x438-zupanijski-sud-20261226111017.jpg",
-  "source": "HRT",
+  "image": "https://api.hrt.hr/media/65/93/zupanijski-sud-20261226111017.webp",
+  "source": "HRT Radio Zadar",
   "topics": [
    "Zadar"
   ],
-  "source_url": "https://vijesti.hrt.hr/",
+  "source_url": "https://radio.hrt.hr/radio-zadar",
   "face": null,
-  "face_img": "https://api.hrt.hr/media/65/93/740x438-zupanijski-sud-20261226111017.jpg"
+  "face_img": "https://api.hrt.hr/media/65/93/zupanijski-sud-20261226111017.webp"
  },
  {
   "title": "Krvavi Badnjak na zadarskom Boriku: Muškarca (41) terete da je poznanika ubo bengalkom u vrat, u teškom je stanju!",
@@ -4972,87 +5029,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261223113345_399002.avif"
  },
  {
-  "title": "Riječka tvrtka Arctic reagirala na otvorenje klizališta u Zadru, traže javnu objavu dokumentacije",
-  "link": "https://ezadar.net.hr/biznis/3596028/rijecka-tvrtka-arctic-reagirala-na-otvorenje-klizalista-u-zadru-traze-javnu-objavu-dokumentacije/",
-  "date": "2026-12-23T10:33:20+00:00",
-  "summary": "Povodom otvorenja klizališta na zadarskom Forumu priopćenjem za javnost oglasila se riječka tvrtka Arctic d.o.o., koja je sudjelovala u postupku javne nabave za postavljanje klizališta u Zadru. Iz tvrtke postavljaju",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ba9100c6-1fab-48bc-bad0-8328e5fb9704-974080489bc860316ce4a8e0-1052x696-1e9b63a3a344c2135a560576.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ba9100c6-1fab-48bc-bad0-8328e5fb9704-974080489bc860316ce4a8e0-1052x696-1e9b63a3a344c2135a560576.jpg"
- },
- {
-  "title": "Djeca mlađa od 14 godina bacala pirotehniku u Zadru: policija podnijela prijave protiv roditelja",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/djeca-mlada-od-14-godina-bacala-pirotehniku-u-zadru-policija-podnijela-prijave-protiv-roditelja-1597167",
-  "date": "2026-12-23T10:32:00+00:00",
-  "summary": "Blagdansko raspoloženje u Zadru neki su odlučili začiniti pirotehnikom, no pritom su u opasnost doveli vlastitu sigurnost i sigurnost drugih. Policija je sinoć, 22. prosinca, na Bilom brigu i Smiljevcu zatekla četvero djece mlađe od 14 godina kako koriste ili aktiviraju pirotehnička sredstva. Prva t...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33027168.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33027168.jpg"
- },
- {
-  "title": "Gradonačelnik Erlić ispratio osmero djelatnika gradske uprave u mirovinu",
-  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/gradonacelnik-erlic-ispratio-osmero-djelatnika-gradske-uprave-u-mirovinu-10255.html",
-  "date": "2026-12-23T10:30:00+00:00",
-  "summary": "U mirovinu je ove godine otišlo osmero djelatnika Grada Zadra, neki i s više od 40 godina ukupnog radnog staža.",
-  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36679/SIZ_2723%255B2%255D.jpg",
-  "source": "Grad Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.grad-zadar.hr/",
-  "face": [
-   27.5,
-   47.1,
-   7.7,
-   91.6
-  ],
-  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36679/SIZ_2723%255B2%255D.jpg"
- },
- {
-  "title": "Pregled Božićnih događanja u Sv. Filipu i Jakovu",
-  "link": "https://bnm-portal.com/pregled-bozicnih-dogadanja-u-sv-filipu-i-jakovu/",
-  "date": "2026-12-23T10:29:41+00:00",
-  "summary": "Blagdansko vrijeme i ove godine donosi bogat program božićnih događanja na području Općine Sveti Filip i Jakov. Od dječjih radionica i božićnih koncerata do blagdanskih druženja i humanitarnog sportskog događaja, prosinac će biti ispunjen pjesmom, zajedništvom, tradicijom i solidarnošću.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/BOZICNI-PROGRAM.jpg",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": null,
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/BOZICNI-PROGRAM.jpg"
- },
- {
-  "title": "VRUĆE LJETO NA JADRANU U Zadar stiže kruzer erotskih zabava, žene smiju same, muškarce bez pratnje neće pustiti na brod!",
-  "link": "https://www.nacional.hr/vruce-ljeto-na-jadranu-u-zadar-stize-kruzer-erotskih-zabava-zene-smiju-same-muskarce-bez-pratnje-nece-pustiti-na-brod/",
-  "date": "2026-12-22T15:09:19+00:00",
-  "summary": "Zaboravite na klasična krstarenja, koktele uz bazen, večere uz zalazak sunca i umirovljenike koji s fotoaparatima obilaze jadranske gradove. U Zadar sljedećeg ljeta stiže kruzer na kojem će se odigravati jedna sasvim drugačija vrsta zabave.",
-  "image": "https://www.nacional.hr/wp-content/uploads/2026/12/Glamorous-Sailor-Night-Cruise-Party.png",
-  "source": "Nacional",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.nacional.hr/",
-  "face": [
-   12.9,
-   45.2,
-   25.0,
-   76.1
-  ],
-  "face_img": "https://www.nacional.hr/wp-content/uploads/2026/12/Glamorous-Sailor-Night-Cruise-Party.png"
- },
- {
   "title": "Soundtrack blagdanskog tjedna: Kristijan Beluhan, Minea, Drago Diklić i veliki novogodišnji party na Europskom trgu",
   "link": "https://www.jutarnji.hr/promo/soundtrack-blagdanskog-tjedna-kristijan-beluhan-minea-drago-diklic-i-veliki-novogodisnji-party-na-europskom-trgu-15776813",
   "date": "2026-12-21T13:31:00+00:00",
@@ -5113,40 +5089,6 @@
   "source_url": "https://croatianaviation.com/",
   "face": null,
   "face_img": "https://croatianaviation.com/croavi2023/wp-content/uploads/2026/12/768347801_902688069578407_5396963282079650147_n-1024x683.jpg"
- },
- {
-  "title": "ZAGREB – ZADAR BEZ PRESJEDANJA Putnici više neće morati mijenjati vlakove!",
-  "link": "https://www.nacional.hr/zagreb-zadar-bez-presjedanja-putnici-vise-nece-morati-mijenjati-vlakove/",
-  "date": "2026-12-18T09:17:49+00:00",
-  "summary": "Novi elektrodizelski vlak povezivat će Zagreb i Zadar preko Knina, a putnici više neće morati mijenjati vlakove. Ipak, na realizaciju projekta još će trebati pričekati. Putovanje vlakom od Zagreba do Zadra bez presjedanja ponovno bi trebalo postati moguće nakon završetka obnove željezničke pruge Knin – Zadar.",
-  "image": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_011026_159700046.jpg",
-  "source": "Nacional",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.nacional.hr/",
-  "face": null,
-  "face_img": "https://www.nacional.hr/wp-content/uploads/2026/12/PXL_011026_159700046.jpg"
- },
- {
-  "title": "Tisuće građana ustale u obranu Velebitskog kanala, Općina traži preispitivanje projekta",
-  "link": "https://n1info.hr/vijesti/tisuce-gradjana-ustale-u-obranu-velebitskog-kanala-opcina-trazi-preispitivanje-projekta/",
-  "date": "2026-12-18T07:38:09+00:00",
-  "summary": "Predstavnici Građanske inicijative \"Zaštitimo Velebitski kanal\" predali su Općini Ražanac peticiju protiv realizacije projekta Aglomeracija Ražanac u",
-  "image": "https://n1info.hr/media/images/2026/12/18/1797579426_PXL_050315_10142648.width-1200.jpg",
-  "source": "N1",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://n1info.hr/",
-  "face": [
-   13.8,
-   24.3,
-   42.0,
-   47.2
-  ],
-  "face_img": "https://n1info.hr/media/images/2026/12/18/1797579426_PXL_050315_10142648.width-1200.jpg"
  },
  {
   "title": "Obavijest korisnicima",
