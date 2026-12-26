@@ -70,6 +70,42 @@
    "act": "",
    "status": "",
    "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU4674",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-28T06:30:00",
+   "est": "2026-12-28T06:30:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU4675",
+   "airline": "Croatia Airlines",
+   "city": "Munich",
+   "via": "",
+   "time": "2026-12-28T15:10:00",
+   "est": "2026-12-28T15:10:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-28T15:40:00",
+   "est": "2026-12-28T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [],
@@ -384,7 +420,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-26T22:03:49.202094+00:00",
+  "fetched": "2026-12-26T23:03:45.713019+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
