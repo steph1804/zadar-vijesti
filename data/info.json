@@ -72,7 +72,16 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "26.12.2026",
+   "place": "Tribanj: naselja Krušćica, Redine, Korita, Lug, Ljubotić",
+   "street": "",
+   "note": "Kvar dalekovoda 10 kV",
+   "time": "02:00 - 10:00",
+   "unplanned": true
+  }
+ ],
  "water": [
   {
    "day": "2026-12-23",
