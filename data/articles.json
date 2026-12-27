@@ -1,5 +1,38 @@
 [
  {
+  "title": "Zadrani se na posljednjem gostovanju u godini žele vratiti pobjedama u regionalnoj ligi",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/zadrani-se-na-posljednjem-gostovanju-u-godini-zele-vratiti-pobjedama-u-regionalnoj-ligi-1597706",
+  "date": "2026-12-27T11:25:15+00:00",
+  "summary": "Košarkaši Zadra u 13. kolu ABA lige, ujedno i posljednjem kolu u 2026. godini, idu na uvijek neugodno gostovanje u Podgoricu. Iako s druge strane nije Budućnost, već Studentski centar, Zadar u Morači uvijek ima velikih problema... Utakmica je na rasporedu u ponedjeljak s početkom u 18 sati.",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33053416.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
+  "face": [
+   10.0,
+   33.4,
+   34.3,
+   69.1
+  ],
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/27/33053416.jpg"
+ },
+ {
+  "title": "Zadar i zimi privlači turiste: hoteli dobro popunjeni",
+  "link": "https://vijesti.hrt.hr/gospodarstvo/zadar-i-zimi-privlaci-turiste-hoteli-dobro-popunjeni-13081634",
+  "date": "2026-12-27T11:20:42+00:00",
+  "summary": "Zadar i tijekom prosinca bilježi pozitivne turističke rezultate, a blagdanski događaji privlače sve više domaćih i stranih gostiju. Adventski sadržaji nisu namijenjeni samo domaćim stanovnicima nego postaju i razlog dolaska gostiju u razdoblju koje se tradicionalno smatra izvansezonskim dijelom.",
+  "image": "https://api.hrt.hr/media/18/85/740x438-pxl-241126-163093123-20261227105410.jpg",
+  "source": "HRT",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://vijesti.hrt.hr/",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/18/85/740x438-pxl-241126-163093123-20261227105410.jpg"
+ },
+ {
   "title": "Vozač teško ozlijeđen u sudaru između Ražanca i Krneze, 60-godišnjaku slijedi kaznena prijava",
   "link": "https://023.hr/2026/12/vozac-tesko-ozlijeden-u-sudaru-izmedu-razanca-i-krneze-60-godisnjaku-slijedi-kaznena-prijava/",
   "date": "2026-12-27T11:09:17+00:00",
@@ -77,6 +110,20 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/Humanitarni-futsal-naslovnica-e1798363358801.jpeg"
+ },
+ {
+  "title": "Od Amsterdama do Venezuele, a sada i na YouTubeu: Pogledajte nagrađivani film s Enijem Meštrovićem",
+  "link": "https://ezadar.net.hr/info/3596435/od-amsterdama-do-venezuele-a-sada-i-na-youtubeu-pogledajte-nagradivani-film-s-enijem-mestrovicem/",
+  "date": "2026-12-27T11:00:00+00:00",
+  "summary": "Zadarski Ričard ovoga je puta utjelovio tvrdoglavog dalmatinskog oca iz osamdesetih godina prošlog stoljeća, a cijeli film od danas možete besplatno pogledati na YouTubeu.",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/e0144b1d2a5a644fe3be357736d66a80-view_article_new.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/e0144b1d2a5a644fe3be357736d66a80-view_article_new.jpg"
  },
  {
   "title": "Hrvatske ceste pripremaju obnovu mosta na dalmatinskoj državnoj cesti. Za radove predviđeno 625 tisuća eura",
@@ -866,7 +913,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/iznenadenje-u-aba-ligi-rumunji-srusili-partizan-evo-sto-to-znaci-za-zadar-15778238",
   "date": "2026-12-26T20:58:17+00:00",
   "summary": "Rumunjska Cluj-Napoca je u subotu pred svojim navijačima pobijedila sa 78-75 beogradski Partizan u 13. kolu košarkaške ABA lige, a Budućnost je s 94-73 bila bolja u Podgorici. Cluj-Napoca se s učinkom 5-6 izjednačila sa Zadrom na ljestvici skupine B. Te momčadi zauzimaju peto i šesto mjesto, a Parti...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798369300",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798370555",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -880,7 +927,7 @@
    11.1,
    79.0
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798369300"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798370555"
  },
  {
   "title": "Ovu nedjelju uživajte u božićnom koncertu i domaćoj spizi u Jasenicama",
@@ -5040,66 +5087,6 @@
    47.3
   ],
   "face_img": "https://kkzadar.hr/wp-content/uploads/2026/11/dubrava-2-sare.jpg"
- },
- {
-  "title": "Zadar se mučio, a onda je junak iz sjene preuzeo glavnu ulogu",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/zadar-se-mucio-a-onda-je-junak-iz-sjene-preuzeo-glavnu-ulogu-1597263",
-  "date": "2026-12-23T20:16:19+00:00",
-  "summary": "DUBRAVA – ZADAR 69:95 (14:17, 21:22, 18:31, 16:25) ZAGREB – SD Dubrava. Gledatelja: 250. Suci: Miletić, Stanković, Matek.",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32968341.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": [
-   11.1,
-   36.9,
-   38.5,
-   79.1
-  ],
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/32968341.jpg"
- },
- {
-  "title": "Raspucani Mirčeta s nekoliko vezanih poteza prelomio utakmicu i odveo Zadar na završnicu Kupa",
-  "link": "https://www.jutarnji.hr/sportske/kosarka/hrvatska-liga/raspucani-mirceta-s-nekoliko-vezanih-poteza-prelomio-utakmicu-i-odveo-zadar-na-zavrsnicu-kupa-15777625",
-  "date": "2026-12-23T20:15:32+00:00",
-  "summary": "DUBRAVA – ZADAR 69:95 (14:17, 21:22, 18:31, 16:25) ZAGREB – SD Dubrava. Gledatelja: 250. Suci: Miletić, Stanković, Matek.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798145406",
-  "source": "Sportske novosti",
-  "source_topic": "Sport",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://sportske.jutarnji.hr/",
-  "face": [
-   13.9,
-   46.6,
-   38.5,
-   79.1
-  ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/23/f_40076470_1280.jpg?1798145406"
- },
- {
-  "title": "Zadar u nastavku slomio otpor Dubrave i otišao prema završnici",
-  "link": "https://zadarskilist.novilist.hr/sport/zadar-u-nastavku-slomio-otpor-dubrave-i-otisao-prema-zavrsnici/",
-  "date": "2026-12-23T20:14:12+00:00",
-  "summary": "Za razliku od lanjskog sraza Zadra i Dubrave u osmini finala Kupa Krešimira Ćosića, ovogodišnja zagrebačka nokaut utakmica koja je pobjedniku donosila plasman na završnicu prošla je očekivanim rutinskim slavljem Zadrana rezultatom 69:95.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11857863.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   19.7,
-   48.0,
-   51.8,
-   73.3
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11857863.jpg"
  },
  {
   "title": "Zadar proslavio titulu šampiona hrvatskog turizma",
