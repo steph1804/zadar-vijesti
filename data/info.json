@@ -420,7 +420,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-26T23:03:45.713019+00:00",
+  "fetched": "2026-12-27T00:03:34.274162+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
@@ -437,6 +437,14 @@
     "date": "2026-12-22T11:40:20+00:00",
     "link": "https://www.youtube.com/watch?v=coxXvn3nUR4",
     "image": "https://i.ytimg.com/vi/coxXvn3nUR4/mqdefault.jpg"
+   },
+   {
+    "id": "212ewsLCmcM",
+    "title": "ZADAR / CROATIA /  ULICA MATIJE GUPCA -- ULICA HRVATSKOG SABORA",
+    "channel": "Danijel V. -- Travels",
+    "date": "2026-12-21T10:00:53+00:00",
+    "link": "https://www.youtube.com/watch?v=212ewsLCmcM",
+    "image": "https://i.ytimg.com/vi/212ewsLCmcM/mqdefault.jpg"
    },
    {
     "id": "P7dHRQDnwTo",
@@ -533,14 +541,6 @@
     "date": "2026-12-14T15:00:12+00:00",
     "link": "https://www.youtube.com/watch?v=9EWvFVlWRrs",
     "image": "https://i.ytimg.com/vi/9EWvFVlWRrs/mqdefault.jpg"
-   },
-   {
-    "id": "4wIX19rBb58",
-    "title": "Zadar #croatia 14.12.26 #travel #advent",
-    "channel": "Tomi Jap",
-    "date": "2026-12-13T19:36:34+00:00",
-    "link": "https://www.youtube.com/watch?v=4wIX19rBb58",
-    "image": "https://i.ytimg.com/vi/4wIX19rBb58/mqdefault.jpg"
    }
   ]
  }
