@@ -420,7 +420,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-27T12:03:36.751192+00:00",
+  "fetched": "2026-12-27T13:03:54.448732+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
@@ -437,6 +437,14 @@
     "date": "2026-12-22T11:40:20+00:00",
     "link": "https://www.youtube.com/watch?v=coxXvn3nUR4",
     "image": "https://i.ytimg.com/vi/coxXvn3nUR4/mqdefault.jpg"
+   },
+   {
+    "id": "f8qkuWwu8vE",
+    "title": "ZADAR / CROATIA / STREETS OF ZADAR",
+    "channel": "Danijel V. -- Travels",
+    "date": "2026-12-21T20:41:10+00:00",
+    "link": "https://www.youtube.com/watch?v=f8qkuWwu8vE",
+    "image": "https://i.ytimg.com/vi/f8qkuWwu8vE/mqdefault.jpg"
    },
    {
     "id": "212ewsLCmcM",
@@ -533,14 +541,6 @@
     "date": "2026-12-14T17:28:07+00:00",
     "link": "https://www.youtube.com/watch?v=WcfMP96qbhU",
     "image": "https://i.ytimg.com/vi/WcfMP96qbhU/mqdefault.jpg"
-   },
-   {
-    "id": "9EWvFVlWRrs",
-    "title": "Tražite unikatne božićne poklone? Zavirite na Adventski sajam rukotvorina u Zadru! ✨",
-    "channel": "Portal 023 - Zadar",
-    "date": "2026-12-14T15:00:12+00:00",
-    "link": "https://www.youtube.com/watch?v=9EWvFVlWRrs",
-    "image": "https://i.ytimg.com/vi/9EWvFVlWRrs/mqdefault.jpg"
    }
   ]
  }
