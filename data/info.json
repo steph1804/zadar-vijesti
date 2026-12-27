@@ -1,12 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Linije u prekidu, 27.12.2026",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-27122026",
-   "date": "2026-12-27T19:28:00+00:00",
-   "summary": "Red plovidbe u nedjelju, 27.12"
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Čestit Božić i sretna Nova 2027. godina!",
@@ -420,7 +413,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-27T21:03:17.559728+00:00",
+  "fetched": "2026-12-27T22:03:16.822365+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
