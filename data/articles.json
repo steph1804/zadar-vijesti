@@ -1,5 +1,59 @@
 [
  {
+  "title": "MORATE U SPIZU? Evo koje su trgovine u Zadru danas otvorene…",
+  "link": "https://www.znet.hr/2026/12/27/morate-u-spizu-evo-koje-su-trgovine-u-zadru-danas-otvorene/",
+  "date": "2026-12-27T07:12:57+00:00",
+  "summary": "Donosimo raspored rada većih marketa i supermarketa, odnosno trgovačkih lanaca u Zadru u nedjelju 5. srpnja 2026.: BAUHAUS: zatvoreno KAUFLAND: od 7 do 21 EUROSPIN: zatvoreno HEY PARK zatvoreno TOMMY Put Bokanjca 37 – od 7 do 21 Put Stanova 46 – od 7 do 21 Put Nina 89 – od 7 do 20 Skradinska",
+  "image": "https://www.znet.hr/wp-content/uploads/2025/05/supermarket-435452_1280-1000x600.jpg",
+  "source": "Znet",
+  "topics": [
+   "Zadar",
+   "Otoci"
+  ],
+  "source_url": "https://www.znet.hr/",
+  "face": null,
+  "face_img": "https://www.znet.hr/wp-content/uploads/2025/05/supermarket-435452_1280-1000x600.jpg"
+ },
+ {
+  "title": "Zadarska nadbiskupija ima novog trajnog đakona: Zaređen Josip Motušić",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/zadarska-nadbiskupija-ima-novog-trajnog-dakona-zareden-josip-motusic-13081504",
+  "date": "2026-12-27T07:11:50+00:00",
+  "summary": "Jučer, na blagdan sv. Stjepana prvomučenika, u župnoj crkvi Uznesenja Blažene Djevice Marije na Belafuži, Josip Motušić primio je sveti red trajnog đakonata. Svečano euharistijsko slavlje i obred ređenja predvodio je zadarski nadbiskup mons.",
+  "image": "https://api.hrt.hr/media/1c/0d/mige-20261227071145.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   15.5,
+   51.7,
+   10.9,
+   97.4
+  ],
+  "face_img": "https://api.hrt.hr/media/1c/0d/mige-20261227071145.webp"
+ },
+ {
+  "title": "Zadar Christmas Run danas okuplja 750 trkača, svaki pretrčani kilometar donosi euro u humanitarne svrhe",
+  "link": "https://023.hr/2026/12/zadar-christmas-run-danas-okuplja-750-trkaca-svaki-pretrcani-kilometar-donosi-euro-u-humanitarne-svrhe/",
+  "date": "2026-12-27T07:08:34+00:00",
+  "summary": "Na Puntamiku danas stiže 750 trkača prijavljenih za Zadar Christmas Run 2026, tradicionalnu božićnu utrku na 5 km. Start je u 15:30, a cilj na Muraju, uz Advent na Poluotoku. Utrka ima humanitarni cilj.",
+  "image": "https://023.hr/wp-content/uploads/2024/12/20241226073823_421323.webp",
+  "source": "023 portal",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://023.hr/",
+  "face": [
+   14.4,
+   39.2,
+   18.3,
+   100.0
+  ],
+  "face_img": "https://023.hr/wp-content/uploads/2024/12/20241226073823_421323.webp"
+ },
+ {
   "title": "Tijekom vikenda kasnovečernji trajekt za Preko isplovljava sat i pol kasnije",
   "link": "https://radio.hrt.hr/radio-zadar/vijesti/tijekom-vikenda-kasnovecernji-trajekt-za-preko-isplovljava-sat-i-pol-kasnije-13081490",
   "date": "2026-12-27T06:47:44+00:00",
@@ -177,7 +231,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/iznenadenje-u-aba-ligi-rumunji-srusili-partizan-evo-sto-to-znaci-za-zadar-15778238",
   "date": "2026-12-26T20:58:17+00:00",
   "summary": "Rumunjska Cluj-Napoca je u subotu pred svojim navijačima pobijedila sa 78-75 beogradski Partizan u 13. kolu košarkaške ABA lige, a Budućnost je s 94-73 bila bolja u Podgorici. Cluj-Napoca se s učinkom 5-6 izjednačila sa Zadrom na ljestvici skupine B. Te momčadi zauzimaju peto i šesto mjesto, a Parti...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798354691",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798354944",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -191,7 +245,7 @@
    11.1,
    79.0
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798354691"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/26/f_39966465_1280.jpg?1798354944"
  },
  {
   "title": "Ovu nedjelju uživajte u božićnom koncertu i domaćoj spizi u Jasenicama",
@@ -5049,55 +5103,6 @@
    91.4
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/siz_27232-219a7fc4b4f92a02899231b7.jpg"
- },
- {
-  "title": "Zadarska županija priprema gotovo 300 novih mjesta u domovima za starije, evo gdje će se graditi i kada će biti gotovi",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/zadarska-zupanija-priprema-gotovo-300-novih-mjesta-u-domovima-za-starije-evo-gdje-ce-se-graditi-i-kada-ce-biti-gotovi-1597209",
-  "date": "2026-12-23T13:47:00+00:00",
-  "summary": "Gotovo 300 novih smještajnih mjesta u domovima za starije osobe trebalo bi se otvoriti na području Zadarske županije u idućih nekoliko godina. Dom u Svetom Filipu i Jakovu već je izgrađen i čeka prve korisnike, u Poličniku su radovi u punom jeku, dok su za domove u Preku, Ražancu i Ždrelcu ishođene...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33060100.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/23/33060100.jpg"
- },
- {
-  "title": "Blagdansko druženje povodom priznanja Šampion hrvatskog turizma 2026.: “Svi ste vi šampioni!”",
-  "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/blagdansko-druzenje-povodom-priznanja-sampion-hrvatskog-turizma-2026-svi-ste-vi-sampioni-10259.html",
-  "date": "2026-12-23T13:47:00+00:00",
-  "summary": "Svečani domjenak povodom proglašenja Zadra turističkim šampionom Hrvatske za 2026. godinu održan je u hotelu Hyatt.",
-  "image": "https://www.grad-zadar.hr/data/images/image/grad550x325/36690/IMG_1648.jpeg",
-  "source": "Grad Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.grad-zadar.hr/",
-  "face": [
-   64.9,
-   79.0,
-   33.5,
-   38.7
-  ],
-  "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36690/IMG_1648.jpeg"
- },
- {
-  "title": "Djeca bacala pirotehniku na Bilom Brigu i Smiljevcu, sada će odgovarati roditelji",
-  "link": "https://zadarskilist.novilist.hr/crna-kronika/djeca-bacala-pirotehniku-na-bilom-brigu-i-smiljevcu-sada-ce-odgovarati-roditelji/",
-  "date": "2026-12-23T13:45:27+00:00",
-  "summary": "Sinoć, 22. prosinca u Zadru na gradskom predjelu Bili Brig između 17.30 do 18 sati policijski službenici su na različitim lokacijama zatekli tri djeteta mlađa od 14 godina u korištenju nedopuštenih pirotehničkih sredstva.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/PIROTEHNIKA-2.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/PIROTEHNIKA-2.jpg"
  },
  {
   "title": "Biogradsko Gradsko vijeće usvojilo proračun za 2027. nakon maratonske sjednice od 42 točke",
