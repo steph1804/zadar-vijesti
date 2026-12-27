@@ -1,10 +1,10 @@
 {
  "Jadrolinija": [
   {
-   "title": "Linije u prekidu, 27.12.2026",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-27122026",
-   "date": "2026-12-27T19:28:00+00:00",
-   "summary": "Red plovidbe u nedjelju, 27.12"
+   "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
+   "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
+   "date": "2026-12-28T00:00:02+00:00",
+   "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
  "buses": [
@@ -35,42 +35,6 @@
   }
  ],
  "flights": [
-  {
-   "dir": "dolazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-27T15:50:00",
-   "est": "2026-12-27T15:50:00",
-   "act": "2026-12-27T15:50:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU634",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-27T16:20:00",
-   "est": "2026-12-27T16:24:00",
-   "act": "2026-12-27T16:16:00",
-   "status": "Departed",
-   "gate": "05"
-  },
-  {
-   "dir": "dolazak",
-   "flight": "OU675",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-27T23:00:00",
-   "est": "2026-12-27T22:35:00",
-   "act": "2026-12-27T22:37:00",
-   "status": "Landed",
-   "gate": ""
-  },
   {
    "dir": "odlazak",
    "flight": "OU4674",
@@ -103,6 +67,30 @@
    "via": "Pula",
    "time": "2026-12-28T15:40:00",
    "est": "2026-12-28T15:40:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-29T14:55:00",
+   "est": "2026-12-29T14:55:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU674",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-29T15:20:00",
+   "est": "2026-12-29T15:20:00",
    "act": "",
    "status": "",
    "gate": ""
@@ -420,7 +408,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-27T22:03:16.822365+00:00",
+  "fetched": "2026-12-27T23:03:53.483169+00:00",
   "items": [
    {
     "id": "rSOn1JfHLEE",
