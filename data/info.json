@@ -408,7 +408,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-28T04:02:39.094416+00:00",
+  "fetched": "2026-12-28T05:04:11.233950+00:00",
   "items": [
    {
     "id": "zBuZ6kDUbVI",
@@ -417,6 +417,14 @@
     "date": "2026-12-27T17:00:28+00:00",
     "link": "https://www.youtube.com/watch?v=zBuZ6kDUbVI",
     "image": "https://i.ytimg.com/vi/zBuZ6kDUbVI/mqdefault.jpg"
+   },
+   {
+    "id": "55T4KORnJaY",
+    "title": "valovito i vjetrovito more na plaži Punta bajlo Zadar",
+    "channel": "Zimbave  vi ",
+    "date": "2026-12-26T14:23:21+00:00",
+    "link": "https://www.youtube.com/watch?v=55T4KORnJaY",
+    "image": "https://i.ytimg.com/vi/55T4KORnJaY/mqdefault.jpg"
    },
    {
     "id": "rSOn1JfHLEE",
@@ -521,14 +529,6 @@
     "date": "2026-12-15T14:30:23+00:00",
     "link": "https://www.youtube.com/watch?v=3jwjVQ60fyQ",
     "image": "https://i.ytimg.com/vi/3jwjVQ60fyQ/mqdefault.jpg"
-   },
-   {
-    "id": "2XQmQEQC9QQ",
-    "title": "Advent Zadar ❤️🎄🎅",
-    "channel": "Josip Đole Prebeg",
-    "date": "2026-12-15T09:24:09+00:00",
-    "link": "https://www.youtube.com/watch?v=2XQmQEQC9QQ",
-    "image": "https://i.ytimg.com/vi/2XQmQEQC9QQ/mqdefault.jpg"
    }
   ]
  }
