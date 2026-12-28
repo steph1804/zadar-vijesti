@@ -199,6 +199,7 @@
 ],
 "also": [
 "023 portal",
+"Policija Zadar",
 "HRT Radio Zadar",
 "Zadarski list",
 "Slobodna Dalmacija/Zadar"
@@ -336,6 +337,7 @@
 "Županija"
 ],
 "also": [
+"Policija Zadar",
 "Zadarski list"
 ]
 },
@@ -532,6 +534,28 @@
 "source": "eZadar",
 "date": "2026-12-27T11:00:00+00:00",
 "summary": "Zadarski Ričard ovoga je puta utjelovio tvrdoglavog dalmatinskog oca iz osamdesetih godina prošlog stoljeća, a cijeli film od danas možete besplatno pogledati na YouTubeu.",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "​Zadar: Kod vozača utvrđeno 1,96 promila alkohola",
+"link": "https://zadarska-policija.gov.hr/vijesti/zadar-kod-vozaca-utvrdjeno-1-96-promila-alkohola/19039",
+"source": "Policija Zadar",
+"date": "2026-12-27T11:00:00+00:00",
+"summary": "Vozač je isključen iz prometa, kažnjen novčanom kaznom te mu je izrečena zaštitna mjera zabrane upravljanja",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "Sažetak dnevnih događanja PU zadarske, 27. 12.",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19038/19038",
+"source": "Policija Zadar",
+"date": "2026-12-27T11:00:00+00:00",
+"summary": "",
 "topics": [
 "Zadar"
 ],

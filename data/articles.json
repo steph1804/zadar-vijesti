@@ -1,5 +1,39 @@
 [
  {
+  "title": "Velika novogodišnja akcija darivanja krvi u ob Zadar",
+  "link": "https://www.bolnica-zadar.hr/velika-novogodisnja-akcija-darivanja-krvi-u-ob-zadar/",
+  "date": "2026-12-28T07:40:44+00:00",
+  "summary": "Nova godina donosi nove početke, planove i želje, ali i priliku da učinimo nešto dobro za druge. Jedan od najljepših načina da godinu započnemo u tom duhu jest darivanje krvi! Human je to čin kojim možemo nekome pružiti priliku za ozdravljenje i priliku za život.",
+  "image": null,
+  "source": "Opća bolnica Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/"
+ },
+ {
+  "title": "BOŽIĆNA BICIKLIJADA Slovenski vikendaši dominirali i odnijeli većinu nagrada",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/bozicna-biciklijada-slovenski-vikendasi-dominirali-i-odnijeli-vecinu-nagrada/",
+  "date": "2026-12-28T07:36:00+00:00",
+  "summary": "Već je postalo uobičajeno da se tradicionalna Božićna biciklijada od Zadra do Vira vozi po lijepom i sunčanom vremenu pa je tako bilo i na ovogodišnje Stipanovo. Sunce je jutros oko 11 sati dočekalo rekreativce i ljubitelje biciklizma na Branimirovoj obali, a također ih je ispratilo nekoliko sati kasnije s otoka Vira.",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/IMG_000-scaled.jpg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar",
+   "Otoci",
+   "Sport"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": [
+   12.6,
+   30.3,
+   30.3,
+   77.8
+  ],
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/IMG_000-scaled.jpg"
+ },
+ {
   "title": "Kabić nastavlja udarati po vodstvu HKS-a: „Podnijet ću zahtjev za razrješenje glavnog tajnika”",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/kabic-nastavlja-udarati-po-vodstvu-hks-a-podnijet-cu-zahtjev-za-razrjesenje-glavnog-tajnika-1597808",
   "date": "2026-12-28T07:29:17+00:00",
@@ -807,7 +841,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/moraca-je-zadarska-crna-macka-15778339",
   "date": "2026-12-27T12:27:40+00:00",
   "summary": "Košarkaši Zadra u 13. kolu ABA lige, ujedno i posljednjem kolu u 2026. godini, idu na uvijek neugodno gostovanje u Podgoricu. Iako s druge strane nije Budućnost, već Studentski centar, Zadar u Morači uvijek ima velikih problema... Utakmica je na rasporedu u ponedjeljak s početkom u 18 sati.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798442977",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798443350",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -821,7 +855,7 @@
    27.3,
    97.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798442977"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798443350"
  },
  {
   "title": "DEMOGRAFSKI FENOMEN NA ZADARSKOM OTOKU Svaki peti stanovnik ovog mjesta mlađi je od 16 godina, a stižu još četiri bebe",
@@ -1025,6 +1059,60 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/e0144b1d2a5a644fe3be357736d66a80-view_article_new.jpg"
+ },
+ {
+  "title": "​Zadar: Kod vozača utvrđeno 1,96 promila alkohola",
+  "link": "https://zadarska-policija.gov.hr/vijesti/zadar-kod-vozaca-utvrdjeno-1-96-promila-alkohola/19039",
+  "date": "2026-12-27T11:00:00+00:00",
+  "summary": "Vozač je isključen iz prometa, kažnjen novčanom kaznom te mu je izrečena zaštitna mjera zabrane upravljanja",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg"
+ },
+ {
+  "title": "Prometna nesreća s teško ozlijeđenom osobom",
+  "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-tesko-ozlijedjenom-osobom-19040/19040",
+  "date": "2026-12-27T11:00:00+00:00",
+  "summary": "U četvrtak, 24. prosinca oko 16.10 sati na županijskoj cesti ŽC-6007, na dionici od Ražanca do mjesta Krneza, dogodila se prometna nesreća u kojoj je jedna osoba zadobila teške tjelesne ozljede",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/A11bljeskalica.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/A11bljeskalica.jpg"
+ },
+ {
+  "title": "Muškarac predan pritvorskom nadzorniku zbog kaznenog djela ubojstvo u pokušaju",
+  "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-predan-pritvorskom-nadzorniku-zbog-kaznenog-djela-ubojstvo-u-pokusaju/19041",
+  "date": "2026-12-27T11:00:00+00:00",
+  "summary": "Na mjestu događaja policijski službenici proveli su očevid",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/369.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 27. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19038/19038",
+  "date": "2026-12-27T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%20%2024.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija%20%2024.jpg"
  },
  {
   "title": "Hrvatske ceste pripremaju obnovu mosta na dalmatinskoj državnoj cesti. Za radove predviđeno 625 tisuća eura",
@@ -5059,104 +5147,6 @@
   "face_img": "https://api.hrt.hr/media/ba/f9/pxl-271225-143974089-20261224102931.webp"
  },
  {
-  "title": "Vrijeme je za sanaciju carske fontane na Kolovarima",
-  "link": "https://ezadar.net.hr/kultura/3593355/grad-zadar-planira-izradu-projekta-sanacije-carske-fontane-na-kolovarima/",
-  "date": "2026-12-24T10:16:00+00:00",
-  "summary": "Na Kolovarima su brodovi stoljećima pristajali po pitku vodu, a Arbanasi su na isti izvor dolazili po vodu za kuću i ondje prali rublje. Nad izvorom i danas stoji Carska",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/1000082323-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/1000082323-1052x696.jpg"
- },
- {
-  "title": "[FOTO] Djed Božićnjak razveselio mališane na Bilom brigu, a među okupljene se ušuljao i Grinch!",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/foto-djed-bozicnjak-razveselio-malisane-na-bilom-brigu-a-medu-okupljene-se-usuljao-i-grinch/",
-  "date": "2026-12-24T10:15:34+00:00",
-  "summary": "Prava božićna čarolija zavladala je na Badnjak zadarskim Bilim brigom, gdje su brojni mališani u pratnji svojih roditelja dočekali najdražeg gosta u ovo doba godine – Djeda Božićnjaka.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/bb.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   24.6,
-   68.8,
-   14.7,
-   90.2
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/bb.jpg"
- },
- {
-  "title": "Veliko srce malih nogometaša; U akciji „Djeca djeci” prikupili darove za zadarsku Pedijatriju",
-  "link": "https://023.hr/2026/12/veliko-srce-malih-nogometasa-u-akciji-djeca-djeci-prikupili-darove-za-zadarsku-pedijatriju/",
-  "date": "2026-12-24T10:15:14+00:00",
-  "summary": "Božićno vrijeme najljepše je kada se dobrota dijeli, a mladi nogometaši iz Zadarske županije i ove su godine pokazali koliko veliko srce imaju.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261224111303_945716.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261224111303_945716.avif"
- },
- {
-  "title": "Na karti kod Poličnika piše Badnjak, ali nema veze s borom ni bakalarom",
-  "link": "https://023.hr/2026/12/na-karti-kod-policnika-pise-badnjak-ali-nema-veze-s-borom-ni-bakalarom/",
-  "date": "2026-12-24T10:07:40+00:00",
-  "summary": "Tko kod Poličnika krene tražiti Badnjak, naći će ga i usred ljeta. Tako se, naime, zove lokva, odnosno močilo, upisana u službeni Registar geografskih imena Republike Hrvatske. Zadarsko zaleđe nije jedino s blagdanom na karti.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261224110604_935905.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261224110604_935905.avif"
- },
- {
-  "title": "Vozila Zadrom s 1,85 promila i bez pojasa, policija za 44-godišnjakinju traži 60 dana zatvora",
-  "link": "https://023.hr/2026/12/vozila-zadrom-s-185-promila-i-bez-pojasa-policija-za-44-godisnjakinju-trazi-60-dana-zatvora/",
-  "date": "2026-12-24T09:56:34+00:00",
-  "summary": "Policija je u srijedu, 23. prosinca, u 1:55 u Ulici 159. brigade HV u Zadru zaustavila automobil zadarskih registracija kojim je upravljala 44-godišnja žena. Alkotest je pokazao 1,85 g/kg alkohola u organizmu, a vozačica nije koristila ni sigurnosni pojas.",
-  "image": "https://023.hr/wp-content/uploads/2024/11/20241108115046_824807-jpg.webp",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2024/11/20241108115046_824807-jpg.webp"
- },
- {
-  "title": "POTPISANI SPORAZUMI Sufinanciranje uređenja pročelja i ugradnje dizala u postojeće zgrade",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/potpisani-sporazumi-sufinanciranje-uredenja-procelja-i-ugradnje-dizala-u-postojece-zgrade/",
-  "date": "2026-12-24T09:51:07+00:00",
-  "summary": "Grad Zadar uključio se u Programe ugradnje dizala i uređaja za olakšan pristup za slabo pokretne osobe odnosno uređenja pročelja za postojeće zgrade koje je donijela Vlada RH te su danas s Ministarstvom prostornoga uređenja, graditeljstva i državne imovine potpisani Sporazumi o zajedničkom sufinanciranju.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/novoSIZ_3225.jpeg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   23.2,
-   50.3,
-   8.7,
-   92.3
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/novoSIZ_3225.jpeg"
- },
- {
   "title": "Potpisani Sporazumi o sufinanciranju uređenja pročelja i ugradnje dizala u postojeće zgrade",
   "link": "https://www.grad-zadar.hr/vijest/opce-vijesti-28/potpisani-sporazumi-o-sufinanciranju-uredenja-procelja-i-ugradnje-dizala-u-postojece-zgrade-10261.html",
   "date": "2026-12-24T08:40:00+00:00",
@@ -5174,21 +5164,6 @@
    92.0
   ],
   "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36726/SIZ_3225.jpg"
- },
- {
-  "title": "Božić ispunjen mirom, a nova godina zdravljem i nadom!",
-  "link": "https://www.bolnica-zadar.hr/bozic-ispunjen-mirom-a-nova-godina-zdravljem-i-nadom/",
-  "date": "2026-12-23T23:05:15+00:00",
-  "summary": "Božić nas podsjeća na ono što je u životu najvažnije, a to su zdravlje i blizina dragih ljudi. U vremenu kada se posebno okrećemo jedni drugima, Opća bolnica Zadar upućuje iskrene božićne i novogodišnje čestitke svim djelatnicima, pacijentima, njihovim obiteljima, poslovnim partnerima i žiteljima Zadarske županije.",
-  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/jaslice-860x573.jpg",
-  "source": "Opća bolnica Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
-  "face": null,
-  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/jaslice-860x573.jpg"
  },
  {
   "title": "Kup Kreše Ćosića: Zadar laganim korakom preko Dubrave do završnog turnira",
@@ -5268,20 +5243,6 @@
   "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36690/IMG_1648.jpeg"
  },
  {
-  "title": "Otklonjene sve utvrđene nepravilnosti – sigurnost i zdravlje pacijenata, djelatnika i građana Zadra ostaju naši prioriteti",
-  "link": "https://www.bolnica-zadar.hr/otklonjene-sve-utvrdene-nepravilnosti-sigurnost-i-zdravlje-pacijenata-djelatnika-i-gradana-zadra-ostaju-nasi-prioriteti/",
-  "date": "2026-12-23T12:53:15+00:00",
-  "summary": "Nastavno na prethodna očitovanja, u kojima smo izrazili žaljenje zbog neurednosti dijela bolničkog kruga namijenjenog prikupljanju i privremenom skladištenju pojedinih kategorija otpada, Opća bolnica Zadar obavještava javnost o poduzetim mjerama, rezultatima ponovljenog mikrobiološkog ispitivanja medicinskog otpada te…",
-  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/dep-4.jpg",
-  "source": "Opća bolnica Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
-  "face": null,
-  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/dep-4.jpg"
- },
- {
   "title": "Biogradsko Gradsko vijeće usvojilo proračun za 2027. nakon maratonske sjednice od 42 točke",
   "link": "https://bnm-portal.com/biogradsko-gradsko-vijece-usvojilo-proracun-za-2027-nakon-maratonske-sjednice-od-42-tocke/",
   "date": "2026-12-23T11:54:57+00:00",
@@ -5300,22 +5261,6 @@
    94.6
   ],
   "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.53.17.jpeg"
- },
- {
-  "title": "„Djeca djeci“ – veliko srce malih nogometaša!",
-  "link": "https://www.bolnica-zadar.hr/djeca-djeci-veliko-srce-malih-nogometasa/",
-  "date": "2026-12-23T11:09:23+00:00",
-  "summary": "I ove su godine mali nogometaši pokazali da se najveće pobjede ne ostvaruju samo na nogometnom terenu.",
-  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/darivanje-2-860x483.jpg",
-  "source": "Opća bolnica Zadar",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
-  "face": null,
-  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/darivanje-2-860x483.jpg"
  },
  {
   "title": "Nova regulacija korištenja sjevernog parkirališta ŠC-a Višnjik",
