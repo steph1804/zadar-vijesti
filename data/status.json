@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:31:20.025696+00:00",
+ "updated": "2026-12-28T18:45:57.569730+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -87,10 +87,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -159,7 +161,7 @@
   },
   {
    "name": "Index.hr",
-   "count": 3,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
