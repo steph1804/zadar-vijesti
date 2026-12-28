@@ -47,12 +47,15 @@
 "link": "https://zadarskilist.novilist.hr/crna-kronika/pokusaj-ubojstva-u-zadru-na-badnjak-muskarca-napao-bengalkom-zivot-mu-spasila-pravodobna-intervencija-lijecnika/",
 "source": "Zadarski list",
 "date": "2026-12-28T16:45:43+00:00",
-"summary": "Nakon napada muškarac je pao preko ograde u dvorište i zadobio ozljedu opasnu za život. Osumnjičeni 41-godišnjak završio je u istražnom zatvoru Zbog sumnje da je na Badnjak na području Zadra ručnom bakljom, takozvanom…",
+"summary": "Zbog sumnje da je na Badnjak na području Zadra ručnom bakljom, takozvanom bengalkom, pokušao ubiti muškarca, 41-godišnji hrvatski državljanin završio je u istražnom zatvoru. Županijsko državno odvjetništvo u Zadru nakon…",
 "topics": [
-"Zadar"
+"Zadar",
+"Županija"
 ],
 "also": [
-"Jutarnji list"
+"Index.hr",
+"Antena Zadar",
+"tportal"
 ]
 },
 {
@@ -67,6 +70,18 @@
 "also": [
 "Zadarski list"
 ]
+},
+{
+"title": "Studentski centar – Zadar: Vučić preuzeo ulogu playa, nesportska za Mihailovića",
+"link": "https://ezadar.net.hr/sport/3596559/studentski-centar-zadar-vucic-preuzeo-ulogu-playa-nesportska-za-mihailovica/",
+"source": "eZadar",
+"date": "2026-12-28T16:14:28+00:00",
+"summary": "Zadar na gostovanju kod Studentskog centra u Podgorici igra utakmicu 13. kola ABA lige",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": []
 },
 {
 "title": "Studentski centar – Zadar: Počela utakmica, Modrić iznenadio s prvom petorkom",
@@ -292,7 +307,9 @@
 "Zadar",
 "Sport"
 ],
-"also": []
+"also": [
+"Dalmacija Danas"
+]
 },
 {
 "title": "Zadarski gradonačelnik: \"Predložite mi gdje želite plažu za pse?\"",
@@ -1004,7 +1021,6 @@
 "Županija"
 ],
 "also": [
-"Antena Zadar",
 "Policija Zadar",
 "Zadarski list"
 ]
@@ -1262,6 +1278,18 @@
 "also": []
 },
 {
+"title": "USPJEŠNA PRVA GODINA ZADARSKE ULTIME / Više od 100 članova, sedam državnih medalja i 15 crnih pojaseva, priznanje i trenerici Đani Bajlo!",
+"link": "https://www.znet.hr/2026/12/28/uspjesna-prva-godina-zadarske-ultime-vise-od-100-clanova-sedam-drzavnih-medalja-i-15-crnih-pojaseva-priznanje-i-trenerici-dani-bajlo/",
+"source": "Znet",
+"date": "2026-12-28T08:30:00+00:00",
+"summary": "Više od stotinu članova, 15 nositelja crnog pojasa, sedam državnih medalja i pet kategoriziranih sportaša – impresivan je to rezultat prve godine djelovanja zadarskog Taekwondo kluba Ultima, koji pod stručnim vodstvom…",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": []
+},
+{
 "title": "Ubo poznanika bengalkom u vrat na Badnjak u Zadru. Oglasila se policija",
 "link": "https://www.index.hr/vijesti/clanak/ubo-poznanika-bengalkom-u-vrat-na-badnjak-u-zadru-oglasila-se-policija/2873326.aspx",
 "source": "Index.hr",
@@ -1274,18 +1302,6 @@
 "tportal",
 "N1"
 ]
-},
-{
-"title": "USPJEŠNA PRVA GODINA ZADARSKE ULTIME / Više od 100 članova, sedam državnih medalja i 15 crnih pojaseva, priznanje i trenerici Đani Bajlo!",
-"link": "https://www.znet.hr/2026/12/28/uspjesna-prva-godina-zadarske-ultime-vise-od-100-clanova-sedam-drzavnih-medalja-i-15-crnih-pojaseva-priznanje-i-trenerici-dani-bajlo/",
-"source": "Znet",
-"date": "2026-12-28T08:30:00+00:00",
-"summary": "Više od stotinu članova, 15 nositelja crnog pojasa, sedam državnih medalja i pet kategoriziranih sportaša – impresivan je to rezultat prve godine djelovanja zadarskog Taekwondo kluba Ultima, koji pod stručnim vodstvom…",
-"topics": [
-"Zadar",
-"Sport"
-],
-"also": []
 },
 {
 "title": "Pašman dobiva dom za starije i nemoćne: U Ždrelcu planiran smještaj za 40 korisnika",
