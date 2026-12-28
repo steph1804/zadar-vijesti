@@ -1,24 +1,147 @@
 [
  {
-  "title": "MALI ADVENT, VELIKOG SRCA U Salima za “Zaratiniće” prikupljeno 12 tisuća eura",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/mali-advent-velikog-srca-u-salima-za-zaratinice-prikupljeno-12-tisuca-eura/",
-  "date": "2026-12-28T09:00:41+00:00",
-  "summary": "U Salima na Dugom otoku i ove je godine održana humanitarna adventska akcija koja je okupila oko tristotinjak mještana iz Sali, Žmana, Zaglava i drugih okolnih mjesta. Već četvrtu godinu za redom, u Salima se održava »Mali advent, velikog srca« kojem je cilj humanitarno djelovanje.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-100.jpg",
+  "title": "Ozlijeđen muškarac uslijed nepropisnog aktiviranja pirotehničkog sredstva",
+  "link": "https://zadarska-policija.gov.hr/vijesti/ozlijedjen-muskarac-uslijed-nepropisnog-aktiviranja-pirotehnickog-sredstva/19043",
+  "date": "2026-12-28T09:15:59.471307+00:00",
+  "summary": "Skrećemo pozornost građanima da petarde i rakete nisu dio blagdanskog ozračja te da njihovo neoprezno i nestručno rukovanje može izazvati teške posljedice",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Kod vozača izmjereno 1,37 promila",
+  "link": "https://zadarska-policija.gov.hr/vijesti/kod-vozaca-izmjereno-1-37-promila/19044",
+  "date": "2026-12-28T09:15:59.471307+00:00",
+  "summary": "Zbog vožnje pod utjecajem alkohola vozač je kažnjen sa 660 eura",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/POLICIJA%2030.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 28. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19042/19042",
+  "date": "2026-12-28T09:15:59.471307+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija38.jpg"
+ },
+ {
+  "title": "Kuća uz upola jeftiniji teren, besplatne projekte i priključke: Evo koje pogodnosti Grad Zadar priprema za građane",
+  "link": "https://zadarskilist.novilist.hr/zadarski-prsten/kuca-uz-upola-jeftiniji-teren-besplatne-projekte-i-prikljucke-evo-koje-pogodnosti-grad-zadar-priprema-za-gradane/",
+  "date": "2026-12-28T09:15:49+00:00",
+  "summary": "U nadi da će uspjeti zaustaviti negativne trendove na tržištu nekretnina, iz Grada su nedavno predstavili Program priuštivog stanovanja Grada Zadra za 2027. godinu, kojim se nastavljaju konkretne aktivnosti usmjerene na povećanje dostupnosti priuštivog stanovanja, stvaranje kvalitetnijih životnih uvjeta i dugoročni…",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-28T085144.602.jpg",
   "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   0.0,
+   12.9,
+   7.0,
+   86.4
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-28T085144.602.jpg"
+ },
+ {
+  "title": "Bengalkom pokušao ubiti muškarca na Badnjak: Policija objavila detalje strave u Zadru",
+  "link": "https://net.hr/danas/vijesti/detalji-pokusaja-ubojstva-u-zadru-na-badnjak-bengalkom-napao-muskarca-ab68f48d-029a-11f2-96ed-9600040c8f8e",
+  "date": "2026-12-28T09:14:52+00:00",
+  "summary": "Ozlijeđenom muškarcu liječnička pomoć pružena je u Općoj bolnici Zadar, gdje su mu utvrđene teške tjelesne ozljede",
+  "image": "https://net.hr/media/2026/12/28/1662493/H-e021d406-0931-4eeb-92b2-b3a99cca2fd9-1200.webp",
+  "source": "Net.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://net.hr/",
+  "face": [
+   51.1,
+   77.0,
+   52.2,
+   62.8
+  ],
+  "face_img": "https://net.hr/media/2026/12/28/1662493/H-e021d406-0931-4eeb-92b2-b3a99cca2fd9-1200.webp"
+ },
+ {
+  "title": "Provalio u kuću 79-godišnjaka i ukrao nakit, druga krađa zabilježena na Poluotoku",
+  "link": "https://zadarskilist.novilist.hr/crna-kronika/provalio-u-kucu-79-godisnjaka-i-ukrao-nakit-druga-krada-zabiljezena-na-poluotoku/",
+  "date": "2026-12-28T09:14:37+00:00",
+  "summary": "Proteklog dana na području Policijske uprave zadarske evidentirane su jedna teška krađa i jedna krađa, priopćeno je u ponedjeljak iz Policijske uprave zadarske.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/PUCNJAVA-NA-PAGU-Zbog-pokusaja-ubojstva-19-godisnjaka-u-Novalji-policija-trazi-dvije-mlade-osobe-1032x688-1.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/10/PUCNJAVA-NA-PAGU-Zbog-pokusaja-ubojstva-19-godisnjaka-u-Novalji-policija-trazi-dvije-mlade-osobe-1032x688-1.jpg"
+ },
+ {
+  "title": "Oglasila se zadarska Kino Zona: iza sebe imaju gotovo tisuću projekcija, a još uvijek nemaju vlastiti prostor!",
+  "link": "https://ezadar.net.hr/info/3596481/oglasila-se-zadarska-kino-zona-iza-sebe-imaju-gotovo-tisucu-projekcija-a-jos-uvijek-nemaju-vlastiti-prostor/",
+  "date": "2026-12-28T09:14:31+00:00",
+  "summary": "Vijest o trajnom zakupu prostora nekadašnjeg kina Pobjeda i pokretanje peticije za njegovu zaštitu kao kulturnog dobra te povratak kinoprikazivačke djelatnosti ponovno su otvorili pitanje koje Zadar godinama nije riješio",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/kino-zona-2-4091816001d2d6d7ae58c280-1052x696-3ca8db6fdb2fbd4281cfcc40.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   37.0,
+   49.5,
+   8.1,
+   93.7
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/kino-zona-2-4091816001d2d6d7ae58c280-1052x696-3ca8db6fdb2fbd4281cfcc40.jpg"
+ },
+ {
+  "title": "Obje bibinjske ekipe uvjerljivim pobjedama izborile prolaz u drugo kolo",
+  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/obje-bibinjske-ekipe-uvjerljivim-pobjedama-izborile-prolaz-u-drugo-kolo-1597828",
+  "date": "2026-12-28T09:13:34+00:00",
+  "summary": "Drugi dan “Wintera” obilježile su uvjerljive pobjede ekipa iz Bibinja, uz ukupnu gol-razliku 19:2, protiv protivnika skromnije kvalitete. Osim Bibinjaca, u drugom kolu po prvi će put dvije ekipe imati i otok Pag; nakon Kolana i ekipa Paga čiste je mreže prošla u daljnje natjecanje. Dvije ekipe u nat...",
+  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/28611168.jpg",
+  "source": "Slobodna Dalmacija/Zadar",
   "topics": [
    "Zadar",
    "Županija",
    "Otoci"
   ],
-  "source_url": "https://zadarskilist.novilist.hr/",
+  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
   "face": [
-   34.9,
-   48.8,
-   20.5,
-   95.4
+   1.6,
+   39.9,
+   31.7,
+   97.9
   ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-100.jpg"
+  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/28/28611168.jpg"
+ },
+ {
+  "title": "ZADAR GOSTUJE U PODGORICI Mark Ogden: “Želimo pobjedom razveseliti navijače”",
+  "link": "https://sport023.hr/2026/12/28/sc-derby-kk-zadar-najava/",
+  "date": "2026-12-28T09:13:31+00:00",
+  "summary": "Košarkaši Zadra nikada do sada nisu pobijedili na gostovanju kod Studentskog centra. Nakon pet poraza, novu priliku imaju večeras, kada... Objava ZADAR GOSTUJE U PODGORICI Mark Ogden: “Želimo pobjedom razveseliti navijače” pojavila se prvi puta na Sport023.",
+  "image": null,
+  "source": "Sport023",
+  "source_topic": "Sport",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://sport023.hr/"
  },
  {
   "title": "Kino Pobjeda postaje hotel dok jedini nezavisni kinoprikazivač u gradu nema stalni prostor",
@@ -47,6 +170,47 @@
   "source_url": "https://ezadar.net.hr/",
   "face": null,
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/img_1951-cdbf580e1dedc9405a2fb147.jpeg"
+ },
+ {
+  "title": "MALI ADVENT, VELIKOG SRCA U Salima za “Zaratiniće” prikupljeno 12 tisuća eura",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/mali-advent-velikog-srca-u-salima-za-zaratinice-prikupljeno-12-tisuca-eura/",
+  "date": "2026-12-28T08:59:41+00:00",
+  "summary": "U Salima na Dugom otoku i ove je godine održana humanitarna adventska akcija koja je okupila oko tristotinjak mještana iz Sali, Žmana, Zaglava i drugih okolnih mjesta. Već četvrtu godinu za redom, u Salima se održava »Mali advent, velikog srca« kojem je cilj humanitarno djelovanje.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-100.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar",
+   "Županija",
+   "Otoci"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   34.9,
+   48.8,
+   20.5,
+   95.4
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-100.jpg"
+ },
+ {
+  "title": "Pakoštane ponovno u znaku dječjeg biciklizma: 28.12. stiže božićna MTB utrka!",
+  "link": "https://bnm-portal.com/pakostane-ponovno-u-znaku-djecjeg-biciklizma-28-12-stize-bozicna-mtb-utrka/",
+  "date": "2026-12-28T08:46:37+00:00",
+  "summary": "Blagdansko vrijeme u Pakoštanima i ove će godine biti obogaćeno sportom, druženjem i dječjim osmijesima. Božićna dječja MTB utrka vraća se na radost najmlađih ljubitelja biciklizma, a organizatori iz BBK Pakoštane pripremaju još jedno sportsko druženje koje će održati sutra 28.12.2026 u Pakoštanima.",
+  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/892998920_1572346001363549_676351390951839596_n.jpg",
+  "source": "BNM portal",
+  "topics": [
+   "Županija",
+   "Sport"
+  ],
+  "source_url": "https://bnm-portal.com/",
+  "face": [
+   10.6,
+   52.5,
+   11.9,
+   90.9
+  ],
+  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/892998920_1572346001363549_676351390951839596_n.jpg"
  },
  {
   "title": "Zadarska županija poziva na blagdane bez pirotehnike: Najljepši dar životinjama blagdani su bez straha i patnje",
@@ -87,7 +251,7 @@
   "link": "https://www.jutarnji.hr/promo/u-zadru-se-za-novu-godinu-bira-izmedu-dancea-devedesetih-i-psihomodo-pop-a-slavlje-pocinje-vec-ujutro-15778489",
   "date": "2026-12-28T08:42:21+00:00",
   "summary": "Pamtite li još koreografiju na hitove devedesetih? Ako ne, imate vremena prisjetiti je se do 31. prosinca. A ako je vaš novogodišnji plan više rockerski, Zadar i za to ima pozornicu.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163307_1280.jpg?1798448409",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163307_1280.jpg?1798448975",
   "source": "Jutarnji list",
   "topics": [
    "Zadar",
@@ -95,7 +259,7 @@
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163307_1280.jpg?1798448409"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/21/f_40163307_1280.jpg?1798448975"
  },
  {
   "title": "Obavljen očevid teške prometne nesreće kod Ražanca, evo što je policija utvrdila",
@@ -1105,7 +1269,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/moraca-je-zadarska-crna-macka-15778339",
   "date": "2026-12-27T12:27:40+00:00",
   "summary": "Košarkaši Zadra u 13. kolu ABA lige, ujedno i posljednjem kolu u 2026. godini, idu na uvijek neugodno gostovanje u Podgoricu. Iako s druge strane nije Budućnost, već Studentski centar, Zadar u Morači uvijek ima velikih problema... Utakmica je na rasporedu u ponedjeljak s početkom u 18 sati.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798448488",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798449207",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1119,7 +1283,7 @@
    27.3,
    97.3
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798448488"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/27/f_40162383_1280.jpg?1798449207"
  },
  {
   "title": "DEMOGRAFSKI FENOMEN NA ZADARSKOM OTOKU Svaki peti stanovnik ovog mjesta mlađi je od 16 godina, a stižu još četiri bebe",
@@ -5010,179 +5174,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/pxl_101226_164044622-a198cca90a3c7d7dca678447-1052x696-5cf097485a977ac7722fe5f0.jpg"
  },
  {
-  "title": "SVEČANO U PETRČANIMA Zadarski HDZ obilježio 37 godina djelovanja uz poruke o kontinuitetu i razvoju",
-  "link": "https://www.antenazadar.hr/clanak/2026/12/svecano-u-petrcanima-zadarski-hdz-obiljezio-37-godina-djelovanja-uz-poruke-o-kontinuitetu-i-razvoju/",
-  "date": "2026-12-24T14:00:55+00:00",
-  "summary": "Zadarski HDZ obilježio je 37. obljetnicu osnutka u kongresnoj dvorani hotela Pinija u Petrčanima. Svečanost je okupila brojne članove i simpatizere stranke, saborske zastupnike, državne tajnike, gradonačelnike i općinske načelnike, koalicijske partnere te goste iz susjednih županija.",
-  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/cd0ab3a5dd532d20b3c7c377d08955b9.jpg",
-  "source": "Antena Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.antenazadar.hr/",
-  "face": [
-   28.9,
-   46.0,
-   0.0,
-   70.1
-  ],
-  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/cd0ab3a5dd532d20b3c7c377d08955b9.jpg"
- },
- {
-  "title": "[FOTO] Badnje jutro na Viru u znaku tradicije: Upaljen badnjak, okupljeni uživali u bakalaru i blagdanskim delicijama",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/foto-badnje-jutro-na-viru-u-znaku-tradicije-upaljen-badnjak-okupljeni-uzivali-u-bakalaru-i-blagdanskim-delicijama/",
-  "date": "2026-12-24T13:45:43+00:00",
-  "summary": "U znaku starih božićnih običaja, zajedništva i dobre spize proteklo je današnje sunčano badnje jutro na otoku Viru, gdje je tradicionalnim paljenjem badnjaka obilježen dan uoči najradosnijeg kršćanskog blagdana.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_004-1-1.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   10.1,
-   17.1,
-   31.7,
-   34.2
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/IMG_004-1-1.jpg"
- },
- {
-  "title": "Milanović uputio božićnu čestitku: ‘Probleme nam nisu stvorili drugi, već domaća pohlepa, neodgovornost i nebriga’",
-  "link": "https://zadarskilist.novilist.hr/novosti/hrvatska/milanovic-uputio-bozicnu-cestitku-hrvatska-ima-i-domacih-problema-koje-su-stvorile-pohlepa-neodgovornost-i-nebriga/",
-  "date": "2026-12-24T13:15:05+00:00",
-  "summary": "Predsjednik Republike Zoran Milanović uputio je božićnu čestitku. “Drage sugrađanke i sugrađani u Domovini, drage Hrvatice i Hrvati diljem svijeta, a posebno vi u Bosni i Hercegovini, Sretan vam Božić!",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/zoran-milanovic-bozicna-cestitka-717x457-1.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   5.1,
-   39.5,
-   29.6,
-   42.4
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/zoran-milanovic-bozicna-cestitka-717x457-1.jpg"
- },
- {
-  "title": "FOTOGALERIJA: Od jutarnje „kave” do kasnog ručka, još jedan nezaboravan Badnjak u Zadru",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/fotogalerija-od-jutarnje-kave-do-kasnog-rucka-jos-jedan-nezaboravan-badnjak-u-zadru-1597352",
-  "date": "2026-12-24T13:10:00+00:00",
-  "summary": "“Ništa nova, ništa nova”, stihovi su iz istoimene pjesme Olivera Dragojevića kojima smo se poslužili da u najkraćim mogućim crtama dočaramo još jedno badnje jutro u Zadru. I stvarno, “ništa nova”. Legendarni, tradicionalni zadarski Badnjak i ove je godine na Poluotoku okupio sve generacije Zadrana,...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/33062524.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/24/33062524.jpg"
- },
- {
-  "title": "Na Viru upalili Badnjak i guštali u bakalaru i slasticama",
-  "link": "https://ezadar.net.hr/info/3596091/na-viru-upalili-badnjak-i-gustali-u-bakalaru-i-slasticama/",
-  "date": "2026-12-24T12:55:00+00:00",
-  "summary": "Jutros oko 10 sati načelnik Općine Vir Marino Radović upalio je badnjak zaželjevši predstavnicima Općine Vir i općinske uprave, djelatnicima općinskih poduzeća i ustanova te svim građanima virske općine sretan",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/img_000-fcee42119187186608215112-1052x696-a9247148fa71c8a73bdc33bb.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   20.3,
-   33.3,
-   63.3,
-   84.3
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/img_000-fcee42119187186608215112-1052x696-a9247148fa71c8a73bdc33bb.jpg"
- },
- {
-  "title": "Krađe u Zadru; Na Poluotoku ukraden električni romobil, a na Višnjiku bicikl",
-  "link": "https://023.hr/2026/12/krade-u-zadru-na-poluotoku-ukraden-elektricni-romobil-a-na-visnjiku-bicikl/",
-  "date": "2026-12-24T12:47:50+00:00",
-  "summary": "U srijedu je u Zadru na predjelu Poluotoka nepoznati počinitelj otuđio električni romobil 57-godišnjeg vlasnika, vrijednosti nekoliko stotina eura. Osim toga, na gradskom predjelu Višnjik nepoznati je počinitelj otuđio bicikl 45-godišnje vlasnice te joj pričinio materijalnu štetu od nekoliko stotina eura.",
-  "image": "https://023.hr/wp-content/uploads/2024/04/2024-04-26_10-30-31_680722-jpg.webp",
-  "source": "023 portal",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2024/04/2024-04-26_10-30-31_680722-jpg.webp"
- },
- {
-  "title": "Zadarski HDZ obilježio 37. obljetnicu, Kalmeta poslao poruku nakon razlaza s DP-om: ‘Domoljublje nije ničiji monopol’",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/zadarski-hdz-obiljezio-37-obljetnicu-kalmeta-poslao-poruku-nakon-razlaza-s-dp-om-domoljublje-nije-niciji-monopol/",
-  "date": "2026-12-24T12:45:35+00:00",
-  "summary": "Zadarski HDZ obilježio je 37. obljetnicu osnutka u kongresnoj dvorani hotela Pinija u Petrčanima. Svečanost je okupila brojne članove i simpatizere stranke, saborske zastupnike, državne tajnike, gradonačelnike i općinske načelnike, koalicijske partnere te goste iz susjednih županija.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/372e742c3cce021393e9cbb114b7fb50-e1798114867599.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   21.7,
-   56.9,
-   42.5,
-   54.6
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/372e742c3cce021393e9cbb114b7fb50-e1798114867599.jpg"
- },
- {
-  "title": "Tradicija na Viru; Upaljen badnjak uz čestitke načelnika Marina Radovića i blagdanski domjenak",
-  "link": "https://023.hr/2026/12/tradicija-na-viru-upaljen-badnjak-uz-cestitke-nacelnika-marina-radovica-i-blagdanski-domjenak/",
-  "date": "2026-12-24T12:35:04+00:00",
-  "summary": "Jutros oko 10 sati načelnik Općine Vir Marino Radović upalio je badnjak zaželjevši predstavnicima Općine Vir i općinske uprave, djelatnicima općinskih poduzeća i ustanova te svim građanima virske općine sretan i blagoslovljen Božić i uspješnu novu 2027. godinu.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261224132301_171010-scaled.avif",
-  "source": "023 portal",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261224132301_171010-scaled.avif"
- },
- {
-  "title": "SVEUČILIŠTE / Besplatne pripreme za državnu maturu iz hrvatskog jezika, matematike i psihologije",
-  "link": "https://www.znet.hr/2026/12/24/sveuciliste-besplatne-pripreme-za-drzavnu-maturu-iz-hrvatskog-jezika-matematike-i-psihologije/",
-  "date": "2026-12-24T12:22:00+00:00",
-  "summary": "Sveučilište u Zadru organizira besplatne pripreme za državnu maturu u veljači i ožujku 2027. godine. Sveučilišni nastavnici održat će pripreme za hrvatski jezik i matematiku (A i B razina), dok Udruga studenata psihologije Kasper organizira pripreme za maturu iz psihologije.",
-  "image": "https://www.znet.hr/wp-content/uploads/2026/05/sveuciliste-dron-11-600-600-p-C-80.jpg",
-  "source": "Znet",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.znet.hr/",
-  "face": null,
-  "face_img": "https://www.znet.hr/wp-content/uploads/2026/05/sveuciliste-dron-11-600-600-p-C-80.jpg"
- },
- {
-  "title": "Benkovac iz drugog pokušaja dobio proračun težak 13,1 milijun eura, izabran i novi predsjednik Gradskog vijeća",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/benkovac-iz-drugog-pokusaja-dobio-proracun-tezak-131-milijun-eura-izabran-i-novi-predsjednik-gradskog-vijeca/",
-  "date": "2026-12-24T12:15:13+00:00",
-  "summary": "Gradsko vijeće Benkovca sinoć je iz drugog pokušaja usvojilo proračun tog grada za 2027. godinu u iznosu od 13.108.152 eura.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11520511-792x495-1.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   36.4,
-   50.4,
-   30.6,
-   92.0
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/11520511-792x495-1.jpg"
- },
- {
   "title": "Čestit Božić i sretna Nova 2027. godina!",
   "link": "https://liburnija-zadar.hr/cestit-bozic-i-sretna-nova-2027-godina/",
   "date": "2026-12-24T10:55:37+00:00",
@@ -5291,26 +5282,6 @@
   "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36690/IMG_1648.jpeg"
  },
  {
-  "title": "Biogradsko Gradsko vijeće usvojilo proračun za 2027. nakon maratonske sjednice od 42 točke",
-  "link": "https://bnm-portal.com/biogradsko-gradsko-vijece-usvojilo-proracun-za-2027-nakon-maratonske-sjednice-od-42-tocke/",
-  "date": "2026-12-23T11:54:57+00:00",
-  "summary": "Gradsko vijeće Biograda na Moru održalo je 22. prosinca posljednju sjednicu u 2026. godini. Vijećnici su na dnevnom redu s 42 točke usvojili proračun za 2027. i rebalans tekućeg proračuna. Prema riječima sudionika, to je najduža sjednica u ovom sazivu.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.53.17.jpeg",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": [
-   43.8,
-   56.1,
-   24.0,
-   94.6
-  ],
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-23-at-12.53.17.jpeg"
- },
- {
   "title": "Nova regulacija korištenja sjevernog parkirališta ŠC-a Višnjik",
   "link": "https://visnjik.hr/novosti/nova-regulacija-koristenja-sjevernog-parkiralista-sc-a-visnjik-23-12-2026/",
   "date": "2026-12-23T10:49:08+00:00",
@@ -5344,36 +5315,6 @@
    91.6
   ],
   "face_img": "https://www.grad-zadar.hr/data/images/image/grad550x325/36679/SIZ_2723%255B2%255D.jpg"
- },
- {
-  "title": "Pregled Božićnih događanja u Sv. Filipu i Jakovu",
-  "link": "https://bnm-portal.com/pregled-bozicnih-dogadanja-u-sv-filipu-i-jakovu/",
-  "date": "2026-12-23T10:29:41+00:00",
-  "summary": "Blagdansko vrijeme i ove godine donosi bogat program božićnih događanja na području Općine Sveti Filip i Jakov. Od dječjih radionica i božićnih koncerata do blagdanskih druženja i humanitarnog sportskog događaja, prosinac će biti ispunjen pjesmom, zajedništvom, tradicijom i solidarnošću.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/BOZICNI-PROGRAM.jpg",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": null,
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/BOZICNI-PROGRAM.jpg"
- },
- {
-  "title": "Reciklažno dvorište Zeleni otok u Pašmanu tijekom blagdana radi prema izmijenjenom rasporedu",
-  "link": "https://bnm-portal.com/reciklazno-dvoriste-zeleni-otok-u-pasmanu-tijekom-blagdana-radi-prema-izmijenjenom-rasporedu/",
-  "date": "2026-12-23T08:56:24+00:00",
-  "summary": "Reciklažno dvorište Zeleni otok u Barotulu tijekom božićnih i novogodišnjih blagdana radit će prema izmijenjenom rasporedu, obavijestila je Općina Pašman. Dvorište će biti otvoreno u srijedu, 23. prosinca, te u srijedu, 30. prosinca, od 7 do 12 sati.",
-  "image": "https://bnm-portal.com/wp-content/uploads/2026/12/981390649_1520398689970903_295552248720955720_n.jpg",
-  "source": "BNM portal",
-  "topics": [
-   "Zadar",
-   "Otoci"
-  ],
-  "source_url": "https://bnm-portal.com/",
-  "face": null,
-  "face_img": "https://bnm-portal.com/wp-content/uploads/2026/12/981390649_1520398689970903_295552248720955720_n.jpg"
  },
  {
   "title": "Obavijest o izmjenama u prometovanju prigradskih autobusnih linija tijekom blagdana",
