@@ -56,10 +56,12 @@ Advent u Zadru počeo je 24. studenoga i traje do **2. siječnja 2027.** Organiz
 
 Silvestrovo u Zadru počinje već ujutro:
 
-- **11 sati:** dječji doček na Trgu Petra Zoranića
-- **u podne:** DJ program na Tržnici
-- **navečer na Trgu Petra Zoranića:** Nina Badrić i BIG CroDance Party, uz Grupu ET, Simpliciju, Ilana Kabilja, Alku Vuicu i Sennu M
-- **navečer na Tržnici:** Zaratino i Psihomodo pop
+- **11 – 13 sati:** dječji doček na Tržnici
+- **11 – 13 sati:** DJ Ivan Mastermix na Trgu Petra Zoranića
+- **od 21 sat na Trgu Petra Zoranića:** Nina Badrić i BIG CroDance Party, uz Grupu ET, Simpliciju, Ilana Kabilja, Alku Vuicu i Sennu M
+- **od 21 sat na Tržnici:** Zaratino i Psihomodo pop
+
+Sve satnice i savjeti: [Doček Nove godine u Zadru 2027.](/clanak/docek-nove-godine-u-zadru-2027/)
 
 ## Novogodišnji dani
 
