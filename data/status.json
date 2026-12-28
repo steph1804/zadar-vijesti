@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:46:15.758377+00:00",
+ "updated": "2026-12-28T15:01:36.757094+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 6,
+   "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
@@ -87,16 +87,14 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
-   "count": 11,
+   "count": 12,
    "ok": true,
    "feed": null,
    "errors": []
@@ -196,8 +194,8 @@
   },
   {
    "name": "Net.hr",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -252,10 +250,13 @@
   },
   {
    "name": "Poslovni dnevnik",
-   "count": 19,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.poslovni.hr/feed: HTTP Error 500: Internal Server Error",
+    "https://www.poslovni.hr/?s=zadar&feed=rss2: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "Sportklub",
