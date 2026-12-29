@@ -396,8 +396,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-29T07:48:22.240854+00:00",
+  "fetched": "2026-12-29T08:46:41.408013+00:00",
   "items": [
+   {
+    "id": "KsVXgJI4CN0",
+    "title": "Rekordan broj sudionika na Božićnoj utrci u Zadru! 'Staza ne može biti ljepša' | RTL Danas",
+    "channel": "RTL",
+    "date": "2026-12-27T20:30:40+00:00",
+    "link": "https://www.youtube.com/watch?v=KsVXgJI4CN0",
+    "image": "https://i.ytimg.com/vi/KsVXgJI4CN0/mqdefault.jpg"
+   },
    {
     "id": "zBuZ6kDUbVI",
     "title": "KRONIKE ZADARSKE ŽUPANIJE 103 - 27.12.2026.",
@@ -509,14 +517,6 @@
     "date": "2026-12-18T10:45:09+00:00",
     "link": "https://www.youtube.com/watch?v=24XHqIcly0M",
     "image": "https://i.ytimg.com/vi/24XHqIcly0M/mqdefault.jpg"
-   },
-   {
-    "id": "3jwjVQ60fyQ",
-    "title": "Ovaj hrvatski grad povećava porez na nekretnine!  | RTL Direkt",
-    "channel": "RTL",
-    "date": "2026-12-15T14:30:23+00:00",
-    "link": "https://www.youtube.com/watch?v=3jwjVQ60fyQ",
-    "image": "https://i.ytimg.com/vi/3jwjVQ60fyQ/mqdefault.jpg"
    }
   ]
  }
