@@ -40,8 +40,12 @@ Prema prognozama od 28. prosinca, Stara godina bit će oblačna i topla, od 12 d
 
 Do objave ovog članka nismo našli službenu najavu gradskog vatrometa. Ako se to promijeni, dopunit ćemo članak.
 
-## Kako do Poluotoka
+## Kako do Poluotoka i natrag
 
+- **Noćni autobusi s dočeka:** u novogodišnjoj noći s Poluotoka voze tri linije, sve u 00:30, 01:30, 02:30, 03:30 i 04:30. Prema Zadarskom listu, prijevoz je besplatan.
+- **Linija 12:** Kolodvor, Dračevac, Crvene kuće, Crno
+- **Linija 13:** Bili brig, Bokanjac
+- **Linija 14:** Petrići, Diklo, Puntamika
 - **Prigradski autobusi:** Liburnija je dio polazaka ukinula do 5. siječnja. Provjerite vozni red na [liburnija-zadar.hr](https://liburnija-zadar.hr) i unaprijed riješite povratak.
 - **Trajekt za Preko:** do 31. prosinca vrijede izmjene kasnovečernjih polazaka. Točna vremena provjerite kod Jadrolinije.
 
