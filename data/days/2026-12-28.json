@@ -870,13 +870,11 @@
 "date": "2026-12-28T12:19:15+00:00",
 "summary": "Blagdansko vrijeme u Pakoštanima i ove će godine biti obogaćeno sportom, druženjem i dječjim osmijesima. Božićna dječja MTB utrka vraća se na radost najmlađih ljubitelja biciklizma, a organizatori iz BBK Pakoštane…",
 "topics": [
-"Zadar",
 "Županija",
 "Sport"
 ],
 "also": [
-"BNM portal",
-"Zadarski list"
+"BNM portal"
 ]
 },
 {
@@ -1099,15 +1097,6 @@
 "also": []
 },
 {
-"title": "Kod vozača izmjereno 1,37 promila",
-"link": "https://zadarska-policija.gov.hr/vijesti/kod-vozaca-izmjereno-1-37-promila/19044",
-"source": "Policija Zadar",
-"date": "2026-12-28T11:00:00+00:00",
-"summary": "Zbog vožnje pod utjecajem alkohola vozač je kažnjen sa 660 eura",
-"topics": [],
-"also": []
-},
-{
 "title": "Sažetak dnevnih događanja PU zadarske, 28. 12.",
 "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19042/19042",
 "source": "Policija Zadar",
@@ -1116,6 +1105,15 @@
 "topics": [
 "Zadar"
 ],
+"also": []
+},
+{
+"title": "Kod vozača izmjereno 1,37 promila",
+"link": "https://zadarska-policija.gov.hr/vijesti/kod-vozaca-izmjereno-1-37-promila/19044",
+"source": "Policija Zadar",
+"date": "2026-12-28T11:00:00+00:00",
+"summary": "Zbog vožnje pod utjecajem alkohola vozač je kažnjen sa 660 eura",
+"topics": [],
 "also": []
 },
 {
@@ -1550,9 +1548,7 @@
 "Zadar",
 "Sport"
 ],
-"also": [
-"eZadar"
-]
+"also": []
 },
 {
 "title": "Kino Pobjeda postaje hotel dok jedini nezavisni kinoprikazivač u gradu nema stalni prostor",

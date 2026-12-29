@@ -7,7 +7,33 @@
    "summary": "U pomorskom prometu nema poteškoća, svi Jadrolinijini brodovi plove prema redu plovidbe."
   }
  ],
- "buses": null,
+ "buses": [
+  {
+   "title": "Obavijest o promjeni cijena prijevoza u gradskom, prigradskom i otočnom prometu",
+   "link": "https://liburnija-zadar.hr/obavijest-o-promjeni-cijena-prijevoza-u-gradskom-prigradskom-i-otocnom-prometu/",
+   "date": "2026-12-29T07:35:18+00:00"
+  },
+  {
+   "title": "Obavijest o prometovanju noćnih autobusnih linija u novogodišnjoj noći",
+   "link": "https://liburnija-zadar.hr/obavijest-o-prometovanju-nocnih-autobusnih-linija-u-novogodisnjoj-noci/",
+   "date": "2026-12-29T06:38:13+00:00"
+  },
+  {
+   "title": "Čestit Božić i sretna Nova 2027. godina!",
+   "link": "https://liburnija-zadar.hr/cestit-bozic-i-sretna-nova-2027-godina/",
+   "date": "2026-12-24T10:55:37+00:00"
+  },
+  {
+   "title": "Obavijest o izmjenama u prometovanju prigradskih autobusnih linija tijekom blagdana",
+   "link": "https://liburnija-zadar.hr/obavijest-o-izmjenama-u-prometovanju-prigradskih-autobusnih-linija-tijekom-blagdana/",
+   "date": "2026-12-23T06:59:05+00:00"
+  },
+  {
+   "title": "Obavijest za Kožino",
+   "link": "https://liburnija-zadar.hr/obavijest-za-kozino/",
+   "date": "2026-12-09T07:16:12+00:00"
+  }
+ ],
  "flights": [
   {
    "dir": "dolazak",
@@ -370,7 +396,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-29T14:47:18.088874+00:00",
+  "fetched": "2026-12-29T15:47:20.876491+00:00",
   "items": [
    {
     "id": "KsVXgJI4CN0",
