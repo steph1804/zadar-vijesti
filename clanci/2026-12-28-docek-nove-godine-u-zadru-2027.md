@@ -55,10 +55,11 @@ Na Staru godinu u **18 sati** u katedrali sv. Stošije misu zahvalnicu predvodi 
 
 ## Ako ste u Pagu
 
-Pag dječji doček ima u 11 sati na gradskom trgu. Navečer na trgu od 21 sat svira 023 bend, a od 22:30 nastupa Minea.
+Oba su dočeka u II. Magazinu. Dječji program počinje u 11 sati, a odbrojavanje je u podne. Navečer od 21 sat svira 023 bend, a od 22:30 nastupa Minea.
 
 ## Prva dva dana siječnja
 
+- **1. siječnja:** novogodišnji skok u more kod Morskih orgulja, točno u podne. Prijave su online, a prvih 70 prijavljenih dobiva poklon ([eZadar](https://ezadar.net.hr/lifestyle/3596591/zadrani-ce-na-novu-godinu-tocno-u-podne-skakati-u-more-s-morskih-orgulja/))
 - **1. siječnja:** 023 band, Tržnica, 20:30 – 22:30
 - **2. siječnja:** Detour, Tržnica, 20:30 – 22:30
 - **2. siječnja:** Letu Štuke, Trg Petra Zoranića, 21:00 – 23:00
