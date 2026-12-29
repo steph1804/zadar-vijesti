@@ -457,17 +457,6 @@
 "also": []
 },
 {
-"title": "Privlaka: Informacija o događaju",
-"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
-"source": "Policija Zadar",
-"date": "2026-12-29T15:46:00.724741+00:00",
-"summary": "Policijski službenici na mjestu događaja provode očevid",
-"topics": [
-"Županija"
-],
-"also": []
-},
-{
 "title": "Mladić (19) ozlijeđen pirotehnikom u Privlaci, hitno prevezen u zadarsku bolnicu",
 "link": "https://zadarskilist.novilist.hr/crna-kronika/mladic-19-ozlijeden-pirotehnikom-u-privlaci-hitno-prevezen-u-zadarsku-bolnicu/",
 "source": "Zadarski list",
@@ -666,17 +655,6 @@
 "Antena Zadar",
 "eZadar"
 ]
-},
-{
-"title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
-"link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
-"source": "Policija Zadar",
-"date": "2026-12-29T14:16:00.407814+00:00",
-"summary": "Zbog utvrđenih prometnih prekršaja 43-godišnji vozač je doveden na Prekršajni odjel Općinskog suda u Zadru",
-"topics": [
-"Zadar"
-],
-"also": []
 },
 {
 "title": "Boris Tišma još traži svoje mjesto u Španjolskoj, muči ga isti problem kao u Zadru",
@@ -1123,6 +1101,28 @@
 "also": []
 },
 {
+"title": "Privlaka: Informacija o događaju",
+"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
+"source": "Policija Zadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "Policijski službenici na mjestu događaja provode očevid",
+"topics": [
+"Županija"
+],
+"also": []
+},
+{
+"title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
+"link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
+"source": "Policija Zadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "Zbog utvrđenih prometnih prekršaja 43-godišnji vozač je doveden na Prekršajni odjel Općinskog suda u Zadru",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
 "title": "OŠ Voštarnica ugovorila prijevoz učenika iz cijele županije",
 "link": "https://ezadar.net.hr/info/3595301/os-vostarnica-ugovorila-prijevoz-ucenika-iz-cijele-zupanije/",
 "source": "eZadar",
@@ -1131,6 +1131,28 @@
 "topics": [
 "Zadar",
 "Županija"
+],
+"also": []
+},
+{
+"title": "Osumnjičen za tešku tjelesnu ozljedu",
+"link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-tesku-tjelesnu-ozljedu-19047/19047",
+"source": "Policija Zadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "Kaznena prijava podnesena je nadležnom državnom odvjetništvu u Zadru",
+"topics": [
+"Zadar"
+],
+"also": []
+},
+{
+"title": "Sažetak dnevnih događanja PU zadarske, 29. 12.",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19046/19046",
+"source": "Policija Zadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "",
+"topics": [
+"Zadar"
 ],
 "also": []
 },
@@ -1508,28 +1530,6 @@
 "023 portal",
 "Liburnija Zadar"
 ]
-},
-{
-"title": "Osumnjičen za tešku tjelesnu ozljedu",
-"link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-tesku-tjelesnu-ozljedu-19047/19047",
-"source": "Policija Zadar",
-"date": "2026-12-29T08:46:20.031091+00:00",
-"summary": "Kaznena prijava podnesena je nadležnom državnom odvjetništvu u Zadru",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
-"title": "Sažetak dnevnih događanja PU zadarske, 29. 12.",
-"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19046/19046",
-"source": "Policija Zadar",
-"date": "2026-12-29T08:46:20.031091+00:00",
-"summary": "",
-"topics": [
-"Zadar"
-],
-"also": []
 },
 {
 "title": "Fizički sukob na zadarskoj Brodarici; 59-godišnjak teško ozlijedio 34-godišnjaka, slijedi mu kaznena prijava",

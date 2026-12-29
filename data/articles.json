@@ -580,7 +580,7 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/pripuzova-firma-se-izvukla-iz-otpuznice-pa-okrivila-poslovnog-partnera-evo-kakav-dogovor-su-sklopili-su-uskok-om-15778948",
   "date": "2026-12-29T15:48:18+00:00",
   "summary": "C.I.O.S. Grupa poduzetnika Petra Pripuza je dan nakon što je USKOK podigao optužnicu u velikoj aferi s ilegalnim odlaganjem otpada poslala priopćenje vezano uz sanaciju ilegalnog odlagališta otpada u Benkovcu. Podignuta optužnica protiv 19 osoba i šest tvrtki, tu su Šincekovi, ali znakovito je koga...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/29/f_31689849_1280.jpg?1798584187",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/29/f_31689849_1280.jpg?1798584368",
   "source": "Jutarnji list",
   "topics": [
    "Županija"
@@ -592,21 +592,7 @@
    47.8,
    63.4
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/29/f_31689849_1280.jpg?1798584187"
- },
- {
-  "title": "Privlaka: Informacija o događaju",
-  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
-  "date": "2026-12-29T15:46:00.724741+00:00",
-  "summary": "Policijski službenici na mjestu događaja provode očevid",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/29/f_31689849_1280.jpg?1798584368"
  },
  {
   "title": "Mladić (19) ozlijeđen pirotehnikom u Privlaci, hitno prevezen u zadarsku bolnicu",
@@ -857,20 +843,6 @@
    90.9
   ],
   "face_img": "https://www.zadarskanadbiskupija.hr/wp-content/uploads/2026/12/DSC_0330-1-800x534.jpg"
- },
- {
-  "title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
-  "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
-  "date": "2026-12-29T14:16:00.407814+00:00",
-  "summary": "Zbog utvrđenih prometnih prekršaja 43-godišnji vozač je doveden na Prekršajni odjel Općinskog suda u Zadru",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA%206.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA%206.jpg"
  },
  {
   "title": "Boris Tišma još traži svoje mjesto u Španjolskoj, muči ga isti problem kao u Zadru",
@@ -1496,6 +1468,34 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2024/11/10170638.jpg"
  },
  {
+  "title": "Privlaka: Informacija o događaju",
+  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
+  "date": "2026-12-29T11:00:00+00:00",
+  "summary": "Policijski službenici na mjestu događaja provode očevid",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
+  "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
+  "date": "2026-12-29T11:00:00+00:00",
+  "summary": "Zbog utvrđenih prometnih prekršaja 43-godišnji vozač je doveden na Prekršajni odjel Općinskog suda u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA%206.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/POLICIJA%206.jpg"
+ },
+ {
   "title": "OŠ Voštarnica ugovorila prijevoz učenika iz cijele županije",
   "link": "https://ezadar.net.hr/info/3595301/os-vostarnica-ugovorila-prijevoz-ucenika-iz-cijele-zupanije/",
   "date": "2026-12-29T11:00:00+00:00",
@@ -1514,6 +1514,34 @@
    62.1
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bozicni-stand-1-980x735-2fe7c11103612319a972bebf-980x696-95346632244220bf7b267112.jpg"
+ },
+ {
+  "title": "Osumnjičen za tešku tjelesnu ozljedu",
+  "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-tesku-tjelesnu-ozljedu-19047/19047",
+  "date": "2026-12-29T11:00:00+00:00",
+  "summary": "Kaznena prijava podnesena je nadležnom državnom odvjetništvu u Zadru",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis2.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis2.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 29. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19046/19046",
+  "date": "2026-12-29T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg"
  },
  {
   "title": "Što se događalo na krvavi Badnjak na Boriku? Tužiteljstvo otkrilo: poznanika udarao bengalkom, pao je preko ograde...",
@@ -1997,34 +2025,6 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/08/9694211.jpg"
- },
- {
-  "title": "Osumnjičen za tešku tjelesnu ozljedu",
-  "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-tesku-tjelesnu-ozljedu-19047/19047",
-  "date": "2026-12-29T08:46:20.031091+00:00",
-  "summary": "Kaznena prijava podnesena je nadležnom državnom odvjetništvu u Zadru",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis2.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2022/POLICIJA/policija%20natpis2.jpg"
- },
- {
-  "title": "Sažetak dnevnih događanja PU zadarske, 29. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19046/19046",
-  "date": "2026-12-29T08:46:20.031091+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg"
  },
  {
   "title": "Fizički sukob na zadarskoj Brodarici; 59-godišnjak teško ozlijedio 34-godišnjaka, slijedi mu kaznena prijava",

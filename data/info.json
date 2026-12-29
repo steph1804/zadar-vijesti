@@ -37,30 +37,6 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "",
-   "time": "2026-12-29T14:55:00",
-   "est": "2026-12-29T15:04:00",
-   "act": "2026-12-29T14:54:00",
-   "status": "Landed",
-   "gate": ""
-  },
-  {
-   "dir": "odlazak",
-   "flight": "OU674",
-   "airline": "Croatia Airlines",
-   "city": "Zagreb",
-   "via": "Pula",
-   "time": "2026-12-29T15:20:00",
-   "est": "2026-12-29T15:20:00",
-   "act": "2026-12-29T15:18:00",
-   "status": "Departed",
-   "gate": "11"
-  },
-  {
-   "dir": "dolazak",
    "flight": "OU675",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
@@ -79,6 +55,30 @@
    "via": "",
    "time": "2026-12-30T16:20:00",
    "est": "2026-12-30T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "Pula",
+   "time": "2026-12-31T15:55:00",
+   "est": "2026-12-31T15:55:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "odlazak",
+   "flight": "OU675",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2026-12-31T16:25:00",
+   "est": "2026-12-31T16:25:00",
    "act": "",
    "status": "",
    "gate": ""
