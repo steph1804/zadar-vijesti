@@ -1120,18 +1120,6 @@
 "also": []
 },
 {
-"title": "OŠ Voštarnica ugovorila prijevoz učenika iz cijele županije",
-"link": "https://ezadar.net.hr/info/3595301/os-vostarnica-ugovorila-prijevoz-ucenika-iz-cijele-zupanije/",
-"source": "eZadar",
-"date": "2026-12-29T11:00:00+00:00",
-"summary": "Za dio učenika Osnovne škole Voštarnica školski dan ne počinje pred školskim vratima, nego kilometrima dalje — u Biogradu, Pakoštanima, Vrani, Vrsima, Miranju Donjem, Islamu Latinskom ili na drugom kraju",
-"topics": [
-"Zadar",
-"Županija"
-],
-"also": []
-},
-{
 "title": "Osumnjičen za tešku tjelesnu ozljedu",
 "link": "https://zadarska-policija.gov.hr/vijesti/osumnjicen-za-tesku-tjelesnu-ozljedu-19047/19047",
 "source": "Policija Zadar",
@@ -1150,6 +1138,18 @@
 "summary": "",
 "topics": [
 "Zadar"
+],
+"also": []
+},
+{
+"title": "OŠ Voštarnica ugovorila prijevoz učenika iz cijele županije",
+"link": "https://ezadar.net.hr/info/3595301/os-vostarnica-ugovorila-prijevoz-ucenika-iz-cijele-zupanije/",
+"source": "eZadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "Za dio učenika Osnovne škole Voštarnica školski dan ne počinje pred školskim vratima, nego kilometrima dalje — u Biogradu, Pakoštanima, Vrani, Vrsima, Miranju Donjem, Islamu Latinskom ili na drugom kraju",
+"topics": [
+"Zadar",
+"Županija"
 ],
 "also": []
 },
@@ -1816,8 +1816,7 @@
 ],
 "also": [
 "Antena Zadar",
-"HRT Radio Zadar",
-"eZadar"
+"HRT Radio Zadar"
 ]
 },
 {
