@@ -518,17 +518,6 @@
 ]
 },
 {
-"title": "Privlaka: Informacija o događaju - nadopuna",
-"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju-nadopuna/19050",
-"source": "Policija Zadar",
-"date": "2026-12-30T12:46:03.616078+00:00",
-"summary": "Policijski službenici na mjestu događaja proveli su očevid i pretragu kojom prilikom su izuzeta razna pirotehnička sredstva",
-"topics": [
-"Županija"
-],
-"also": []
-},
-{
 "title": "Mladić (19) teško ozlijeđen pirotehnikom životno ugrožen",
 "link": "https://radio.hrt.hr/radio-zadar/vijesti/mladic-19-tesko-ozlijeden-pirotehnikom-zivotno-ugrozen-13086763",
 "source": "HRT Radio Zadar",
@@ -664,9 +653,9 @@
 "Županija"
 ],
 "also": [
+"Policija Zadar",
 "023 portal",
-"Zadarski list",
-"Policija Zadar"
+"Zadarski list"
 ]
 },
 {
@@ -788,6 +777,37 @@
 "topics": [
 "Zadar",
 "Otoci"
+],
+"also": []
+},
+{
+"title": "Privlaka: Informacija o događaju - nadopuna",
+"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju-nadopuna/19050",
+"source": "Policija Zadar",
+"date": "2026-12-30T11:00:00+00:00",
+"summary": "Policijski službenici na mjestu događaja proveli su očevid i pretragu kojom prilikom su izuzeta razna pirotehnička sredstva",
+"topics": [
+"Županija"
+],
+"also": []
+},
+{
+"title": "OPREZ!!! Novi oblik prijevare - ovaj put su oštećene kontaktirali putem videopoziva",
+"link": "https://zadarska-policija.gov.hr/vijesti/oprez-novi-oblik-prijevare-ovaj-put-su-ostecene-kontaktirali-putem-videopoziva/19053",
+"source": "Policija Zadar",
+"date": "2026-12-30T11:00:00+00:00",
+"summary": "Kako biste zaštitili sebe i svoj novac, podsjećamo kako policija nikada neće putem internetskog videopoziva tražiti od građana da otkrivaju PIN, CVV/CVC broj, jednokratne autorizacijske kodove ili druge sigurnosne…",
+"topics": [],
+"also": []
+},
+{
+"title": "Sažetak dnevnih događanja PU zadarske, 30. 12.",
+"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19051/19051",
+"source": "Policija Zadar",
+"date": "2026-12-30T11:00:00+00:00",
+"summary": "",
+"topics": [
+"Zadar"
 ],
 "also": []
 },
@@ -1182,15 +1202,6 @@
 ]
 },
 {
-"title": "OPREZ!!! Novi oblik prijevare - ovaj put su oštećene kontaktirali putem videopoziva",
-"link": "https://zadarska-policija.gov.hr/vijesti/oprez-novi-oblik-prijevare-ovaj-put-su-ostecene-kontaktirali-putem-videopoziva/19053",
-"source": "Policija Zadar",
-"date": "2026-12-30T09:15:59.295896+00:00",
-"summary": "Kako biste zaštitili sebe i svoj novac, podsjećamo kako policija nikada neće putem internetskog videopoziva tražiti od građana da otkrivaju PIN, CVV/CVC broj, jednokratne autorizacijske kodove ili druge sigurnosne…",
-"topics": [],
-"also": []
-},
-{
 "title": "Erlić: Nova ulaganja u vrtiće, škole i promet, ali aglomeracija i parkiranje ostaju izazovi",
 "link": "https://radio.hrt.hr/radio-zadar/vijesti/erlic-nova-ulaganja-u-vrtice-skole-i-promet-ali-aglomeracija-i-parkiranje-ostaju-izazovi-13086548",
 "source": "HRT Radio Zadar",
@@ -1312,17 +1323,6 @@
 "source": "Opća bolnica Zadar",
 "date": "2026-12-30T08:46:16+00:00",
 "summary": "Odjel za gastroenterologiju Opće bolnice Zadar kontinuirano razvija svoje dijagnostičke i terapijske mogućnosti, prateći suvremene trendove u liječenju bolesti probavnog sustava.",
-"topics": [
-"Zadar"
-],
-"also": []
-},
-{
-"title": "Sažetak dnevnih događanja PU zadarske, 30. 12.",
-"link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19051/19051",
-"source": "Policija Zadar",
-"date": "2026-12-30T08:45:56.917195+00:00",
-"summary": "",
 "topics": [
 "Zadar"
 ],

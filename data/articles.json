@@ -723,20 +723,6 @@
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/85ac502d7b5f83a122e359feb880cfa9-view_article_new.jpg"
  },
  {
-  "title": "Privlaka: Informacija o događaju - nadopuna",
-  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju-nadopuna/19050",
-  "date": "2026-12-30T12:46:03.616078+00:00",
-  "summary": "Policijski službenici na mjestu događaja proveli su očevid i pretragu kojom prilikom su izuzeta razna pirotehnička sredstva",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
- },
- {
   "title": "Mladić (19) teško ozlijeđen pirotehnikom životno ugrožen",
   "link": "https://radio.hrt.hr/radio-zadar/vijesti/mladic-19-tesko-ozlijeden-pirotehnikom-zivotno-ugrozen-13086763",
   "date": "2026-12-30T12:45:20+00:00",
@@ -1087,6 +1073,77 @@
    43.1
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2025/03/10458651.jpg"
+ },
+ {
+  "title": "Privlaka: Informacija o događaju - nadopuna",
+  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju-nadopuna/19050",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "Policijski službenici na mjestu događaja proveli su očevid i pretragu kojom prilikom su izuzeta razna pirotehnička sredstva",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Policija iz prometa isključila maloljetnika koji je upravljao neregistriranim automobilom te nije koristio pojas",
+  "link": "https://zadarska-policija.gov.hr/vijesti/policija-iz-prometa-iskljucila-maloljetnika-koji-je-upravljao-neregistriranim-automobilom-te-nije-koristio-pojas/19054",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "Daljnjom kontrolom utvrđeno je da je automobilu isteklo važenje prometne dozvole kao i police obveznog osiguranja u prometu",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg"
+ },
+ {
+  "title": "OPREZ!!! Novi oblik prijevare - ovaj put su oštećene kontaktirali putem videopoziva",
+  "link": "https://zadarska-policija.gov.hr/vijesti/oprez-novi-oblik-prijevare-ovaj-put-su-ostecene-kontaktirali-putem-videopoziva/19053",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "Kako biste zaštitili sebe i svoj novac, podsjećamo kako policija nikada neće putem internetskog videopoziva tražiti od građana da otkrivaju PIN, CVV/CVC broj, jednokratne autorizacijske kodove ili druge sigurnosne podatke bankovnih kartica i računa",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
+ },
+ {
+  "title": "Sažetak dnevnih događanja PU zadarske, 30. 12.",
+  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19051/19051",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
+ },
+ {
+  "title": "Operativna akcija „Mir i dobro“ - na zadarskom Forumu održane preventivne aktivnosti",
+  "link": "https://zadarska-policija.gov.hr/vijesti/operativna-akcija-mir-i-dobro-na-zadarskom-forumu-odrzane-preventivne-aktivnosti/19052",
+  "date": "2026-12-30T11:00:00+00:00",
+  "summary": "Policijski službenici su sinoć u Zadru održali preventivne aktivnosti kojom prilikom su građanima ukazali na opasnost od uporabe pirotehnike, eksplozivnih i rasprskavajućih sredstava te im podijelili informativne materijale sa savjetima za sigurno rukovanje pirotehničkim sredstvima",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/prev%20MID%201.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": [
+   33.2,
+   42.3,
+   81.5,
+   85.1
+  ],
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/prev%20MID%201.jpg"
  },
  {
   "title": "Šincek poručio da se ne osjeća krivim za suučešništvo u aferi zakopavanja otpada",
@@ -1535,18 +1592,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/pexels-silverkblack-36715318.jpg"
  },
  {
-  "title": "Policija iz prometa isključila maloljetnika koji je upravljao neregistriranim automobilom te nije koristio pojas",
-  "link": "https://zadarska-policija.gov.hr/vijesti/policija-iz-prometa-iskljucila-maloljetnika-koji-je-upravljao-neregistriranim-automobilom-te-nije-koristio-pojas/19054",
-  "date": "2026-12-30T09:31:19.837308+00:00",
-  "summary": "Daljnjom kontrolom utvrđeno je da je automobilu isteklo važenje prometne dozvole kao i police obveznog osiguranja u prometu",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/328.jpg"
- },
- {
   "title": "Zadarska policija upozorava na novi oblik prijevare; Lažno se predstavljaju kao policajci putem videopoziva",
   "link": "https://023.hr/2026/12/zadarska-policija-upozorava-na-novi-oblik-prijevare-lazno-se-predstavljaju-kao-policajci-putem-videopoziva/",
   "date": "2026-12-30T09:27:50+00:00",
@@ -1594,18 +1639,6 @@
   "source_url": "https://023.hr/",
   "face": null,
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261230101159_539875-scaled.avif"
- },
- {
-  "title": "OPREZ!!! Novi oblik prijevare - ovaj put su oštećene kontaktirali putem videopoziva",
-  "link": "https://zadarska-policija.gov.hr/vijesti/oprez-novi-oblik-prijevare-ovaj-put-su-ostecene-kontaktirali-putem-videopoziva/19053",
-  "date": "2026-12-30T09:15:59.295896+00:00",
-  "summary": "Kako biste zaštitili sebe i svoj novac, podsjećamo kako policija nikada neće putem internetskog videopoziva tražiti od građana da otkrivaju PIN, CVV/CVC broj, jednokratne autorizacijske kodove ili druge sigurnosne podatke bankovnih kartica i računa",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg",
-  "source": "Policija Zadar",
-  "topics": [],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/policija%20natpis4.jpg"
  },
  {
   "title": "Erlić: Nova ulaganja u vrtiće, škole i promet, ali aglomeracija i parkiranje ostaju izazovi",
@@ -1796,20 +1829,6 @@
   "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/erbe-1-scaled.jpg"
  },
  {
-  "title": "Sažetak dnevnih događanja PU zadarske, 30. 12.",
-  "link": "https://zadarska-policija.gov.hr/vijesti/sazetak-dnevnih-dogadjanja-19051/19051",
-  "date": "2026-12-30T08:45:56.917195+00:00",
-  "summary": "",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2023/POLICIJA/pol.%20auto%2023.jpg"
- },
- {
   "title": "ŽELJEZNIČKA INFRASTRUKTURA Što Grad Zadar priprema da spremni dočekamo povezivanje Zadra i Zagreba?",
   "link": "https://www.antenazadar.hr/clanak/2026/12/prometna-infrastruktura-sto-grad-zadar-priprema-da-spremni-docekamao-povezivanje-zadra-i-zagreba/",
   "date": "2026-12-30T08:33:27+00:00",
@@ -1879,25 +1898,6 @@
    94.1
   ],
   "face_img": "https://sport023.hr/wp-content/uploads/2026/12/skola-e1798618793297.jpg"
- },
- {
-  "title": "Operativna akcija „Mir i dobro“ - na zadarskom Forumu održane preventivne aktivnosti",
-  "link": "https://zadarska-policija.gov.hr/vijesti/operativna-akcija-mir-i-dobro-na-zadarskom-forumu-odrzane-preventivne-aktivnosti/19052",
-  "date": "2026-12-30T08:16:01.025881+00:00",
-  "summary": "Policijski službenici su sinoć u Zadru održali preventivne aktivnosti kojom prilikom su građanima ukazali na opasnost od uporabe pirotehnike, eksplozivnih i rasprskavajućih sredstava te im podijelili informativne materijale sa savjetima za sigurno rukovanje pirotehničkim sredstvima",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/prev%20MID%201.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": [
-   33.2,
-   42.3,
-   81.5,
-   85.1
-  ],
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/PREVENCIJA/prev%20MID%201.jpg"
  },
  {
   "title": "Besplatno pumpanje guma i sitni popravci; Zadar dobiva samoposlužnu servisnu stanicu ispred trgovine Calimero Sport",
