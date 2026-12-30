@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:31:19.272276+00:00",
+ "updated": "2026-12-30T06:46:00.259326+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -89,10 +89,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
+   ]
   },
   {
    "name": "HRT Radio Zadar",
@@ -126,12 +128,10 @@
   },
   {
    "name": "Zadarska nadbiskupija",
-   "count": 0,
-   "ok": false,
-   "feed": "https://www.zadarskanadbiskupija.hr/feed/",
-   "errors": [
-    "https://www.zadarskanadbiskupija.hr/feed/: The read operation timed out"
-   ]
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
@@ -191,7 +191,7 @@
   },
   {
    "name": "N1",
-   "count": 2,
+   "count": 1,
    "ok": true,
    "feed": null,
    "errors": []
