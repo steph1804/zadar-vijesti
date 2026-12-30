@@ -277,8 +277,7 @@
 "also": [
 "eZadar",
 "Antena Zadar",
-"Zadarski list",
-"Slobodna Dalmacija/Zadar"
+"Zadarski list"
 ]
 },
 {
@@ -353,7 +352,9 @@
 "topics": [
 "Županija"
 ],
-"also": []
+"also": [
+"023 portal"
+]
 },
 {
 "title": "U kući u Privlaci 19-godišnjak se ozlijedio pirotehnikom, Hitna ga prevezla u zadarsku bolnicu",
@@ -1096,17 +1097,6 @@
 "also": []
 },
 {
-"title": "Privlaka: Informacija o događaju",
-"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
-"source": "Policija Zadar",
-"date": "2026-12-29T11:00:00+00:00",
-"summary": "Policijski službenici na mjestu događaja provode očevid",
-"topics": [
-"Županija"
-],
-"also": []
-},
-{
 "title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
 "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
 "source": "Policija Zadar",
@@ -1136,6 +1126,17 @@
 "summary": "",
 "topics": [
 "Zadar"
+],
+"also": []
+},
+{
+"title": "Privlaka: Informacija o događaju",
+"link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
+"source": "Policija Zadar",
+"date": "2026-12-29T11:00:00+00:00",
+"summary": "Policijski službenici na mjestu događaja provode očevid",
+"topics": [
+"Županija"
 ],
 "also": []
 },
@@ -1555,12 +1556,9 @@
 "date": "2026-12-29T08:27:26+00:00",
 "summary": "Policija je i proteklog vikenda nastavila s provođenjem aktivnosti u sklopu operativne akcije Mir i dobro. Policijskim postupanjem na tri različite lokacije od tri osobe je oduzeto ukupno 86 komada raznih pirotehničkih…",
 "topics": [
-"Zadar",
-"Županija"
+"Zadar"
 ],
-"also": [
-"HRT Radio Zadar"
-]
+"also": []
 },
 {
 "title": "Linije 12, 13 i 14 voze te kući i s novogodišnjeg dočeka!",

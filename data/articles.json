@@ -1,5 +1,47 @@
 [
  {
+  "title": "Privlaka: Informacija o događaju - nadopuna",
+  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju-nadopuna/19050",
+  "date": "2026-12-30T12:46:03.616078+00:00",
+  "summary": "Policijski službenici na mjestu događaja proveli su očevid i pretragu kojom prilikom su izuzeta razna pirotehnička sredstva",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
+ },
+ {
+  "title": "Mladić (19) teško ozlijeđen pirotehnikom životno ugrožen",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/mladic-19-tesko-ozlijeden-pirotehnikom-zivotno-ugrozen-13086763",
+  "date": "2026-12-30T12:45:20+00:00",
+  "summary": "Devetnaestogodišnjak koji je jučer teško ozlijeđen u eksploziji pirotehničkog sredstva u Privlaci i dalje je u životnoj opasnosti nakon što je u Općoj bolnici Zadar podvrgnut sanaciji ozljeda i operativnom zahvatu koji su trajali gotovo deset sati.",
+  "image": "https://api.hrt.hr/media/c7/a7/pxl-271225-143974078-20261230124224.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/c7/a7/pxl-271225-143974078-20261230124224.webp"
+ },
+ {
+  "title": "Advent donio rast broja gostiju",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/advent-donio-rast-broja-gostiju-13086749",
+  "date": "2026-12-30T12:36:43+00:00",
+  "summary": "U usporedbi s prošlom godinom, u razdoblju od 1. do 28. prosinca, u Zadru je 1,5 % dolazaka i 2 % noćenja više - objavili su iz gradske uprave.&nbsp;",
+  "image": "https://api.hrt.hr/media/ba/a4/dji-20261124213212-0005-d1-20261230123638.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/ba/a4/dji-20261124213212-0005-d1-20261230123638.webp"
+ },
+ {
   "title": "Glavni krivac za trovanje Like želi se izvući kao Pripuzova firma. Je li to moguće?",
   "link": "https://www.index.hr/vijesti/clanak/glavni-krivac-za-trovanje-like-zeli-se-izvuci-kao-pripuzova-firma-je-li-to-moguce/2874279.aspx",
   "date": "2026-12-30T12:27:00+00:00",
@@ -432,7 +474,7 @@
   "link": "https://www.jutarnji.hr/kultura/film-i-televizija/u-zadru-pokrenuta-peticija-gradana-ovo-je-jedno-od-najvaznijih-mjesta-za-drustveni-zivot-15779131",
   "date": "2026-12-30T10:31:37+00:00",
   "summary": "U Zadru je u tijeku velika rasprava oko sudbine nekadašnjeg kina Pobjeda, kultnog prostora koji je, piše Zadarski list, dobio novog zakupca. Dok ga potonji, nastavljaju, planira prenamijeniti, građani su pokrenuli peticiju kojom za bivšu Pobjedu traže status kulturnog dobra i povratak njene javne ku...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798633771",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798634514",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -444,7 +486,7 @@
    8.1,
    93.7
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798633771"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798634514"
  },
  {
   "title": "ZADAR DOČEKUJE 2027. / Nina Badrić ili Gobac? Dvije pozornice, dva glazbena pravca i fešta do tri ujutro",
@@ -2991,20 +3033,6 @@
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2024/11/10170638.jpg"
  },
  {
-  "title": "Privlaka: Informacija o događaju",
-  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
-  "date": "2026-12-29T11:00:00+00:00",
-  "summary": "Policijski službenici na mjestu događaja provode očevid",
-  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
-  "source": "Policija Zadar",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
-  "face": null,
-  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
- },
- {
   "title": "Muškarac upravljao vozilom za vrijeme dok mu je vozačka dozvola oduzeta te odbio alkotestiranje, doveden na sud",
   "link": "https://zadarska-policija.gov.hr/vijesti/muskarac-upravljao-vozilom-za-vrijeme-dok-mu-je-vozacka-dozvola-oduzeta-te-odbio-alkotestiranje-doveden-na-sud/19049",
   "date": "2026-12-29T11:00:00+00:00",
@@ -3045,6 +3073,20 @@
   "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
   "face": null,
   "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2026/POLICIJA/policija%201.jpg"
+ },
+ {
+  "title": "Privlaka: Informacija o događaju",
+  "link": "https://zadarska-policija.gov.hr/vijesti/privlaka-informacija-o-dogadjaju/19050",
+  "date": "2026-12-29T11:00:00+00:00",
+  "summary": "Policijski službenici na mjestu događaja provode očevid",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg",
+  "source": "Policija Zadar",
+  "topics": [
+   "Županija"
+  ],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2024/POLICIJA/policija300.jpg"
  },
  {
   "title": "OŠ Voštarnica ugovorila prijevoz učenika iz cijele županije",
@@ -4973,54 +5015,6 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2024/04/8752403.jpg"
- },
- {
-  "title": "Policija u Zadru, Bibinjama i Benkovcu djeci i maloljetniku oduzela 86 komada pirotehnike",
-  "link": "https://radio.hrt.hr/radio-zadar/vijesti/policija-u-zadru-bibinjama-i-benkovcu-djeci-i-maloljetniku-oduzela-86-komada-pirotehnike-13083365",
-  "date": "2026-12-28T15:12:13+00:00",
-  "summary": "U sklopu operativne akcije „Mir i dobro“, zadarska je policija proteklih dana na tri lokacije – u Benkovcu, Bibinjama i Zadru – od dvoje djece mlađe od 14 godina i jednog maloljetnika oduzela ukupno 86 komada raznih pirotehničkih sredstava.",
-  "image": "https://api.hrt.hr/media/01/ff/mir-i-dobro-20261228145614.webp",
-  "source": "HRT Radio Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://radio.hrt.hr/radio-zadar",
-  "face": null,
-  "face_img": "https://api.hrt.hr/media/01/ff/mir-i-dobro-20261228145614.webp"
- },
- {
-  "title": "Erlić posjetio zadarske benediktinke koje stoljećima čuvaju kulturno i duhovno blago grada",
-  "link": "https://ezadar.net.hr/info/3596545/erlic-posjetio-zadarske-benediktinke-koje-stoljecima-cuvaju-kulturno-i-duhovno-blago-grada/",
-  "date": "2026-12-28T15:07:14+00:00",
-  "summary": "Gradonačelnik Šime Erlić, sa suradnicima, posjetio je benediktinke samostana sv. Marije, gdje su ga dočekale časna majka Katarina Teskera i priora Anastazija Čizmin sa sestrama benediktinkama. U ugodnoj i opuštenoj",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/faces-beside-a-garden-gate-41417e9f743ba3c4055852ca-1052x696-dc8dcf1377e26bd1e3ba0d93.png",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   0.0,
-   43.5,
-   46.7,
-   72.6
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/faces-beside-a-garden-gate-41417e9f743ba3c4055852ca-1052x696-dc8dcf1377e26bd1e3ba0d93.png"
- },
- {
-  "title": "Na Bokanjcu mladića (22) teško ozlijedilo pirotehničko sredstvo",
-  "link": "https://radio.hrt.hr/radio-zadar/vijesti/na-bokanjcu-mladica-22-tesko-ozlijedilo-pirotehnicko-sredstvo-13083351",
-  "date": "2026-12-28T14:54:16+00:00",
-  "summary": "Dvadesetdvogodišnji mladić teško je ozlijeđen sinoć na Bokanjcu nakon što je nepropisno aktivirao pirotehničko sredstvo „rimsku svijeću“, pri čemu mu je stradala šaka.",
-  "image": "https://api.hrt.hr/media/4a/4f/policija300-20261228145253.webp",
-  "source": "HRT Radio Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://radio.hrt.hr/radio-zadar",
-  "face": null,
-  "face_img": "https://api.hrt.hr/media/4a/4f/policija300-20261228145253.webp"
  },
  {
   "title": "Mokri i skliski kolnici, mogući odroni i poledica: Vozači, prilagodite brzinu uvjetima na cestama",
