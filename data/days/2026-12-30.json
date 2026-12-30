@@ -1,5 +1,68 @@
 [
 {
+"title": "Završio fakultet pa se vratio na Pag čuvati ovce: ‘Za mene je čast biti čoban’",
+"link": "https://zadarskilist.novilist.hr/zadar-zupanija/zupanija/zavrsio-fakultet-pa-se-vratio-na-pag-cuvati-ovce-za-mene-je-cast-biti-coban/",
+"source": "Zadarski list",
+"date": "2026-12-30T11:00:09+00:00",
+"summary": "Dok sunce još nije izvirilo iza Velebita, Branimir Čemeljić već je među svojim ovcama. U tišini paških pašnjaka čuju se tek pjev ptica i zvuk mlijeka koje udara o kantu.",
+"topics": [
+"Zadar",
+"Otoci"
+],
+"also": []
+},
+{
+"title": "Šincek poručio da se ne osjeća krivim za suučešništvo u aferi zakopavanjaotpada",
+"link": "https://zadarskilist.novilist.hr/novosti/hrvatska/sincek-porucio-da-se-ne-osjeca-krivim-za-suucesnistvo-u-aferi-zakopavanjaotpada/",
+"source": "Zadarski list",
+"date": "2026-12-30T10:54:00+00:00",
+"summary": "Poduzetnik Josip Šincek, prvooptuženi u velikoj aferi nezakonitog gospodarenja otpadom, čiji krak seže i do Benkovca, u intervjuu za N1 televiziju kazao je kako se ne osjeća kazneno krivim za počinjene zločine!",
+"topics": [
+"Županija"
+],
+"also": []
+},
+{
+"title": "Dance devedesetih ili čisti rock ‘n’ roll? Zadar nudi najluđi doček na dvije pozornice!",
+"link": "https://023.hr/2026/12/dance-devedesetih-ili-cisti-rock-n-roll-zadar-nudi-najludi-docek-na-dvije-pozornice/",
+"source": "023 portal",
+"date": "2026-12-30T10:52:19+00:00",
+"summary": "Zaboravite na dekicu, kauč i reprize novogodišnjih programa. Navucite omiljene čizme, zgrabite najšareniji kišobran (ili kabanicu za prave partijanere) i pravac Poluotok, jer je Silvestrovo 2026. rezervirano za najluđu…",
+"topics": [
+"Zadar"
+],
+"also": [
+"Znet"
+]
+},
+{
+"title": "Zadarska bolnica nabavila uređaj koji omogućuje uklanjanje pojedinih tumora bez klasične operacije i liječenje pretilosti",
+"link": "https://ezadar.net.hr/info/3596653/zadarska-bolnica-nabavila-uredaj-koji-omogucuje-uklanjanje-pojedinih-tumora-bez-klasicne-operacije-i-lijecenje-pretilosti/",
+"source": "eZadar",
+"date": "2026-12-30T10:48:00+00:00",
+"summary": "Odjel za gastroenterologiju Opće bolnice Zadar ovog je prosinca dobio suvremenu opremu koja otvara nove mogućnosti liječenja bolesti probavnog sustava, među kojima se posebno ističu uklanjanje pojedinih tumora u ranoj",
+"topics": [
+"Zadar"
+],
+"also": [
+"Opća bolnica Zadar"
+]
+},
+{
+"title": "ROKO JURLINA: „Klub je financijski sve stabilniji, a ciljevi ostaju visoki”",
+"link": "https://sport023.hr/2026/12/30/roko-jurlina-klub-je-financijski-sve-stabilniji-a-ciljevi-ostaju-visoki/",
+"source": "Sport023",
+"date": "2026-12-30T10:43:05+00:00",
+"summary": "Direktor Košarkaškog kluba Zadar Roko Jurlina gostovao je u programu Radio Zadra, gdje je govorio o aktualnom trenutku zadarskog kluba,... Objava ROKO JURLINA: „Klub je financijski sve stabilniji, a ciljevi ostaju…",
+"topics": [
+"Zadar",
+"Sport"
+],
+"also": [
+"HRT Radio Zadar"
+]
+},
+{
 "title": "OPERATIVNA AKCIJA Na zadarskom Forumu održane preventivne aktivnosti",
 "link": "https://www.antenazadar.hr/clanak/2026/12/operativna-akcija-na-zadarskom-forumu-odrzane-preventivne-aktivnosti/",
 "source": "Antena Zadar",
@@ -12,6 +75,17 @@
 "also": [
 "Policija Zadar"
 ]
+},
+{
+"title": "Općina Pašman  dodijelila nove stipendije i potpisala sedam ugovora o stambenom zbrinjavanju mladih",
+"link": "https://bnm-portal.com/opcina-pasman-dodijelila-nove-stipendije-i-potpisala-sedam-ugovora-o-stambenom-zbrinjavanju-mladih/",
+"source": "BNM portal",
+"date": "2026-12-30T10:39:18+00:00",
+"summary": "Potpisani ugovori za 10 novih studenata i pet učenika koji se obrazuju za deficitarna zanimanja. Općina trenutačno stipendira ukupno 36 učenika i studenata, a nastavlja i s programom stambenog zbrinjavanja mladih.",
+"topics": [
+"Otoci"
+],
+"also": []
 },
 {
 "title": "Roko Jurlina: „Vrata Zadra za Luku Božića uvijek su otvorena, a želimo se veseliti trofejima!”",
@@ -639,9 +713,7 @@
 "topics": [
 "Zadar"
 ],
-"also": [
-"eZadar"
-]
+"also": []
 },
 {
 "title": "Nakon velike pobjede u Morači slijedi novi ispit: Zadar u subotu u Jazinama dočekuje Spartak",
