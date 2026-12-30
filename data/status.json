@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:46:14.111049+00:00",
+ "updated": "2026-12-30T20:01:44.901767+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -76,7 +76,7 @@
    "ok": false,
    "feed": null,
    "errors": [
-    "https://visnjik.hr/feed/: mismatched tag: line 93, column 2"
+    "https://visnjik.hr/feed/: <urlopen error timed out>"
    ]
   },
   {
@@ -164,10 +164,12 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Index.hr",
