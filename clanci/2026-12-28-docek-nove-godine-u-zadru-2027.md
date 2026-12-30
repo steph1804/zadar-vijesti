@@ -34,7 +34,7 @@ Za one kojima je draža gitara, na Božićnom gramofonu sviraju zadarski **Zarat
 
 ## Kakvo će biti vrijeme
 
-Prema prognozama od 28. prosinca, Stara godina bit će oblačna i topla, od 12 do 15 °C, uz jugo. Mogući su kiša, grmljavina i jaki udari vjetra. 023 portal navodi vjerojatnost kiše od 50 % oko 19 sati i 40 % oko 22 sata. Oba su programa na otvorenom, pa ponesite kabanicu i prije izlaska provjerite novu prognozu.
+Prema prognozama od 28. prosinca, Stara godina bit će oblačna i topla, od 12 do 15 °C, uz jugo. Mogući su kiša, grmljavina i jaki udari vjetra. 023 portal navodi vjerojatnost kiše od 50 % oko 19 sati i 40 % oko 22 sata. Prema 023 portalu od 30. prosinca, žuto upozorenje zbog juga vrijedi od podneva do ponoći, a zbog kiše od 18 sati do ponoći. Oba su programa na otvorenom, pa ponesite kabanicu i prije izlaska provjerite novu prognozu.
 
 ## Hoće li biti vatrometa
 
@@ -56,6 +56,10 @@ Na Staru godinu u **18 sati** u katedrali sv. Stošije misu zahvalnicu predvodi 
 ## Ako ste u Pagu
 
 Oba su dočeka u II. Magazinu. Dječji program počinje u 11 sati, a odbrojavanje je u podne. Navečer od 21 sat svira 023 bend, a od 22:30 nastupa Minea.
+
+## Ako ste na Viru
+
+Na adventskom trgu program počinje u 20 sati uz grupu Prvi plan, a zatim nastupa Miroslav Škoro. U ponoć je najavljen vatromet, a ulaz je besplatan.
 
 ## Prva dva dana siječnja
 
