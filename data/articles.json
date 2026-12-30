@@ -1,10 +1,50 @@
 [
  {
+  "title": "OPERATIVNA AKCIJA Na zadarskom Forumu održane preventivne aktivnosti",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/operativna-akcija-na-zadarskom-forumu-odrzane-preventivne-aktivnosti/",
+  "date": "2026-12-30T10:40:13+00:00",
+  "summary": "Dana 29. prosinca 2026. godine u sklopu operativne akcije „Mir i dobro“, na Poljani pape Ivana Pavla II u sklopu manifestacije Advent u Zadru policijski službenici za prevenciju Ureda načelnika Policijske uprave zadarske i policijski službenici Policijske postaje Zadar s ispostavom Nin u večernjim satima su održali…",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/prev-MID-1.jpg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": [
+   31.0,
+   41.4,
+   81.5,
+   85.2
+  ],
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/prev-MID-1.jpg"
+ },
+ {
+  "title": "Roko Jurlina: „Vrata Zadra za Luku Božića uvijek su otvorena, a želimo se veseliti trofejima!”",
+  "link": "https://radio.hrt.hr/radio-zadar/sport/roko-jurlina-vrata-zadra-za-luku-bozica-uvijek-su-otvorena-a-zelimo-se-veseliti-trofejima--13086632",
+  "date": "2026-12-30T10:33:13+00:00",
+  "summary": "Direktor Košarkaškog kluba Zadar Roko Jurlina gostovao je u programu Radio Zadra, gdje je govorio o aktualnom trenutku zadarskog kluba, sportskim rezultatima i planovima za budućnost.",
+  "image": "https://api.hrt.hr/media/f0/ec/roko-i-ja-20261230103305.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": [
+   47.0,
+   69.6,
+   47.3,
+   66.4
+  ],
+  "face_img": "https://api.hrt.hr/media/f0/ec/roko-i-ja-20261230103305.webp"
+ },
+ {
   "title": "U Zadru pokrenuta peticija građana: ‘Ovo je jedno od najvažnijih mjesta za društveni život‘",
   "link": "https://www.jutarnji.hr/kultura/film-i-televizija/u-zadru-pokrenuta-peticija-gradana-ovo-je-jedno-od-najvaznijih-mjesta-za-drustveni-zivot-15779131",
   "date": "2026-12-30T10:31:37+00:00",
   "summary": "U Zadru je u tijeku velika rasprava oko sudbine nekadašnjeg kina Pobjeda, kultnog prostora koji je, piše Zadarski list, dobio novog zakupca. Dok ga potonji, nastavljaju, planira prenamijeniti, građani su pokrenuli peticiju kojom za bivšu Pobjedu traže status kulturnog dobra i povratak njene javne ku...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798626767",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798627335",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -16,7 +56,7 @@
    8.1,
    93.7
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798626767"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/30/f_40187141_1280.jpg?1798627335"
  },
  {
   "title": "ZADAR DOČEKUJE 2027. / Nina Badrić ili Gobac? Dvije pozornice, dva glazbena pravca i fešta do tri ujutro",
@@ -66,6 +106,26 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/f459e369-2a18-40a8-a936-190cb8b37079.jpeg"
+ },
+ {
+  "title": "Mišković upozorava na opasan presedan i traži odgovore o zagađenju u Benkovcu",
+  "link": "https://ezadar.net.hr/politika/3596649/miskovic-upozorava-na-opasan-presedan-i-trazi-odgovore-o-zagadenju-u-benkovcu/",
+  "date": "2026-12-30T10:10:00+00:00",
+  "summary": "Predsjednica Županijske organizacije SDP-a Zadarske županije i županijska vijećnica Vedrana Mišković oglasila se povodom odluke USKOK-a o uvjetima pod kojima tvrtka CE-ZA-R može izbjeći daljnji kazneni progon u slučaju ilegalnog",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/red-haired-portrait-over-a-dump-site-dcf0f92b4d5f1e3307cec8d7-1052x696-093e3d40ca783555d93130ec.png",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   33.5,
+   93.0,
+   65.5,
+   87.6
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/red-haired-portrait-over-a-dump-site-dcf0f92b4d5f1e3307cec8d7-1052x696-093e3d40ca783555d93130ec.png"
  },
  {
   "title": "Posedarje i Pakoštane napunili mreže protivnika, veteranima UDVDR-a preokret protiv Poskoka",
@@ -4971,60 +5031,6 @@
   "source_url": "https://www.antenazadar.hr/",
   "face": null,
   "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/kamere-zadar.jpg"
- },
- {
-  "title": "Milijuni za škole, infrastrukturu i socijalnu skrb: Evo što Ražanac planira u 2027. godini",
-  "link": "https://zadarskilist.novilist.hr/zadarski-prsten/milijuni-za-skole-infrastrukturu-i-socijalnu-skrb-evo-sto-razanac-planira-u-2027-godini/",
-  "date": "2026-12-28T12:00:24+00:00",
-  "summary": "Kraj godine tradicionalno donosi nove zadatke i ciljeve, kao i definiranje postojećih planova i projekata, pa su tako i u Općini Ražanac pripremili proračun za 2027. godinu koji donosi niz ulaganja usmjerenih na daljnji razvoj općine i podizanje kvalitete života njezinih mještana.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Dizajn-bez-naslova-3.png",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   20.3,
-   57.1,
-   50.6,
-   64.3
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/Dizajn-bez-naslova-3.png"
- },
- {
-  "title": "Zadar još uvijek nema službenu plažu za pse, Erlić pozvao građane da predlože lokaciju",
-  "link": "https://ezadar.net.hr/info/3596322/zadar-jos-uvijek-nema-sluzbenu-plazu-za-pse-erlic-pozvao-gradane-da-predloze-lokaciju/",
-  "date": "2026-12-28T12:00:00+00:00",
-  "summary": "O plaži za pse u Zadru govori se još od 2012. godine. U međuvremenu su se postavljale klupe, koševi za otpad i oznake za vlasnike kućnih ljubimaca, pokušavalo se pronaći",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/naslovnica-ezadar-e91629cc5a0e405525d96db2-1052x696-48af661752a60eef233460cb.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/naslovnica-ezadar-e91629cc5a0e405525d96db2-1052x696-48af661752a60eef233460cb.jpg"
- },
- {
-  "title": "Salihamidžić o bijegu od rata: U Zadru sam sjeo u autobus. Imao sam 800 maraka",
-  "link": "https://www.index.hr/sport/clanak/salihamidzic-o-bijegu-od-rata-u-zadru-sam-sjeo-u-autobus-imao-sam-800-maraka/2873440.aspx",
-  "date": "2026-12-28T11:51:00+00:00",
-  "summary": "HASAN SALIHAMIDŽIĆ prisjetio se bijega od rata u bivšoj Jugoslaviji.",
-  "image": "https://ip.index.hr/remote/bucket.index.hr/b/index/e70b222b-2663-4603-b82e-180763d95085.png?fb_wtrmrk=sport.jpg&width=1200&height=630&mode=crop&format=png",
-  "source": "Index.hr",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.index.hr/",
-  "face": [
-   4.8,
-   75.5,
-   39.3,
-   60.5
-  ],
-  "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/e70b222b-2663-4603-b82e-180763d95085.png?fb_wtrmrk=sport.jpg&width=1200&height=630&mode=crop&format=png"
  },
  {
   "title": "Mokri i skliski kolnici, mogući odroni i poledica: Vozači, prilagodite brzinu uvjetima na cestama",
