@@ -1,10 +1,133 @@
 [
  {
-  "title": "Spektakularno otkriće u Veneciji: ‘Otrikven dio vela Elizabete Kotromanić‘",
-  "link": "https://www.jutarnji.hr/kultura/art/spektakularno-otkrice-u-veneciji-otrikven-dio-vela-elizabete-kotromanic-15779394",
-  "date": "2026-12-31T10:09:06+00:00",
+  "title": "Trag je vodio od Zadra preko Splita do Venecije. Kako je riješen misterij vela hrvatske kraljice",
+  "link": "https://www.vecernji.hr/kultura/trag-je-vodio-od-zadra-preko-splita-do-venecije-kako-je-rijesen-misterij-vela-hrvatske-kraljice-2027211",
+  "date": "2026-12-31T10:28:00+00:00",
+  "summary": "Znanstvenici su otkriće i pripadajuću fotografsku dokumentaciju predstavili u izlaganju „Figuralni vez 14. stoljeća u fundusu Stalne izložbe crkvene umjetnosti u Zadru: dosadašnja istraživanja i nove spoznaje”",
+  "image": "https://www.vecernji.hr/media/img/6c/d2/b4318bf3b90bda62326f.jpeg",
+  "source": "Večernji list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.vecernji.hr/",
+  "face": null,
+  "face_img": "https://www.vecernji.hr/media/img/6c/d2/b4318bf3b90bda62326f.jpeg"
+ },
+ {
+  "title": "U Veneciji pronađen drugi dio vela kraljice Elizabete Kotromanić. Desetljećima se smatrao izgubljenim",
+  "link": "https://www.novilist.hr/ostalo/kultura/ostalo-kultura/u-veneciji-pronaden-drugi-dio-vela-kraljice-elizabete-kotromanic-desetljecima-se-smatrao-izgubljenim/",
+  "date": "2026-12-31T10:22:41+00:00",
   "summary": "Drugi dio vela kraljice Elizabete Kotromanić iz zadarske Škrinje sv. Šime, koji se desetljećima smatrao izgubljenim, identificiran je u zbirci tekstila venecijanske palače Mocenigo, izvijestio je Ured za medije Zadarske nadbiskupije. Povjesničari umjetnosti doc. dr. sc.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798711998",
+  "image": "https://www.novilist.hr/wp-content/uploads/2026/12/DSC_8609-1-1280x809-edited-717x478.jpg",
+  "source": "Novi list",
+  "topics": [
+   "Zadar",
+   "Otoci"
+  ],
+  "source_url": "https://www.novilist.hr/",
+  "face": [
+   25.2,
+   33.9,
+   10.6,
+   14.5
+  ],
+  "face_img": "https://www.novilist.hr/wp-content/uploads/2026/12/DSC_8609-1-1280x809-edited-717x478.jpg"
+ },
+ {
+  "title": "Maskirani muškarac upao u trgovinu na Voštarnici i nožem prijetio zaposlenici, pobjegao bez novca",
+  "link": "https://zadarskilist.novilist.hr/crna-kronika/maskirani-muskarac-upao-u-trgovinu-na-vostarnici-i-nozem-prijetio-zaposlenici-pobjegao-bez-novca/",
+  "date": "2026-12-31T10:20:37+00:00",
+  "summary": "Zadarska policija intenzivno traga za nepoznatim muškarcem koji je sinoć pokušao opljačkati trgovinu na gradskom predjelu Voštarnica.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/09/lopov_0.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": null,
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/09/lopov_0.jpg"
+ },
+ {
+  "title": "Neumorna “3. dob”: Naši najdraži mladići i djevojke Novu godinu dočekuju u Neumu!",
+  "link": "https://ezadar.net.hr/lifestyle/3596716/neumorna-3-dob-nasi-najdrazi-mladici-i-djevojke-novu-godinu-docekuju-u-neumu/",
+  "date": "2026-12-31T10:20:23+00:00",
+  "summary": "Više od 50 članova zadarske Udruge 3. dob krenulo je put Neuma, gdje će drugu godinu zaredom ispratiti staru i dočekati novu godinu. A sudeći prema programu koji ih očekuje,",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/937841997_122237940656321448_7977393581114015473_n-728e18b9f579702deeb20edd-1052x696-820a6d2983e74bcdd9f30d37.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   43.1,
+   51.9,
+   53.5,
+   91.1
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/937841997_122237940656321448_7977393581114015473_n-728e18b9f579702deeb20edd-1052x696-820a6d2983e74bcdd9f30d37.jpg"
+ },
+ {
+  "title": "U Veneciji pronađen izgubljeni dio vela hrvatsko-ugarske kraljice",
+  "link": "https://www.index.hr/vijesti/clanak/u-veneciji-pronadjen-izgubljeni-dio-vela-hrvatskougarske-kraljice/2874648.aspx",
+  "date": "2026-12-31T10:19:00+00:00",
+  "summary": "U VENECIJANSKOJ palači Mocenigo identificiran je desetljećima izgubljeni dio vela kraljice Elizabete Kotromanić iz zadarske Škrinje sv. Šime.",
+  "image": "https://ip.index.hr/remote/bucket.index.hr/b/index/dc19d6c7-05a3-4946-8df0-36dfdea97bb6.png?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png",
+  "source": "Index.hr",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.index.hr/",
+  "face": null,
+  "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/dc19d6c7-05a3-4946-8df0-36dfdea97bb6.png?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
+ },
+ {
+  "title": "Pokušao opljačkati trgovinu - pobjegao praznih ruku",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/pokusao-opljackati-trgovinu-pobjegao-praznih-ruku-13088271",
+  "date": "2026-12-31T10:18:44+00:00",
+  "summary": "Zadarska policija traga za muškarcem koji je sinoć pokušao opljačkati trgovinu na Voštarnici.&nbsp;",
+  "image": "https://api.hrt.hr/media/be/89/policija-23-20261231101839.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/be/89/policija-23-20261231101839.webp"
+ },
+ {
+  "title": "KONAČNO Grad će urediti derutnu plažu za invalide na Uskoku",
+  "link": "https://www.antenazadar.hr/clanak/2026/12/konacno-grad-ce-urediti-derutnu-plazu-za-invalide-na-uskoku/",
+  "date": "2026-12-31T10:18:33+00:00",
+  "summary": "Plaža za osobe s invaliditetom na Uskoku bila je jedan od najvažnijih projekata Grada Zadra za sve naše sugrađane kojima je ona prijeko potrebna. Međutim, plaža već godinama vapije za obnovom i dodatim sadržajima, osobito za prilagođenim sanitarnim čvorom.",
+  "image": "https://www.antenazadar.hr/wp-content/uploads/2026/12/20261229_154208-scaled.jpg",
+  "source": "Antena Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.antenazadar.hr/",
+  "face": null,
+  "face_img": "https://www.antenazadar.hr/wp-content/uploads/2026/12/20261229_154208-scaled.jpg"
+ },
+ {
+  "title": "Policija na Bilom Brigu i Voštarnici uhvatila osam maloljetnika s pirotehnikom",
+  "link": "https://radio.hrt.hr/radio-zadar/vijesti/policija-na-bilom-brigu-i-vostarnici-uhvatila-osam-maloljetnika-s-pirotehnikom-13088269",
+  "date": "2026-12-31T10:15:58+00:00",
+  "summary": "U sklopu operativne akcije „Mir i dobro“, zadarska je policija sinoć na gradskim predjelima Bili Brig i Voštarnica postupala prema ukupno osam maloljetnika od kojih je, u prisutnosti roditelja, oduzela 48 komada raznih pirotehničkih sredstava.",
+  "image": "https://api.hrt.hr/media/f3/6c/mir-i-dobro-20261231101553.webp",
+  "source": "HRT Radio Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://radio.hrt.hr/radio-zadar",
+  "face": null,
+  "face_img": "https://api.hrt.hr/media/f3/6c/mir-i-dobro-20261231101553.webp"
+ },
+ {
+  "title": "Spektakularno otkriće u Veneciji: ‘Ovo je dio vela Elizabete Kotromanić‘",
+  "link": "https://www.jutarnji.hr/kultura/art/spektakularno-otkrice-u-veneciji-otrikven-dio-vela-elizabete-kotromanic-15779394",
+  "date": "2026-12-31T10:09:00+00:00",
+  "summary": "Drugi dio vela kraljice Elizabete Kotromanić iz zadarske Škrinje sv. Šime, koji se desetljećima smatrao izgubljenim, identificiran je u zbirci tekstila venecijanske palače Mocenigo, izvijestio je Ured za medije Zadarske nadbiskupije. Povjesničari umjetnosti doc. dr. sc.",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798712997",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -16,7 +139,27 @@
    18.1,
    83.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798711998"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798712997"
+ },
+ {
+  "title": "Zadarska županija u deset godina dobila gotovo 19 tisuća zaposlenih: evo gdje  zaposlenost bilježi najveći rast",
+  "link": "https://ezadar.net.hr/biznis/3596736/zadarska-zupanija-u-deset-godina-dobila-gotovo-19-tisuca-zaposlenih-evo-gdje-zaposlenost-biljezi-najveci-rast/",
+  "date": "2026-12-31T10:09:00+00:00",
+  "summary": "Zadarska županija i u studenome nastavlja bilježiti godišnji rast zaposlenosti uz istodobno smanjenje nezaposlenosti. Prema službenim podacima Hrvatskog zavoda za mirovinsko osiguranje (HZMO), na području županije 30. studenoga 2026. godine",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/121e289662674a7d6728538169183390_xl-9552f58289fbb3f220d0cd2e-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   13.8,
+   21.4,
+   46.8,
+   50.8
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/121e289662674a7d6728538169183390_xl-9552f58289fbb3f220d0cd2e-1052x696.jpg"
  },
  {
   "title": "Riječki povjesničari umjetnosti u Veneciji pronašli vrijedan komad tekstila",
@@ -358,14 +501,14 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/nove-analize-voda-za-pice-u-lici-je-ispravna-15779354",
   "date": "2026-12-31T08:36:06+00:00",
   "summary": "Zdravstveno je ispravno svih 19 uzoraka vode iz javne vodoopskrbne mreže, koji su uzorkovani od 2. do 10. prosinca na području Ličko-senjske županije te otoka Paga i Raba, izvijestio je Hrvatski zavod za javno zdravstvo (HZJZ). Svih 19 uzoraka udovoljava propisanim kriterijima zdravstvene ispravnost...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798711998",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798712997",
   "source": "Jutarnji list",
   "topics": [
    "Otoci"
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798711998"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798712997"
  },
  {
   "title": "Podrška za sve generacije: Općina Preko ulaže u obitelji, mlade i starije",
@@ -4814,166 +4957,6 @@
    37.0
   ],
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/487505347_23911119058472790_5365308804174613673_n.jpg"
- },
- {
-  "title": "Država traži da ribolovci prijavljuju svaki ulov, Pupić Bakrač slučaj šalje Ustavnom sudu",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/drzava-trazi-da-ribolovci-prijavljuju-svaki-ulov-pupic-bakrac-slucaj-salje-ustavnom-sudu/",
-  "date": "2026-12-29T10:15:58+00:00",
-  "summary": "Županijski vijećnik i nekadašnji ribarski inspektor, Marko Pupić Bakrač, podnio je Ustavnom sudu Republike Hrvatske prijedlog za pokretanje postupka ocjene suglasnosti s Ustavom i zakonom pojedinih odredbi Pravilnika o sportskom i rekreacijskom ribolovu na moru, piše 057 info.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/09/marko-pupic-bakrac-LJ.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   17.5,
-   81.3,
-   38.2,
-   61.7
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2023/09/marko-pupic-bakrac-LJ.jpg"
- },
- {
-  "title": "Bibinjsko Općinsko vijeće raspravlja o opasnom otpadu u Lonićima",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/bibinjsko-opcinsko-vijece-raspravlja-o-opasnom-otpadu-u-lonicima/",
-  "date": "2026-12-29T10:14:42+00:00",
-  "summary": "Bibinjsko Općinsko vijeće sastalo se danas na sjednici s početkom u 11 sati, a u fokusu sjednice tema je otpada u Poslovno-proizvodnoj zoni Lonići, gdje zadarska tvrtka Ciklon planira izgradnju Ekološkog centra namijenjenog gospodarenju opasnim i neopasnim otpadom.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-29T111014.972.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   30.7,
-   87.3,
-   42.6,
-   97.2
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-29T111014.972.jpg"
- },
- {
-  "title": "Kreće sanacija ilegalnog odlagališta u Benkovcu, odvjetnici Cezara otkrili detalje: \"Nije riječ o nagodbi\"",
-  "link": "https://n1info.hr/vijesti/krece-sanacija-ilegalnog-odlagalista-u-benkovcu-odvjetnici-cezara-otkrili-detalje-nije-rijec-o-nagodbi/",
-  "date": "2026-12-29T10:08:12+00:00",
-  "summary": "Odvjetnici Ivan Stanić i Nikola Mandić u razgovoru s Katarinom Plantak za N1 govorili su o sanaciji ilegalnog odlagališta otpada u Benkovcu, obvezama",
-  "image": "https://n1info.hr/media/images/2026/12/29/1798538830_sanacija_otpada.width-1200.jpg",
-  "source": "N1",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://n1info.hr/",
-  "face": [
-   9.2,
-   42.5,
-   33.3,
-   81.5
-  ],
-  "face_img": "https://n1info.hr/media/images/2026/12/29/1798538830_sanacija_otpada.width-1200.jpg"
- },
- {
-  "title": "Zadar dobiva moderan nogometni teren na Bagatu; Počeli betonski radovi, stižu umjetni travnjak i 48 LED reflektora",
-  "link": "https://023.hr/2026/12/zadar-dobiva-moderan-nogometni-teren-na-bagatu-poceli-betonski-radovi-stizu-umjetni-travnjak-i-48-led-reflektora/",
-  "date": "2026-12-29T10:02:08+00:00",
-  "summary": "Na gradilištu novog nogometnog igrališta na Bagatu nastavljaju se radovi započeti u listopadu 2026. godine. Zemljanim radovima teren se dovodi na projektiranu visinu i priprema za izvedbu odvodnje i polaganje podloge za umjetni travnjak.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261229100154_695868.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261229100154_695868.avif"
- },
- {
-  "title": "U Vrsima usvojen proračun od 6 milijuna eura: Više od pola novca potrošit će se na komunalnu infrastrukturu",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/u-vrsima-usvojen-proracun-od-6-milijuna-eura-vise-od-pola-novca-potrosit-ce-se-na-komunalnu-infrastrukturu/",
-  "date": "2026-12-29T10:00:06+00:00",
-  "summary": "Usvojen je Proračun Općine Vrsi za 2027. godinu vrijedan više od šest milijuna eura! Na sjednici Općinskog vijeća Općine Vrsi održanoj u ponedjeljak, 28. prosinca, s osam glasova za i jednim suzdržanim, usvojen je Proračun Općine Vrsi za 2027. godinu u iznosu od 6.059.566,40 eura, s projekcijama za 2028. i 2029.…",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/984500624_1656979993093341_4805139103898010241_n.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": null,
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/984500624_1656979993093341_4805139103898010241_n.jpg"
- },
- {
-  "title": "Dobre vijesti za zadarske studente pred kraj godine, poznati dobitnici sveučilišnih stipendija",
-  "link": "https://ezadar.net.hr/info/3596594/dobre-vijesti-za-zadarske-studente-pred-kraj-godine-poznati-dobitnici-sveucilisnih-stipendija/",
-  "date": "2026-12-29T10:00:00+00:00",
-  "summary": "Sveučilište u Zadru objavilo je danas konačne rezultate natječaja za dodjelu stipendija za akademsku godinu 2026./2027. Najviše stipendija pripalo je studentima koji se ističu akademskim uspjehom, a među deficitarnim zanimanjima",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_050326_147792389-1052x696.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": [
-   8.8,
-   39.1,
-   22.2,
-   89.9
-  ],
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_050326_147792389-1052x696.jpg"
- },
- {
-  "title": "Drama na zadarskom “Winteru”: Kadulja iz Slivnice golom 21 sekundu prije kraja do povijesne pobjede, Tenkisti “devetkom” najavili lov na titulu",
-  "link": "https://023.hr/2026/12/drama-na-zadarskom-winteru-kadulja-iz-slivnice-golom-21-sekundu-prije-kraja-do-povijesne-pobjede-tenkisti-devetkom-najavili-lov-na-titulu/",
-  "date": "2026-12-29T09:58:38+00:00",
-  "summary": "Nakon trećeg dana i utakmica 1.kola najviše razloga za slavlje imaju članovi MNK Kadulja iz Slivnice koji su pogotkom u zadnjim sekundama protiv Albatrosa ostvarili povijesnu prvu pobjedu i plasman u drugi krug.",
-  "image": "https://023.hr/wp-content/uploads/2026/12/20261229105726_787301.avif",
-  "source": "023 portal",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Sport"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/12/20261229105726_787301.avif"
- },
- {
-  "title": "Na Brodarici teško ozlijeđen 34-godišnjak, policija kazneno prijavila 59-godišnjaka",
-  "link": "https://ezadar.net.hr/crna-kronika/3596592/na-brodarici-tesko-ozlijeden-34-godisnjak-policija-kazneno-prijavila-59-godisnjaka/",
-  "date": "2026-12-29T09:44:00+00:00",
-  "summary": "Zadarska policija dovršila je kriminalističko istraživanje nad 59-godišnjim hrvatskim državljaninom kojeg sumnjiči za nanošenje teške tjelesne ozljede. Prema informacijama iz policije, osumnjičeni je 18. prosinca oko 00.15 sati na zadarskoj",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/policija-1-ee9468d5fb86d3ed2213e7da.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/policija-1-ee9468d5fb86d3ed2213e7da.jpg"
- },
- {
-  "title": "Povljana okupila boćare na blagdanskom turniru: Proglašeni najuspješniji pojedinci i parovi",
-  "link": "https://zadarskilist.novilist.hr/sport/ostali-sportovi/povljana-okupila-bocare-na-blagdanskom-turniru-proglaseni-najuspjesniji-pojedinci-i-parovi/",
-  "date": "2026-12-29T09:30:33+00:00",
-  "summary": "U znaku sportskog nadmetanja, druženja i zajedništva u Povljani je održan peti Božićni boćarski turnir parova, koji je i ove godine okupio zaljubljenike u ovaj tradicionalni sport.",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12498169.jpg",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar",
-   "Otoci",
-   "Sport"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   25.8,
-   62.8,
-   14.4,
-   90.5
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12498169.jpg"
  },
  {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
