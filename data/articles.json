@@ -1,5 +1,17 @@
 [
  {
+  "title": "Najava snimanja javnog okupljanja - 2. siječnja",
+  "link": "https://zadarska-policija.gov.hr/vijesti/najava-snimanja-javnog-okupljanja-2-sijecnja/19048",
+  "date": "2026-12-31T11:15:59.599568+00:00",
+  "summary": "Košarkaška utakmica AdmiralBet ABA lige",
+  "image": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/jazine1.jpg",
+  "source": "Policija Zadar",
+  "topics": [],
+  "source_url": "https://zadarska-policija.gov.hr/vijesti/8",
+  "face": null,
+  "face_img": "https://zadarska-policija.gov.hr/UserDocsImages//2025/POLICIJA/jazine1.jpg"
+ },
+ {
   "title": "Zadarski glumac Duško Modrinić nominiran za nagradu Zlatni Studio 2027., evo o kojoj predstavi je riječ",
   "link": "https://023.hr/2026/12/zadarski-glumac-dusko-modrinic-nominiran-za-nagradu-zlatni-studio-2027-evo-o-kojoj-predstavi-je-rijec/",
   "date": "2026-12-31T11:00:32+00:00",
@@ -32,6 +44,25 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/PETARDE-NA-SVAKOM-KORAKU-Roditeljima-prijete-masne-kazne-1032x688-1.jpg"
+ },
+ {
+  "title": "Naša 2026. godina",
+  "link": "https://www.bolnica-zadar.hr/nasa-2026-godina/",
+  "date": "2026-12-31T10:51:27+00:00",
+  "summary": "Iza Opće bolnice Zadar još je jedna sadržajna i izazovna godina, obilježena važnim medicinskim iskoracima, novim zdravstvenim uslugama, jačanjem stručnih kadrova te značajnim ulaganjima u medicinsku opremu i bolničku infrastrukturu.",
+  "image": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/ablacija.jpg",
+  "source": "Opća bolnica Zadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.bolnica-zadar.hr/aktualnosti/vijesti/",
+  "face": [
+   40.3,
+   61.7,
+   28.5,
+   94.0
+  ],
+  "face_img": "https://www.bolnica-zadar.hr/wp-content/uploads/2026/12/ablacija.jpg"
  },
  {
   "title": "Šibenski BluVinil rasplesao krcatu zadarsku Pijacu",
@@ -243,7 +274,7 @@
   "link": "https://www.jutarnji.hr/kultura/art/spektakularno-otkrice-u-veneciji-otrikven-dio-vela-elizabete-kotromanic-15779394",
   "date": "2026-12-31T10:09:00+00:00",
   "summary": "Drugi dio vela kraljice Elizabete Kotromanić iz zadarske Škrinje sv. Šime, koji se desetljećima smatrao izgubljenim, identificiran je u zbirci tekstila venecijanske palače Mocenigo, izvijestio je Ured za medije Zadarske nadbiskupije. Povjesničari umjetnosti doc. dr. sc.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798714848",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798715692",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -255,7 +286,7 @@
    18.1,
    83.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798714848"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798715692"
  },
  {
   "title": "Zadarska županija u deset godina dobila gotovo 19 tisuća zaposlenih: evo gdje  zaposlenost bilježi najveći rast",
@@ -617,14 +648,14 @@
   "link": "https://www.jutarnji.hr/vijesti/hrvatska/nove-analize-voda-za-pice-u-lici-je-ispravna-15779354",
   "date": "2026-12-31T08:36:06+00:00",
   "summary": "Zdravstveno je ispravno svih 19 uzoraka vode iz javne vodoopskrbne mreže, koji su uzorkovani od 2. do 10. prosinca na području Ličko-senjske županije te otoka Paga i Raba, izvijestio je Hrvatski zavod za javno zdravstvo (HZJZ). Svih 19 uzoraka udovoljava propisanim kriterijima zdravstvene ispravnost...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798714848",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798715692",
   "source": "Jutarnji list",
   "topics": [
    "Otoci"
   ],
   "source_url": "https://www.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798714848"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_32955789_1280.jpg?1798715692"
  },
  {
   "title": "Podrška za sve generacije: Općina Preko ulaže u obitelji, mlade i starije",
@@ -4921,39 +4952,6 @@
    62.1
   ],
   "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/bozicni-stand-1-980x735-2fe7c11103612319a972bebf-980x696-95346632244220bf7b267112.jpg"
- },
- {
-  "title": "Što se događalo na krvavi Badnjak na Boriku? Tužiteljstvo otkrilo: poznanika udarao bengalkom, pao je preko ograde...",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/sto-se-dogadalo-na-krvavi-badnjak-na-boriku-tuziteljstvo-otkrilo-poznanika-udarao-bengalkom-pao-je-preko-ograde-1598019",
-  "date": "2026-12-29T10:50:00+00:00",
-  "summary": "Županijsko državno odvjetništvo u Zadru pokrenulo je istragu protiv 41-godišnjeg Zadranina zbog pokušaja ubojstva poznanika na Badnjak na zadarskom Boriku. Nakon fizičkog sukoba navodno ga je napao ručnom bakljom, takozvanom bengalkom, a teško ozlijeđeni muškarac pao je preko ograde u dvorište. Zado...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/23937031.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": [
-   31.3,
-   52.7,
-   24.7,
-   35.5
-  ],
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/23937031.jpg"
- },
- {
-  "title": "Država u Splitu daje u zakup poslovni prostor za 80,50 eura mjesečno, ponuđene i dvije lokacije u Zadru",
-  "link": "https://www.dalmacijadanas.hr/drzava-u-splitu-daje-u-zakup-poslovni-prostor-za-8050-eura-mjesecno-ponudene-i-dvije-lokacije-u-zadru/",
-  "date": "2026-12-29T10:49:32+00:00",
-  "summary": "Ugovori o zakupu s najpovoljnijim ponuditeljima sklapaju se na deset godina",
-  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/PP5400-Put-Pudarice-30C-ZD.webp",
-  "source": "Dalmacija Danas",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://www.dalmacijadanas.hr/",
-  "face": null,
-  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/12/PP5400-Put-Pudarice-30C-ZD.webp"
  },
  {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
