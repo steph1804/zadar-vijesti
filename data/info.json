@@ -87,6 +87,14 @@
  "power": [
   {
    "day": "31.12.2026",
+   "place": "Zadar",
+   "street": "",
+   "note": "Ugljanska 33, 31",
+   "time": "09:30 - 12:30",
+   "unplanned": true
+  },
+  {
+   "day": "31.12.2026",
    "place": "Ražanac",
    "street": "",
    "note": "1. ulica na predjelu Puntica",
