@@ -65,10 +65,9 @@ Na adventskom trgu program počinje u 20 sati uz grupu Prvi plan, a zatim nastup
 
 - **1. siječnja:** novogodišnji skok u more kod Morskih orgulja, točno u podne. Prijave su online, a prvih 70 prijavljenih dobiva poklon ([eZadar](https://ezadar.net.hr/lifestyle/3596591/zadrani-ce-na-novu-godinu-tocno-u-podne-skakati-u-more-s-morskih-orgulja/))
 - **1. siječnja:** 023 band, Tržnica, 20:30 – 22:30
+- **1. siječnja:** Kanella, Trg Petra Zoranića, 21:00 – 23:00
 - **2. siječnja:** Detour, Tržnica, 20:30 – 22:30
 - **2. siječnja:** Letu Štuke, Trg Petra Zoranića, 21:00 – 23:00
-
-Nastup grupe Kanella najavljivan je za 1. siječnja, a u kalendaru Turističke zajednice sada stoji 31. prosinca u 21 sat, pa ga provjerite prije dolaska.
 
 ## Izvori i promjene
 
