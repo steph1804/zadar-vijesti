@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:01:38.070248+00:00",
+ "updated": "2026-12-31T20:15:57.272794+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -73,12 +73,10 @@
   },
   {
    "name": "Naši školji",
-   "count": 0,
-   "ok": false,
+   "count": 10,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Grad Zadar",
@@ -128,12 +126,10 @@
   },
   {
    "name": "Zadarska nadbiskupija",
-   "count": 0,
-   "ok": false,
-   "feed": "https://www.zadarskanadbiskupija.hr/feed/",
-   "errors": [
-    "https://www.zadarskanadbiskupija.hr/feed/: The read operation timed out"
-   ]
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
