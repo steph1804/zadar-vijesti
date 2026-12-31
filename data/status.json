@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:33:12.564986+00:00",
+ "updated": "2026-12-31T07:46:07.646684+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -49,7 +49,7 @@
   },
   {
    "name": "023 portal",
-   "count": 7,
+   "count": 8,
    "ok": true,
    "feed": null,
    "errors": []
@@ -97,10 +97,12 @@
   },
   {
    "name": "Zadarska županija",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: mismatched tag: line 93, column 2"
+   ]
   },
   {
    "name": "HRT Radio Zadar",

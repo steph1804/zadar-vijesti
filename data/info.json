@@ -84,7 +84,16 @@
    "gate": ""
   }
  ],
- "power": [],
+ "power": [
+  {
+   "day": "31.12.2026",
+   "place": "Ražanac",
+   "street": "",
+   "note": "1. ulica na predjelu Puntica",
+   "time": "08:30 - 10:30",
+   "unplanned": true
+  }
+ ],
  "water": [
   {
    "day": "2026-12-23",
@@ -396,7 +405,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2026-12-31T06:48:25.927193+00:00",
+  "fetched": "2026-12-31T07:47:01.678586+00:00",
   "items": [
    {
     "id": "KsVXgJI4CN0",
