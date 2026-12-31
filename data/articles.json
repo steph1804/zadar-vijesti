@@ -1,5 +1,53 @@
 [
  {
+  "title": "Mladić kod Zadra u blender ubacio smjesu iz više petardi. Teško je stradao, operirali ga 10 sati",
+  "link": "https://www.telegram.hr/vijesti/mladic-kod-zadra-u-blender-ubacio-smjesu-iz-vise-petardi-tesko-je-stradao-operirali-ga-10-sati/",
+  "date": "2026-12-31T15:37:44+00:00",
+  "summary": "19-godišnjak se nalazi u Jedinici intenzivnog liječenja i njegovo je stanje trenutačno stabilno",
+  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/pxl-290623-101148267-150x150.jpg",
+  "source": "Telegram",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.telegram.hr/",
+  "face": null,
+  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/pxl-290623-101148267-150x150.jpg"
+ },
+ {
+  "title": "Ni blagdani nisu neradni za vrijednu ekipu Čistoće, posjetio ih je gradonačelnik Erlić",
+  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/ni-blagdani-nisu-neradni-za-vrijednu-ekipu-cistoce-posjetio-ih-je-gradonacelnik-erlic/",
+  "date": "2026-12-31T15:30:58+00:00",
+  "summary": "Dok se Zadrani pripremaju za ispraćaj stare i doček nove godine, djelatnici zadarske Čistoće i posljednjeg dana u godini brinu o tome da gradske ulice i javne površine budu čiste i uredne. I dok se većina građana priprema za blagdansko slavlje, njihova je svakodnevna briga o gradu nastavljena i tijekom blagdana.",
+  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-31T150123.078.jpg",
+  "source": "Zadarski list",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://zadarskilist.novilist.hr/",
+  "face": [
+   4.0,
+   49.5,
+   11.9,
+   61.9
+  ],
+  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/ipiccy_image-2026-12-31T150123.078.jpg"
+ },
+ {
+  "title": "Miješao smjesu iz petardi u blenderu: Mladića operirali deset sati, oglasila se bolnica",
+  "link": "https://www.tportal.hr/vijesti/clanak/mijesao-smjesu-iz-petardi-u-blenderu-mladic-ostao-bez-lijeve-i-veceg-dijela-desne-sake-20261231",
+  "date": "2026-12-31T15:30:00+00:00",
+  "summary": "Devetnaestogodišnjak koji je u utorak u Privlaci kod Zadra u blenderu miješao smjesu iz više petardi u eksploziji je ostao bez lijeve i većeg dijela desne šake. Zadobio je i niz drugih teških ozljeda, a liječnici su ga operirali deset sati. Trenutačno je na intenzivnoj njezi i stanje mu je stabilno",
+  "image": "https://www.tportal.hr/media/thumbnail/500x300/2850901.png?cropId=0",
+  "source": "tportal",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://www.tportal.hr/",
+  "face": null,
+  "face_img": "https://www.tportal.hr/media/thumbnail/500x300/2850901.png?cropId=0"
+ },
+ {
   "title": "OD 1. SIJEČNJA / Država daruje zemljišta, kuće i građevinski materijal! Tko se sve u Zadarskoj županiji može prijaviti i pod kojim uvjetima?",
   "link": "https://www.znet.hr/2026/12/31/od-1-sijecnja-drzava-daruje-zemljista-kuce-i-gradevinski-materijal-tko-se-sve-u-zadarskoj-zupaniji-moze-prijaviti-i-pod-kojim-uvjetima/",
   "date": "2026-12-31T15:10:36+00:00",
@@ -380,20 +428,6 @@
    70.7
   ],
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/12133659-792x495-1.jpg"
- },
- {
-  "title": "Documenta upozorava: Ni nakon 35 godina za ratne zločine u Ravnim kotarima nitko nije osuđen",
-  "link": "https://www.tportal.hr/vijesti/clanak/documenta-upozorava-ni-nakon-35-godina-za-ratne-zlocine-u-ravnim-kotarima-nitko-nije-osuden-20261231",
-  "date": "2026-12-31T13:18:00+00:00",
-  "summary": "Documenta – Centar za suočavanje s prošlošću upozorila je u povodu 35. obljetnice ratnih zločina nad civilima u Paljuvu, Pridrazi i Podgradini da za te zločine 9. korpusa JNA iz 1991. pred hrvatskim sudovima još nitko nije osuđen",
-  "image": "https://www.tportal.hr/media/thumbnail/500x300/2850872.jpeg?cropId=0",
-  "source": "tportal",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://www.tportal.hr/",
-  "face": null,
-  "face_img": "https://www.tportal.hr/media/thumbnail/500x300/2850872.jpeg?cropId=0"
  },
  {
   "title": "Gradonačelnik Erlić posjetio djelatnike Čistoće: I na Staru godinu brinu o čistoći našega grada",
@@ -1009,7 +1043,7 @@
   "link": "https://www.jutarnji.hr/kultura/art/spektakularno-otkrice-u-veneciji-otrikven-dio-vela-elizabete-kotromanic-15779394",
   "date": "2026-12-31T10:09:00+00:00",
   "summary": "Drugi dio vela kraljice Elizabete Kotromanić iz zadarske Škrinje sv. Šime, koji se desetljećima smatrao izgubljenim, identificiran je u zbirci tekstila venecijanske palače Mocenigo, izvijestio je Ured za medije Zadarske nadbiskupije. Povjesničari umjetnosti doc. dr. sc.",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798730943",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798731401",
   "source": "Jutarnji list",
   "topics": [
    "Zadar"
@@ -1021,7 +1055,7 @@
    18.1,
    83.1
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798730943"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40190279_1280.jpg?1798731401"
  },
  {
   "title": "Zadarska županija u deset godina dobila gotovo 19 tisuća zaposlenih: evo gdje  zaposlenost bilježi najveći rast",
@@ -4941,41 +4975,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/12/20261229102652_467330.avif"
  },
  {
-  "title": "Država daje u zakup atraktivan prostor na splitskom Pazaru. Cijena će vas iznenaditi...",
-  "link": "https://slobodnadalmacija.hr/split-i-zupanija/split/drzava-daje-u-zakup-atraktivan-prostor-na-splitskom-pazaru-cijena-ce-vas-iznenaditi-1598065",
-  "date": "2026-12-29T14:20:00+00:00",
-  "summary": "Državne nekretnine raspisale su posljednji natječaj u 2026. godini, kojim u zakup daju 20 poslovnih prostora u vlasništvu Republike Hrvatske u Zagrebu, Splitu, Rijeci, Zadru, Karlovcu, Varaždinu, Vukovaru i Slavonskom Brodu. Najmanji prostor na natječaju, od sedam kvadrata, može se zakupiti u Zagreb...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/13644058.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/29/13644058.jpg"
- },
- {
-  "title": "Božićni koncert održan u katedrali sv. Stošije na blagdan Svete Obitelji i sv. Ivana evanđeliste",
-  "link": "https://www.zadarskanadbiskupija.hr/zadar-bozicni-koncert-odrzan-u-katedrali-sv-stosije-na-blagdan-svete-obitelji-i-sv-ivana-evandeliste/",
-  "date": "2026-12-29T14:17:50+00:00",
-  "summary": "Veliki božićni koncert u katedrali sv. Stošije u Zadru održan je u nedjelju, 27. prosinca, na blagdan sv. Ivana evanđeliste.",
-  "image": "https://www.zadarskanadbiskupija.hr/wp-content/uploads/2026/12/DSC_0330-1-800x534.jpg",
-  "source": "Zadarska nadbiskupija",
-  "topics": [
-   "Zadar",
-   "Županija",
-   "Otoci"
-  ],
-  "source_url": "https://www.zadarskanadbiskupija.hr/",
-  "face": [
-   37.3,
-   55.3,
-   5.6,
-   90.9
-  ],
-  "face_img": "https://www.zadarskanadbiskupija.hr/wp-content/uploads/2026/12/DSC_0330-1-800x534.jpg"
- },
- {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
   "link": "https://croatianaviation.com/zracna-luka-zadar-planovi-investicije-2027/",
   "date": "2026-12-29T08:05:54+00:00",
@@ -5077,26 +5076,6 @@
    89.8
   ],
   "face_img": "https://sportklub.hr/wp-content/uploads/2026/12/28/1798486370-sc-derby-sare2-1536x1024-1200x800.jpg"
- },
- {
-  "title": "Zadar nakon 20 godina skinuo prokletstvo Podgorice i zadržao kakve-takve nade u borbi za Top 8 ABA lige",
-  "link": "https://www.telegram.hr/telesport/na-prvu/zadar-nakon-20-godina-skinuo-prokletstvo-podgorice-i-zadrzao-kakve-takve-nade-u-borbi-za-top-8-aba-lige/",
-  "date": "2026-12-28T19:12:12+00:00",
-  "summary": "SC Derby ipak je nedorastao ove sezone",
-  "image": "https://www.telegram.hr/wp-content/uploads/2026/12/vladimir-mihailovic-150x150.jpg",
-  "source": "Telegram",
-  "topics": [
-   "Zadar",
-   "Sport"
-  ],
-  "source_url": "https://www.telegram.hr/",
-  "face": [
-   8.7,
-   33.7,
-   28.5,
-   43.2
-  ],
-  "face_img": "https://www.telegram.hr/wp-content/uploads/2026/12/vladimir-mihailovic-150x150.jpg"
  },
  {
   "title": "Nakon šest godina čekanja Zadar napokon slavio na parketu Morače",
