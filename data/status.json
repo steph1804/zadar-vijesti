@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:50:33.137847+00:00",
+ "updated": "2027-01-01T09:01:43.068367+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -10,7 +10,7 @@
   },
   {
    "name": "Zadarski list",
-   "count": 8,
+   "count": 7,
    "ok": true,
    "feed": null,
    "errors": []
@@ -136,12 +136,10 @@
   },
   {
    "name": "Zadarska nadbiskupija",
-   "count": 0,
-   "ok": false,
-   "feed": "https://www.zadarskanadbiskupija.hr/feed/",
-   "errors": [
-    "https://www.zadarskanadbiskupija.hr/feed/: The read operation timed out"
-   ]
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
   },
   {
    "name": "Liburnija Zadar",
@@ -187,8 +185,8 @@
   },
   {
    "name": "Večernji list",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
    "errors": []
   },
@@ -243,7 +241,7 @@
   },
   {
    "name": "Morski.hr",
-   "count": 1,
+   "count": 2,
    "ok": true,
    "feed": null,
    "errors": []
