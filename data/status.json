@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:48:39.017984+00:00",
+ "updated": "2027-01-01T23:01:31.335371+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -66,24 +66,6 @@
   },
   {
    "name": "SC Višnjik",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://visnjik.hr/feed/: <urlopen error timed out>"
-   ]
-  },
-  {
-   "name": "Naši školji",
-   "count": 0,
-   "ok": false,
-   "feed": null,
-   "errors": [
-    "https://www.nasiskolji.hr/feed/: <urlopen error timed out>"
-   ]
-  },
-  {
-   "name": "SC Višnjik",
    "count": 10,
    "ok": true,
    "feed": null,
@@ -110,9 +92,7 @@
    "count": 10,
    "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.zadarska-zupanija.hr/novosti-arhiva?format=feed&type=rss: HTTP Error 500: Internal Server Error"
-   ]
+   "errors": []
   },
   {
    "name": "HRT Radio Zadar",
@@ -174,12 +154,10 @@
   },
   {
    "name": "Jadrolinija",
-   "count": 0,
-   "ok": false,
+   "count": 1,
+   "ok": true,
    "feed": null,
-   "errors": [
-    "https://www.jadrolinija.hr/feeds/vijesti: <urlopen error timed out>"
-   ]
+   "errors": []
   },
   {
    "name": "Index.hr",

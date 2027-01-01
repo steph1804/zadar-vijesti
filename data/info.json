@@ -1,5 +1,12 @@
 {
- "Jadrolinija": [],
+ "Jadrolinija": [
+  {
+   "title": "Linije u prekidu, 02.01.2027.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-02012027",
+   "date": "2027-01-01T16:30:00+00:00",
+   "summary": "Red plovidbe, 02.01."
+  }
+ ],
  "buses": [
   {
    "title": "Obavijest o promjeni cijena prijevoza u gradskom, prigradskom i otočnom prometu",
@@ -30,27 +37,39 @@
  "flights": [
   {
    "dir": "dolazak",
-   "flight": "OU674",
+   "flight": "OU634",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
-   "via": "",
-   "time": "2027-01-01T15:15:00",
-   "est": "2027-01-01T15:18:00",
-   "act": "2027-01-01T15:16:00",
-   "status": "Landed",
+   "via": "Pula",
+   "time": "2027-01-03T15:50:00",
+   "est": "2027-01-03T15:50:00",
+   "act": "",
+   "status": "",
    "gate": ""
   },
   {
    "dir": "odlazak",
-   "flight": "OU674",
+   "flight": "OU634",
+   "airline": "Croatia Airlines",
+   "city": "Zagreb",
+   "via": "",
+   "time": "2027-01-03T16:20:00",
+   "est": "2027-01-03T16:20:00",
+   "act": "",
+   "status": "",
+   "gate": ""
+  },
+  {
+   "dir": "dolazak",
+   "flight": "OU675",
    "airline": "Croatia Airlines",
    "city": "Zagreb",
    "via": "Pula",
-   "time": "2027-01-01T15:40:00",
-   "est": "2027-01-01T15:40:00",
-   "act": "2027-01-01T15:35:00",
-   "status": "Departed",
-   "gate": "11"
+   "time": "2027-01-03T23:00:00",
+   "est": "2027-01-03T23:00:00",
+   "act": "",
+   "status": "",
+   "gate": ""
   }
  ],
  "power": [],
