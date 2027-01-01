@@ -372,7 +372,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2027-01-01T03:48:08.916702+00:00",
+  "fetched": "2027-01-01T04:48:15.657149+00:00",
   "items": [
    {
     "id": "hcijuvm6Sdw",
@@ -381,6 +381,14 @@
     "date": "2026-12-31T14:13:47+00:00",
     "link": "https://www.youtube.com/watch?v=hcijuvm6Sdw",
     "image": "https://i.ytimg.com/vi/hcijuvm6Sdw/mqdefault.jpg"
+   },
+   {
+    "id": "o0nSAxDYRoo",
+    "title": "Lead EXPORT – Jačanje izvoznog potencijala i konkurentnosti gospodarstva Zadarske županije",
+    "channel": "INOVAcija",
+    "date": "2026-12-31T08:19:44+00:00",
+    "link": "https://www.youtube.com/watch?v=o0nSAxDYRoo",
+    "image": "https://i.ytimg.com/vi/o0nSAxDYRoo/mqdefault.jpg"
    },
    {
     "id": "I0vOP3htRWU",
@@ -485,14 +493,6 @@
     "date": "2026-12-19T22:34:41+00:00",
     "link": "https://www.youtube.com/watch?v=EWewK9MYNRQ",
     "image": "https://i.ytimg.com/vi/EWewK9MYNRQ/mqdefault.jpg"
-   },
-   {
-    "id": "0YJmiaXvFO0",
-    "title": "Pips, Chips & Videoclips | Advent u Zadru 2026",
-    "channel": "Zadar City Tourist Board",
-    "date": "2026-12-19T22:35:09+00:00",
-    "link": "https://www.youtube.com/watch?v=0YJmiaXvFO0",
-    "image": "https://i.ytimg.com/vi/0YJmiaXvFO0/mqdefault.jpg"
    }
   ]
  }
