@@ -1,5 +1,24 @@
 [
  {
+  "title": "Erlić: Zadar sve privlačniji turistima i izvan ljetne sezone",
+  "link": "https://vijesti.hrt.hr/hrvatska/erlic-zadar-sve-privlacniji-turistima-i-izvan-ljetne-sezone-13090139",
+  "date": "2027-01-01T19:07:43+00:00",
+  "summary": "Unatoč kiši, Zadrani i njihovi gosti veselo su dočekali 2027. godinu na gradskim trgovima i ulicama, a slavlje je proteklo bez incidenata.",
+  "image": "https://api.hrt.hr/media/14/9f/740x438-tvd2-clean-feed-frame-20179-20270101190656.jpg",
+  "source": "HRT",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://vijesti.hrt.hr/",
+  "face": [
+   7.8,
+   58.3,
+   25.6,
+   42.5
+  ],
+  "face_img": "https://api.hrt.hr/media/14/9f/740x438-tvd2-clean-feed-frame-20179-20270101190656.jpg"
+ },
+ {
   "title": "Vlasnici stanova u Zadru odahnuli: Mayer Property Beta povukao tužbu protiv BMP Asseta i Portade Zadar",
   "link": "https://slobodnadalmacija.hr/dalmacija/zadar/vlasnici-stanova-u-zadru-odahnuli-mayer-property-beta-povukao-tuzbu-protiv-bmp-asseta-i-portade-zadar-1598527",
   "date": "2027-01-01T18:58:04+00:00",
@@ -33,7 +52,7 @@
   "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/16/33027896.jpg"
  },
  {
-  "title": "Hrvatska proslavila ulazak u 2027., gradovi najavljuju nove projekte",
+  "title": "Hrvatska veselo dočekala 2027., u novu godinu s novim projektima",
   "link": "https://vijesti.hrt.hr/hrvatska/uz-pjesmu-i-veselje-hrvatska-usla-u-2027-godinu-13089561",
   "date": "2027-01-01T18:44:36+00:00",
   "summary": "Uz koncerte, vatromete i okupljanja na gradskim trgovima Hrvatska je dočekala 2027. godinu. Prvog dana nove godine stižu i dobri turistički pokazatelji - varaždinski Advent privukao je goste iz čak 53 zemlje, a rast broja turista u prosincu bilježe i Šibenik i Zadar.",
@@ -1530,7 +1549,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/nakon-pobjede-u-moraci-zadar-zeli-jos-jedan-skalp-u-jazine-stize-spartak-15779542",
   "date": "2027-01-01T07:41:22+00:00",
   "summary": "Košarkaši Zadra prvu utakmicu u novoj 2027. godini odigrat će u subotu, u sklopu 14. kola ABA lige, kada će od 16 sati u dvorani Jazine ugostiti subotički Spartak. Nakon dva uzastopna poraza u ABA ligi, od kojih je posebno bolan bio onaj protiv Vienne na domaćem parketu, Zadrani su se uspjeli stabil...",
-  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40162372_1280.jpg?1798829346",
+  "image": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40162372_1280.jpg?1798830526",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1539,7 +1558,7 @@
   ],
   "source_url": "https://sportske.jutarnji.hr/",
   "face": null,
-  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40162372_1280.jpg?1798829346"
+  "face_img": "https://media.jutarnji.hr/images/slike/2026/12/31/f_40162372_1280.jpg?1798830526"
  },
  {
   "title": "Stigla je prva zadarska beba u 2027. godini! Djevojčica je iz Polače",
@@ -5019,21 +5038,6 @@
   "source_url": "https://www.morski.hr/",
   "face": null,
   "face_img": "https://storage.ghost.io/c/8c/e6/8ce68df1-b8bf-474a-a3e0-701a018ef40d/content/images/2026/12/Zadar---Morski-HR--1-.jpg"
- },
- {
-  "title": "Zadar se ne da kiši! U 2027. ulazimo uz Ninu Badrić, zvijezde devedesetih i Psihomodo Pop",
-  "link": "https://ezadar.net.hr/zabava/3596657/zadar-se-ne-da-kisi-u-2027-ulazimo-uz-ninu-badric-zvijezde-devedesetih-i-psihomodo-pop/",
-  "date": "2026-12-30T11:15:00+00:00",
-  "summary": "Kabanice u ruke i pravac Poluotok! Unatoč najavljenoj kiši, Zadar se priprema za veliki doček Nove godine na otvorenom, a Zadrane i njihove goste očekuje bogat program na nekoliko gradskih",
-  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/ef79c29f3fd37525fb6cc2f2a6092732-view_article_new.jpg",
-  "source": "eZadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://ezadar.net.hr/",
-  "face": null,
-  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/ef79c29f3fd37525fb6cc2f2a6092732-view_article_new.jpg"
  },
  {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
