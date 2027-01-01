@@ -1,6 +1,12 @@
 {
  "Jadrolinija": [
   {
+   "title": "Linije u prekidu, 02.01.2027.",
+   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-02012027",
+   "date": "2027-01-01T16:30:00+00:00",
+   "summary": "Red plovidbe, 02.01."
+  },
+  {
    "title": "Svi Jadrolinijini brodovi plove prema redu plovidbe",
    "link": "https://www.jadrolinija.hr/news-single/stanje-u-pomorskom-prometu",
    "date": "2027-01-01T00:00:02+00:00",
@@ -372,7 +378,7 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2027-01-01T14:47:19.299762+00:00",
+  "fetched": "2027-01-01T15:48:09.828165+00:00",
   "items": [
    {
     "id": "hcijuvm6Sdw",
