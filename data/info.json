@@ -384,8 +384,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2027-01-01T22:51:52.359092+00:00",
+  "fetched": "2027-01-01T23:47:39.480374+00:00",
   "items": [
+   {
+    "id": "3PCrpq21pRQ",
+    "title": "Kako brod može zasvirati na zadarskoj rivi? #Shorts",
+    "channel": "ZnamDaNeZnam",
+    "date": "2026-12-31T17:00:22+00:00",
+    "link": "https://www.youtube.com/watch?v=3PCrpq21pRQ",
+    "image": "https://i.ytimg.com/vi/3PCrpq21pRQ/mqdefault.jpg"
+   },
    {
     "id": "hcijuvm6Sdw",
     "title": "Zadarska županija i Benkovac: ulaganja i planovi | Naša zajednica",
@@ -497,14 +505,6 @@
     "date": "2026-12-20T22:00:45+00:00",
     "link": "https://www.youtube.com/watch?v=P7dHRQDnwTo",
     "image": "https://i.ytimg.com/vi/P7dHRQDnwTo/mqdefault.jpg"
-   },
-   {
-    "id": "EWewK9MYNRQ",
-    "title": "Ragazzi & Miach | Advent u Zadru 2026",
-    "channel": "Zadar City Tourist Board",
-    "date": "2026-12-19T22:34:41+00:00",
-    "link": "https://www.youtube.com/watch?v=EWewK9MYNRQ",
-    "image": "https://i.ytimg.com/vi/EWewK9MYNRQ/mqdefault.jpg"
    }
   ]
  }
