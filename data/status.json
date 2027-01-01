@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:01:29.643327+00:00",
+ "updated": "2027-01-01T15:15:54.029624+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -128,10 +128,12 @@
   },
   {
    "name": "Zadarska nadbiskupija",
-   "count": 10,
-   "ok": true,
-   "feed": null,
-   "errors": []
+   "count": 0,
+   "ok": false,
+   "feed": "https://www.zadarskanadbiskupija.hr/feed/",
+   "errors": [
+    "https://www.zadarskanadbiskupija.hr/feed/: The read operation timed out"
+   ]
   },
   {
    "name": "Liburnija Zadar",
