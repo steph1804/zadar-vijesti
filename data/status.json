@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:46:09.683238+00:00",
+ "updated": "2027-01-02T07:01:41.282670+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -145,10 +145,12 @@
   },
   {
    "name": "Liburnija Zadar",
-   "count": 10,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
-   "errors": []
+   "errors": [
+    "https://liburnija-zadar.hr/category/novosti/feed/: <urlopen error timed out>"
+   ]
   },
   {
    "name": "Policija Zadar",
@@ -173,8 +175,8 @@
   },
   {
    "name": "Index.hr",
-   "count": 1,
-   "ok": true,
+   "count": 0,
+   "ok": false,
    "feed": null,
    "errors": []
   },
@@ -226,7 +228,7 @@
    "ok": false,
    "feed": "https://www.novilist.hr/feed/",
    "errors": [
-    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 255, column 40"
+    "https://www.novilist.hr/feed/: not well-formed (invalid token): line 317, column 40"
    ]
   },
   {
