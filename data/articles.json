@@ -1,5 +1,20 @@
 [
  {
+  "title": "PROGNOZA / Za Zadarsku županiju upaljen narančasti alarm! Stižu olujni udari vjetra i obilna kiša, a potom naglo zahlađenje",
+  "link": "https://www.znet.hr/2027/01/02/prognoza-za-zadarsku-zupaniju-upaljen-narancasti-alarm-stizu-olujni-udari-vjetra-i-obilna-kisa-a-potom-naglo-zahladenje/",
+  "date": "2027-01-02T06:30:00+00:00",
+  "summary": "Prvi vikend u novoj godini donosi pravu promjenu vremena. Nakon iznadprosječno toplog početka siječnja, već sutra očekuje nas osjetan pad temperature, a početkom idućeg tjedna i povratak pravih zimskih temperatura.",
+  "image": "https://www.znet.hr/wp-content/uploads/2027/01/IMG_2338-1000x600.jpeg",
+  "source": "Znet",
+  "topics": [
+   "Zadar",
+   "Županija"
+  ],
+  "source_url": "https://www.znet.hr/",
+  "face": null,
+  "face_img": "https://www.znet.hr/wp-content/uploads/2027/01/IMG_2338-1000x600.jpeg"
+ },
+ {
   "title": "Zadarska bolnica pod pritiskom zbog gripe, stižu nove doze cjepiva",
   "link": "https://vijesti.hrt.hr/hrvatska/zadarska-bolnica-pod-pritiskom-zbog-gripe-stizu-nove-doze-cjepiva-13085009",
   "date": "2027-01-02T06:00:58+00:00",
@@ -28,6 +43,20 @@
   "source_url": "https://zadarskilist.novilist.hr/",
   "face": null,
   "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2027/01/9991182.jpg"
+ },
+ {
+  "title": "Zadar čeka kišna i vjetrovita subota, u dijelovima županije mogući i orkanski udari vjetra",
+  "link": "https://ezadar.net.hr/info/3596853/zadar-ceka-kisna-i-vjetrovita-subota-u-dijelovima-zupanije-moguci-i-orkanski-udari-vjetra/",
+  "date": "2027-01-02T06:00:00+00:00",
+  "summary": "Prva subota u novoj godini donosi pogoršanje vremena, obilniju kišu i snažan vjetar, a već u nedjelju očekuje nas osjetno zahladnjenje. Prema prognozi Državnog hidrometeorološkog zavoda (DHMZ), u subotu, 2.",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_280126_145503459-1052x696.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": null,
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/PXL_280126_145503459-1052x696.jpg"
  },
  {
   "title": "Donosimo raspored današnjih sprovoda u Zadru i županiji",
@@ -4987,40 +5016,6 @@
   "source_url": "https://radio.hrt.hr/radio-zadar",
   "face": null,
   "face_img": "https://api.hrt.hr/media/ba/a4/dji-20261124213212-0005-d1-20261230123638.webp"
- },
- {
-  "title": "Glavni krivac za trovanje Like želi se izvući kao Pripuzova firma. Je li to moguće?",
-  "link": "https://www.index.hr/vijesti/clanak/glavni-krivac-za-trovanje-like-zeli-se-izvuci-kao-pripuzova-firma-je-li-to-moguce/2874279.aspx",
-  "date": "2026-12-30T12:27:00+00:00",
-  "summary": "TVRTKI Ce-Za-R omogućeno je da kazneno ne odgovara ako sanira odlagalište u Benkovcu u roku od šest mjeseci, podmiri sudske troškove i uplati u humanitarne svrhe.",
-  "image": "https://ip.index.hr/remote/bucket.index.hr/b/index/4ba6d401-b843-41f8-9d5e-5ee00a4e0022.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png",
-  "source": "Index.hr",
-  "topics": [
-   "Županija"
-  ],
-  "source_url": "https://www.index.hr/",
-  "face": [
-   3.2,
-   32.3,
-   20.7,
-   57.6
-  ],
-  "face_img": "https://ip.index.hr/remote/bucket.index.hr/b/index/4ba6d401-b843-41f8-9d5e-5ee00a4e0022.jpg?fb_wtrmrk=vijesti.jpg&width=1200&height=630&mode=crop&format=png"
- },
- {
-  "title": "Pirotehnika oštetila vrata dviju obiteljskih kuća u Biogradu i Ninu, policija traga za počiniteljima",
-  "link": "https://slobodnadalmacija.hr/dalmacija/zadar/pirotehnika-ostetila-vrata-dviju-obiteljskih-kuca-u-biogradu-i-ninu-policija-traga-za-pociniteljima-1598196",
-  "date": "2026-12-30T12:25:53+00:00",
-  "summary": "Pirotehnička sredstva ponovno su prouzročila štetu na obiteljskim kućama. Tijekom jučerašnjeg dana zabilježena su dva takva slučaja na zadarskom području, i to u Biogradu i Ninu, gdje su oštećena ulazna vrata kuća u vlasništvu 63-godišnjaka i 55-godišnjakinje. Prema informacijama iz PU zadarske, prv...",
-  "image": "https://static.slobodnadalmacija.hr/images/slike/2026/12/30/33071982.jpg",
-  "source": "Slobodna Dalmacija/Zadar",
-  "topics": [
-   "Zadar",
-   "Županija"
-  ],
-  "source_url": "https://slobodnadalmacija.hr/dalmacija/zadar",
-  "face": null,
-  "face_img": "https://static.slobodnadalmacija.hr/images/slike/2026/12/30/33071982.jpg"
  },
  {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
