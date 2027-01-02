@@ -151,8 +151,7 @@
 "also": [
 "tportal",
 "Zadarski list",
-"Index.hr",
-"Slobodna Dalmacija/Zadar"
+"Index.hr"
 ]
 },
 {
@@ -271,9 +270,12 @@
 "date": "2026-12-31T15:37:44+00:00",
 "summary": "19-godišnjak se nalazi u Jedinici intenzivnog liječenja i njegovo je stanje trenutačno stabilno",
 "topics": [
-"Zadar"
+"Zadar",
+"Županija"
 ],
-"also": []
+"also": [
+"Index.hr"
+]
 },
 {
 "title": "Putujete iz Zadra prema Zagrebu? Snijeg u Lici i orkanski udari bure mogli bi otežati povratak s blagdana",
@@ -397,7 +399,7 @@
 "Županija"
 ],
 "also": [
-"HRT Radio Zadar"
+"Antena Zadar"
 ]
 },
 {
