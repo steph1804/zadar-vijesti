@@ -1,12 +1,5 @@
 {
- "Jadrolinija": [
-  {
-   "title": "Linije u prekidu, 02.01.2027.",
-   "link": "https://www.jadrolinija.hr/news-single/linije-u-prekidu-02012027",
-   "date": "2027-01-01T16:30:00+00:00",
-   "summary": "Red plovidbe, 02.01."
-  }
- ],
+ "Jadrolinija": [],
  "buses": [
   {
    "title": "Obavijest o promjeni cijena prijevoza u gradskom, prigradskom i otočnom prometu",
