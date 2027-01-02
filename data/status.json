@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:13:49.546647+00:00",
+ "updated": "2027-01-02T03:16:40.606055+00:00",
  "sources": [
   {
    "name": "Antena Zadar",
@@ -66,6 +66,13 @@
   },
   {
    "name": "SC Višnjik",
+   "count": 10,
+   "ok": true,
+   "feed": null,
+   "errors": []
+  },
+  {
+   "name": "Naši školji",
    "count": 10,
    "ok": true,
    "feed": null,
