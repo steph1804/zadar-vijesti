@@ -1,5 +1,25 @@
 [
  {
+  "title": "Drama u Jazinama: Zadar zaprijetio velikim preokretom, ali ostao praznih ruku",
+  "link": "https://www.dalmacijadanas.hr/drama-u-jazinama-zadar-zaprijetio-velikim-preokretom-ali-ostao-praznih-ruku/",
+  "date": "2027-01-02T17:50:09+00:00",
+  "summary": "Zadar nijednom nije poveo",
+  "image": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/03/KK-ZADAR.webp",
+  "source": "Dalmacija Danas",
+  "topics": [
+   "Zadar",
+   "Sport"
+  ],
+  "source_url": "https://www.dalmacijadanas.hr/",
+  "face": [
+   0.1,
+   56.1,
+   1.3,
+   55.6
+  ],
+  "face_img": "https://www.dalmacijadanas.hr/wp-content/uploads/2026/03/KK-ZADAR.webp"
+ },
+ {
   "title": "Zadar s -17 došao na pet poena zaostatka, ali Spartak je odnio pobjedu iz Jazina",
   "link": "https://023.hr/2027/01/zadar-s-17-dosao-na-pet-poena-zaostatka-ali-spartak-je-odnio-pobjedu-iz-jazina/",
   "date": "2027-01-02T17:33:42+00:00",
@@ -38,7 +58,7 @@
   "link": "https://www.jutarnji.hr/sportske/kosarka/aba-liga/zadar-novu-godinu-otvorio-porazom-koji-bi-se-dugorocno-mogao-ispostaviti-kao-pobjeda-15779881",
   "date": "2027-01-02T17:30:00+00:00",
   "summary": "ZADAR – SPARTAK SUBOTICA 76:82 (16:18, 20:27, 12:20, 28:17) ZADAR – Jazine. Gledatelja: 3000. Suci: Senkesen, Stapić, Bogdanović.",
-  "image": "https://media.jutarnji.hr/images/slike/2027/01/02/f_40198030_1280.jpg?1798911595",
+  "image": "https://media.jutarnji.hr/images/slike/2027/01/02/f_40198030_1280.jpg?1798912610",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -52,7 +72,27 @@
    22.6,
    75.9
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2027/01/02/f_40198030_1280.jpg?1798911595"
+  "face_img": "https://media.jutarnji.hr/images/slike/2027/01/02/f_40198030_1280.jpg?1798912610"
+ },
+ {
+  "title": "Kako privući liječnika na otok? Na Pagu su se udružili svi gradovi i općine",
+  "link": "https://ezadar.net.hr/info/3596902/kako-privuci-lijecnika-na-otok-na-pagu-su-se-udruzili-svi-gradovi-i-opcine/",
+  "date": "2027-01-02T17:30:00+00:00",
+  "summary": "Za pedijatra bili spremni izdvojiti dodatnih 2.000 eura mjesečno, potraga je urodila plodom Roditelji s otoka Paga koji su zbog pedijatrijskih pregleda svoje mališane morali voziti u Zadar uskoro bi",
+  "image": "https://cdn-ezadar.net.hr/wp-content/uploads/981435889_1980044712966184_8202797377668454408_n-a0e6410bd36593c1b5183cb1-1052x696-b8bf9fbef2fef83098f03f4b.jpg",
+  "source": "eZadar",
+  "topics": [
+   "Zadar",
+   "Otoci"
+  ],
+  "source_url": "https://ezadar.net.hr/",
+  "face": [
+   36.9,
+   52.4,
+   10.1,
+   90.8
+  ],
+  "face_img": "https://cdn-ezadar.net.hr/wp-content/uploads/981435889_1980044712966184_8202797377668454408_n-a0e6410bd36593c1b5183cb1-1052x696-b8bf9fbef2fef83098f03f4b.jpg"
  },
  {
   "title": "MODRIĆU, NE KALKULIRAJ Vrijeme je za pojačanje – Spartak utišao Jazine i odnio bodove iz Zadra!",
@@ -1353,7 +1393,7 @@
   "link": "https://www.jutarnji.hr/sportske/nogomet/nogomet-mix/pulisic-djed-je-htio-da-igram-za-hrvatsku-ali-ja-sam-amerikanac-15779714",
   "date": "2027-01-01T21:37:24+00:00",
   "summary": "Američki nogometni reprezentativac i član Milana, 28-godišnji Christian Pulišić, rekao je u petak da je njegov djed s hrvatskog otoka Oliba htio da zaigra za Hrvatsku, ali on se smatra Amerikancem. „Na ruci imam istetoviranu šahovsku kraljicu, uz koju je ispisano ime Mate, po svom djedu koji me nauč...",
-  "image": "https://media.jutarnji.hr/images/slike/2027/01/01/f_39166368_1280.jpg?1798911595",
+  "image": "https://media.jutarnji.hr/images/slike/2027/01/01/f_39166368_1280.jpg?1798912610",
   "source": "Sportske novosti",
   "source_topic": "Sport",
   "topics": [
@@ -1367,7 +1407,7 @@
    34.8,
    46.7
   ],
-  "face_img": "https://media.jutarnji.hr/images/slike/2027/01/01/f_39166368_1280.jpg?1798911595"
+  "face_img": "https://media.jutarnji.hr/images/slike/2027/01/01/f_39166368_1280.jpg?1798912610"
  },
  {
   "title": "U Dugoj Resi i Vrsima dvoje djece teško ozlijeđeno pirotehnikom",
@@ -4954,39 +4994,6 @@
   "face_img": "https://023.hr/wp-content/uploads/2026/04/20260408124348_122253-scaled.webp"
  },
  {
-  "title": "Dobre vijesti iz HZJZ-a; Voda za piće na Pagu sigurna je za konzumaciju",
-  "link": "https://023.hr/2026/12/dobre-vijesti-iz-hzjz-a-voda-za-pice-na-pagu-sigurna-je-za-konzumaciju/",
-  "date": "2026-12-31T09:06:01+00:00",
-  "summary": "Zdravstveno je ispravno svih 19 uzoraka vode iz javne vodoopskrbne mreže, koji su uzorkovani od 2. do 10. prosinca na području Ličko-senjske županije te otoka Paga i Raba, izvijestio je Hrvatski zavod za javno zdravstvo (HZJZ), javljaju agencije.",
-  "image": "https://023.hr/wp-content/uploads/2026/06/20260618132144_750548-scaled.avif",
-  "source": "023 portal",
-  "topics": [
-   "Otoci"
-  ],
-  "source_url": "https://023.hr/",
-  "face": null,
-  "face_img": "https://023.hr/wp-content/uploads/2026/06/20260618132144_750548-scaled.avif"
- },
- {
-  "title": "NAJBOLJE IZ 2026. (10) Snimke raspjevane obitelji iz Petrčana oduševile su milijune: ‘Ženo, nemoj se ustručavati, nego pivaj!’",
-  "link": "https://zadarskilist.novilist.hr/zadar-zupanija/zadar/najbolje-iz-2026-10-snimke-raspjevane-obitelji-iz-petrcana-odusevile-su-milijune-zeno-nemoj-se-ustrucavati-nego-pivaj/",
-  "date": "2026-12-31T09:00:05+00:00",
-  "summary": "Valentina Stura pjevala je i u crkvi i u školskom zboru, a onda joj je, kad je počela izlaziti s Nediljkom, odjednom postalo neugodno zapjevati. U društvu su, sjećala se, svi tako dobro pjevali da joj se činilo da se njezin glas među njih nikako ne uklapa. Sve dok jednom, dok su pjevali ispred kuće,",
-  "image": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/KRUG-10-1.png",
-  "source": "Zadarski list",
-  "topics": [
-   "Zadar"
-  ],
-  "source_url": "https://zadarskilist.novilist.hr/",
-  "face": [
-   19.5,
-   53.3,
-   26.7,
-   59.6
-  ],
-  "face_img": "https://zadarskilist.novilist.hr/wp-content/uploads/2026/12/KRUG-10-1.png"
- },
- {
   "title": "Zadarska županija: gotovo 19 tisuća zaposlenih više nego prije deset godina, snažan pad nezaposlenosti",
   "link": "https://www.zadarska-zupanija.hr/novosti-arhiva/item/4710-zadarska-zupanija-gotovo-19-tisuca-zaposlenih-vise-nego-prije-deset-godina,-snazan-pad-nezaposlenosti",
   "date": "2026-12-31T08:58:20+00:00",
@@ -5017,6 +5024,21 @@
   "source_url": "https://www.nasiskolji.hr/",
   "face": null,
   "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/hannah-busing-Zyx1bK9mqmA-unsplash-1600x1067-1.jpg"
+ },
+ {
+  "title": "Donatorski božićni koncert za obnovu Store crikve u Preku",
+  "link": "https://www.nasiskolji.hr/2026/12/29/donatorski-bozicni-koncert-za-obnovu-store-crikve-u-preku/",
+  "date": "2026-12-29T09:23:19+00:00",
+  "summary": "U organizaciji Župe Preko, Udruge Priješka Luzarica i Centra za kulturu Općine Preko, u nedjelju, 3. siječnja 2027. godine u 18 sati u Crkvi Gospe od Ružarija u Preku održat će se Donatorski božićni koncert za obnovu Store crikve u Preku. Nastupit će Župni zbor sv. Cecilije iz Preka, Župni zbor sv.",
+  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/IMG_4944_1575x1050.jpg",
+  "source": "Naši školji",
+  "source_topic": "Otoci",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://www.nasiskolji.hr/",
+  "face": null,
+  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/IMG_4944_1575x1050.jpg"
  },
  {
   "title": "Zadar predstavio planove za 2027.: gotovo 140 milijuna eura investicija i rast broja putnika",
@@ -5106,6 +5128,21 @@
    89.8
   ],
   "face_img": "https://sportklub.hr/wp-content/uploads/2026/12/28/1798486370-sc-derby-sare2-1536x1024-1200x800.jpg"
+ },
+ {
+  "title": "Novi javni pozivi za otočane: Potpore za vodoopskrbu, odvodnju i otočne proizvode",
+  "link": "https://www.nasiskolji.hr/2026/12/28/novi-javni-pozivi-za-otocane-potpore/",
+  "date": "2026-12-28T18:57:55+00:00",
+  "summary": "Ministarstvo regionalnoga razvoja i fondova Europske unije objavilo je pet javnih poziva za 2027. godinu namijenjenih otočanima, otočnim poduzetnicima, proizvođačima i organizacijama koje promiču otočne proizvode.",
+  "image": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/opcina_preko_dron-6-1600x973-1.jpg",
+  "source": "Naši školji",
+  "source_topic": "Otoci",
+  "topics": [
+   "Otoci"
+  ],
+  "source_url": "https://www.nasiskolji.hr/",
+  "face": null,
+  "face_img": "https://www.nasiskolji.hr/wp-content/uploads/2026/12/opcina_preko_dron-6-1600x973-1.jpg"
  },
  {
   "title": "Odluka o odabiru kandidata za radno mjesto viši računovodstveni referent",
