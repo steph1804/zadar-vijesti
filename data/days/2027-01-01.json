@@ -36,8 +36,7 @@
 "HRT",
 "Slobodna Dalmacija/Zadar",
 "Nacional",
-"023 portal",
-"Zadarski list"
+"023 portal"
 ]
 },
 {
@@ -684,21 +683,6 @@
 "also": []
 },
 {
-"title": "Uslijed aktiviranja pirotehničkog sredstva ozlijeđeno dijete",
-"link": "https://zadarska-policija.gov.hr/vijesti/uslijed-aktiviranja-pirotehnickog-sredstva-ozlijedjeno-dijete/19060",
-"source": "Policija Zadar",
-"date": "2027-01-01T11:00:00+00:00",
-"summary": "Policija provodi daljnje mjere i radnje u cilju utvrđivanja svih okolnosti ovog događaja",
-"topics": [
-"Zadar",
-"Županija"
-],
-"also": [
-"Slobodna Dalmacija/Zadar",
-"HRT Radio Zadar"
-]
-},
-{
 "title": "Prometna nesreća s ozlijeđenim osobama",
 "link": "https://zadarska-policija.gov.hr/vijesti/prometna-nesreca-s-ozlijedjenim-osobama-19059/19059",
 "source": "Policija Zadar",
@@ -733,6 +717,21 @@
 "Zadar"
 ],
 "also": []
+},
+{
+"title": "Uslijed aktiviranja pirotehničkog sredstva ozlijeđeno dijete",
+"link": "https://zadarska-policija.gov.hr/vijesti/uslijed-aktiviranja-pirotehnickog-sredstva-ozlijedjeno-dijete/19060",
+"source": "Policija Zadar",
+"date": "2027-01-01T11:00:00+00:00",
+"summary": "Policija provodi daljnje mjere i radnje u cilju utvrđivanja svih okolnosti ovog događaja",
+"topics": [
+"Zadar",
+"Županija"
+],
+"also": [
+"Slobodna Dalmacija/Zadar",
+"HRT Radio Zadar"
+]
 },
 {
 "title": "U zadarskoj bolnici rođeno 144 beba više nego 2025.: Gradonačelnik Erlić u novogodišnjem posjetu rodilištu",
