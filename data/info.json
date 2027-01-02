@@ -384,8 +384,16 @@
  ],
  "videos": {
   "v": 2,
-  "fetched": "2027-01-02T07:46:56.127919+00:00",
+  "fetched": "2027-01-02T08:47:09.465231+00:00",
   "items": [
+   {
+    "id": "t4_3NdKZxI0",
+    "title": "Doček Nove godine u Zadru | Nina Badrić & CRO Dance Party",
+    "channel": "Zadar City Tourist Board",
+    "date": "2027-01-01T09:45:12+00:00",
+    "link": "https://www.youtube.com/watch?v=t4_3NdKZxI0",
+    "image": "https://i.ytimg.com/vi/t4_3NdKZxI0/mqdefault.jpg"
+   },
    {
     "id": "3PCrpq21pRQ",
     "title": "Kako brod može zasvirati na zadarskoj rivi? #Shorts",
@@ -497,14 +505,6 @@
     "date": "2026-12-21T10:00:53+00:00",
     "link": "https://www.youtube.com/watch?v=212ewsLCmcM",
     "image": "https://i.ytimg.com/vi/212ewsLCmcM/mqdefault.jpg"
-   },
-   {
-    "id": "P7dHRQDnwTo",
-    "title": "Valovi udaraju u zadarsku rivu 🌊 #Zadar #Shorts",
-    "channel": "Kalelarga info Zadar",
-    "date": "2026-12-20T22:00:45+00:00",
-    "link": "https://www.youtube.com/watch?v=P7dHRQDnwTo",
-    "image": "https://i.ytimg.com/vi/P7dHRQDnwTo/mqdefault.jpg"
    }
   ]
  }
