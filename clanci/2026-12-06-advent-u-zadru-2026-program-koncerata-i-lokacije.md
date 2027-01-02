@@ -66,7 +66,8 @@ Sve satnice i savjeti: [Doček Nove godine u Zadru 2027.](/clanak/docek-nove-god
 ## Novogodišnji dani
 
 - **1. siječnja:** Kanella (Trg) i 023 band (Tržnica)
-- **2. siječnja:** Letu Štuke (Trg) i Detour (Tržnica) zatvaraju Advent
+- **2. siječnja:** Detour (Tržnica, pod šatorom, 20:30)
+- **3. siječnja:** Letu Štuke (Trg, 21:00) zatvaraju Advent. Koncert je zbog kiše odgođen s 2. siječnja
 
 ## Što je već bilo
 

@@ -67,7 +67,7 @@ Na adventskom trgu program počinje u 20 sati uz grupu Prvi plan, a zatim nastup
 - **1. siječnja:** 023 band, Tržnica, 20:30 – 22:30
 - **1. siječnja:** Kanella, Trg Petra Zoranića, 21:00 – 23:00
 - **2. siječnja:** Detour, Tržnica, 20:30 – 22:30
-- **2. siječnja:** Letu Štuke, Trg Petra Zoranića, 21:00 – 23:00
+- **3. siječnja:** Letu Štuke, Trg Petra Zoranića, 21:00. Koncert je zbog kiše odgođen s 2. siječnja
 
 ## Izvori i promjene
 
